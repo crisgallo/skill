@@ -1,5 +1,8 @@
 # Changelog gtm (fino al 30/10/2026 «gtm-server-side»)
 
+## 30/11/2026
+- 🟡 Sez. 11: Custom Loader con Stape Gateway, snippet generato nel gateway e non nel container server, dominio del gateway, Cookie Keeper incluso di default con dominio personalizzato (pagina Stape aggiornata il 30/11/2026).
+
 ## 24/11/2026
 - 🟡 Sez. 5: 2 saperi via Mother (24/11): «Ignora modifica» per scartare una modifica non pubblicata di un altro utente; l'aggiornamento di un modello della galleria (Stape) si giudica dal diff del commit.
 

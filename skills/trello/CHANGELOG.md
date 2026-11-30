@@ -1,5 +1,11 @@
 # Changelog trello
 
+## 30/11/2026
+- 🔴 Sez. 5: una domanda di Cristiano non è un ordine, nessuna voce aperta, spostata o chiusa senza ordine o permesso (regola globale del 29/11, `feedback_domanda_non_e_ordine.md`).
+- 🔴 Sez. 6: un incidente (sito compromesso, guasto che tocca il cliente) si racconta per intero in un commento sulla card del progetto, aggiornato a ogni svolta (`feedback_incidente_resoconto_su_trello.md`, 29/11).
+- 🔴 Sez. 7: la riga del registro solleciti si aggiorna nello stesso turno in cui si legge la risposta; dal 29/11 un segnale orario blocca la chiusura finché non è aggiornata (versione del 29/11 di `feedback_solleciti.md`).
+
+
 ## 27/11/2026
 - 🔴 Sez. 5: dal 26/11/2026 fra task ci si accavalla con `--sovrapponi` senza chiedere, permesso solo sopra appuntamenti fisici e call (`feedback_accavallamenti_senza_chiedere.md`); un lavoro programmato e verificato chiude subito la sua voce, niente voci avviate in attesa dell'uscita (`feedback_programmato_chiude_subito.md`). Regole di Cristiano del 26/11/2026.
 

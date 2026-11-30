@@ -1,5 +1,8 @@
 # Changelog ebay-venditore
 
+## 30/11/2026
+- 🟡 Sez. 8: pagina Ricevere i pagamenti di nuovo leggibile (30/11): criteri per i fondi entro 48 ore dei nuovi venditori privati, progressi visibili nella scheda Pagamenti.
+
 ## 26/11/2026
 - 🟡 Sez. 4: pagina del catalogo eBay riletta (ricerca per UPC/ISBN, foto del catalogo solo con Condizione Nuovo, niente scheda se non corrisponde del tutto).
 

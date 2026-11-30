@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 30/11/2026
+- 🟡 Sez. 11: changelog del 30/11/2026, API delle automazioni nel riferimento API (catalogo trigger e passi, validazione, creazione, stato e metriche dei flussi); SDK Rust dal 24/11.
+
 ## 27/11/2026
 - 🟡 Sez. 3: import con EXT_ID nuovo su un'email già presente senza EXT_ID sostituisce il contatto (storico perso, blocklist che può azzerarsi), dal changelog API. 🟡 Sez. 5b: priorità dei task None/Low/Medium/High, solo High per gli account creati prima del 03/11/2026 (pagina aggiornata il 26/11).
 

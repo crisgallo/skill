@@ -1,5 +1,10 @@
 # Changelog social-media-manager
 
+## 30/11/2026
+- 🔴 Sez. 7: prima di proporre un commento si guardano immagini, grafici, video e documenti del post, non solo il testo (`feedback_commenti_guardare_immagini.md`, 29/11).
+- 🔴 Sez. 7: commenti e risposte su ogni canale li pubblica solo Cristiano: testi tutti insieme in chat, poi col permesso scritti nelle caselle, schede lasciate aperte, mai premuto «Pubblica» (`feedback_commenti_li_pubblica_cris.md`, 29/11).
+
+
 ## 26/11/2026
 - 🟡 Sez. 12: sapere via Mother (26/11): immagine di un post Google Business caricata da Chrome tramite un input d'appoggio e un DataTransfer nell'iframe del compositore (stessa origine); vale anche per «Pianifica questo post».
 - 🟡 Sez. 8: Analisi Pagina LinkedIn, segmenti di pubblico, approfondimenti sui leader e su chi interagisce solo con Premium Company Page Plus o Pro (pagina a547077 aggiornata il 25/11/2026).

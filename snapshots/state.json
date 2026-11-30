@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-11-29",
+  "ultima_lettura": "2026-11-30",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -152,8 +152,8 @@
     "esito": "regola di processo sulla manutenzione delle skill, già coperta dalla routine, non integrata"
    },
    "feedback_lavoro_con_cris.md": {
-    "modificato": "2026-11-17",
-    "esito": "18/11: versione del 17/11, regola nuova sulle date lette dal calendario in quel momento: integrata in trello sez. 9"
+    "modificato": "2026-11-29",
+    "esito": "30/11: versione del 29/11 con le due regole del 29/11 (domanda non è ordine, autocorreggersi): la prima integrata in trello sez. 5, la seconda è di processo (Mother), solo registrata"
    },
    "feedback_verbali_e_sal.md": {
     "modificato": "2026-10-09",
@@ -532,8 +532,8 @@
     "esito": "17/11: 40 file feedback_* ricopiati in blocco alle 11:45 UTC nelle cartelle di progetto; letti con due sottoagenti, solo quelli sopra avevano voci dal 10/11 (voce_di_cris 11/11 e fare_non_far_fare 12/11 già integrate il 12-13/11)"
    },
    "feedback_solleciti.md": {
-    "modificato": "2026-11-17",
-    "esito": "18/11: regola globale di Cristiano del 17/11 sui solleciti (voce fissa a 5 giorni lavorativi, uno per punto, registro): integrata in trello sez. 7 e 12"
+    "modificato": "2026-11-29",
+    "esito": "30/11: versione del 29/11, regola nuova sulla riga del registro aggiornata nello stesso turno e segnale orario: integrata in trello sez. 7"
    },
    "feedback_lei_nei_solleciti.md": {
     "modificato": "2026-11-16",
@@ -658,6 +658,26 @@
    "feedback_accavallamenti_senza_chiedere.md": {
     "modificato": "2026-11-26",
     "esito": "27/11: regola di Cristiano, integrata in trello sez. 5 (--sovrapponi senza chiedere, permesso solo sopra appuntamenti fisici e call)"
+   },
+   "feedback_commenti_guardare_immagini.md": {
+    "modificato": "2026-11-29",
+    "esito": "30/11: regola di Cristiano del 29/11: integrata in social-media-manager sez. 7"
+   },
+   "feedback_commenti_li_pubblica_cris.md": {
+    "modificato": "2026-11-29",
+    "esito": "30/11: regola di Cristiano del 29/11: integrata in social-media-manager sez. 7"
+   },
+   "feedback_incidente_resoconto_su_trello.md": {
+    "modificato": "2026-11-29",
+    "esito": "30/11: regola di Cristiano del 29/11: integrata in trello sez. 6"
+   },
+   "feedback_domanda_non_e_ordine.md": {
+    "modificato": "2026-11-29",
+    "esito": "30/11: regola globale di Cristiano del 29/11: integrata in trello sez. 5 (voci su Trello); il resto è di processo"
+   },
+   "feedback_autocorreggersi_sempre.md": {
+    "modificato": "2026-11-29",
+    "esito": "30/11: regola globale di processo (autocorrezione della regia Mother, segnali.py): non riguarda le skill del repo, solo registrata"
    }
   }
  },
@@ -842,7 +862,8 @@
    "livello": "sostanziale",
    "voci": [
     "23/11 🔴 release notes rilette per intero su richiesta di Cristiano: tag per destinazione sui container ottimizzati, permessi validi per Tag Assistant, bfcache fra le cause, eventi raccolti in automatico da Google Ads dal 04/02/2026, upgrade forzato a gennaio 2027, tre domande da verificare",
-    "24/11 🟡 sez. 5: saperi via Mother (Ignora modifica per scartare una modifica non pubblicata di un altro utente; aggiornamento di un modello Stape giudicato dal diff del commit)"
+    "24/11 🟡 sez. 5: saperi via Mother (Ignora modifica per scartare una modifica non pubblicata di un altro utente; aggiornamento di un modello Stape giudicato dal diff del commit)",
+    "🟡 Sez. 11: Custom Loader con Stape Gateway, snippet generato nel gateway e non nel container server; Cookie Keeper incluso di default con dominio personalizzato (30/11)."
    ]
   },
   "google-ads-performance": {
@@ -861,7 +882,10 @@
     "24/11 🔴 sez. 5: dal 23/11 feriali a casa 9-19:30 e weekend a casa 10-18; la giornata di oggi è chiusa ai task nuovi o spostati (eccezioni posta e Trustpilot, --oggi solo quando Cristiano fa partire il task); a ogni task chiuso card aggiornata, copia tolta dal calendario e riga a Cristiano con l'esito (regole di Cristiano del 22 e 23/11/2026)",
     "24/11 🔴 sez. 9: la copia a calendario dura il tempo di Cristiano, minimo 15 minuti, nessun task fuori dal calendario, stima dalle ore vere (Cristiano, 22/11/2026)",
     "24/11 🔴 sez. 5 e 9: dal 24/11/2026 un task con la scadenza non va mai oltre la scadenza: passa davanti ai task che possono aspettare, altrimenti resta prima della scadenza sovrapposto dove pesa meno, mai sopra una Pausa (Cristiano, via Mother)",
-    "27/11 🔴 sez. 5: dal 26/11/2026 fra task ci si accavalla con --sovrapponi senza chiedere (permesso solo sopra appuntamenti fisici e call); un lavoro programmato e verificato chiude subito la sua voce (regole di Cristiano del 26/11/2026)"
+    "27/11 🔴 sez. 5: dal 26/11/2026 fra task ci si accavalla con --sovrapponi senza chiedere (permesso solo sopra appuntamenti fisici e call); un lavoro programmato e verificato chiude subito la sua voce (regole di Cristiano del 26/11/2026)",
+    "🔴 Sez. 5: una domanda di Cristiano non è un ordine, nessuna voce aperta, spostata o chiusa senza ordine o permesso (regola globale del 29/11).",
+    "🔴 Sez. 6: un incidente (sito compromesso, guasto che tocca il cliente) si racconta per intero in un commento sulla card del progetto, aggiornato a ogni svolta (29/11).",
+    "🔴 Sez. 7: la riga del registro solleciti si aggiorna nello stesso turno in cui si legge la risposta; dal 29/11 un segnale orario blocca la chiusura finché non è aggiornata."
    ]
   },
   "social-media-manager": {
@@ -873,7 +897,9 @@
     "24/11 🔴 sez. 5: in ogni testo a nome di Cristiano, Claude scrive come Cristiano (parole di tutti i giorni, frasi semplici e dirette, prima persona, niente tono da assistente), regola globale di Cristiano del 24/11/2026",
     "25/11 🟡 sez. 3: novità del blog Creators di Instagram (content protection 17/11, link affiliati Amazon 16/11, Edits Cloud 19/11)",
     "26/11 🟡 sez. 8: Analisi Pagina LinkedIn, tre blocchi solo con Premium Company Page Plus o Pro",
-    "26/11 🟡 sez. 12: sapere via Mother: immagine di un post Google Business caricata da Chrome (input d'appoggio e DataTransfer nell'iframe)"
+    "26/11 🟡 sez. 12: sapere via Mother: immagine di un post Google Business caricata da Chrome (input d'appoggio e DataTransfer nell'iframe)",
+    "🔴 Sez. 7: prima di proporre un commento si guardano immagini, grafici, video e documenti del post, non solo il testo (29/11).",
+    "🔴 Sez. 7: commenti e risposte su ogni canale li pubblica solo Cristiano: testi tutti insieme in chat, poi col permesso scritti nelle caselle, schede lasciate aperte, mai premuto «Pubblica» (29/11)."
    ]
   },
   "linkedin-ads": {
@@ -890,7 +916,8 @@
     "24/11 🟡 sez. 11: changelog del 23/11/2026, sezione Brevo MCP (connettore nel marketplace di Claude, connessione diretta con chiave MCP)",
     "24/11 🟡 sez. 2: sapere via Mother: i rapporti DMARC con rua solo verso Brevo non si leggono nel pannello; prima di p=quarantine serve un secondo rua leggibile",
     "25/11 🟡 sez. 5: quote dell'account e delle automazioni del nuovo editor (pagina del 25/11); trigger e regole aggiornati il 24/11 (Best channel, WhatsApp reply, ritardo minimo un minuto, web push e wallet)",
-    "27/11 🟡 sez. 3: import con EXT_ID nuovo su un'email già presente sostituisce il contatto (storico perso, blocklist che può azzerarsi); sez. 5b: priorità dei task None/Low/Medium/High"
+    "27/11 🟡 sez. 3: import con EXT_ID nuovo su un'email già presente sostituisce il contatto (storico perso, blocklist che può azzerarsi); sez. 5b: priorità dei task None/Low/Medium/High",
+    "🟡 Sez. 11: changelog del 30/11/2026, API delle automazioni nel riferimento API (catalogo, validazione, stato e metriche dei flussi); SDK Rust dal 24/11."
    ]
   },
   "cristiano-gallinelli-persona": {
@@ -967,7 +994,8 @@
    "livello": "minore",
    "voci": [
     "25/11 🟡 sez. 4, 5 e 10: saperi via Mother (categoria e specifiche da rileggere, percentuale precompilata della Strategia generale, limite mensile salito da solo a 100 oggetti e 4.588,63 €)",
-    "26/11 🟡 sez. 4: pagina del catalogo eBay (foto del catalogo solo con Condizione Nuovo, niente scheda se non corrisponde del tutto)"
+    "26/11 🟡 sez. 4: pagina del catalogo eBay (foto del catalogo solo con Condizione Nuovo, niente scheda se non corrisponde del tutto)",
+    "🟡 Sez. 8: pagina Ricevere i pagamenti di nuovo leggibile: criteri per i fondi entro 48 ore dei nuovi venditori privati, progressi visibili nella scheda Pagamenti (30/11)."
    ]
   },
   "ga4-performance": {
@@ -1010,7 +1038,7 @@
   "consent-mode-privacy": "2026-11-23"
  },
  "newsletter": {
-  "ultima_lettura": "2026-11-29",
+  "ultima_lettura": "2026-11-30",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1403,6 +1431,11 @@
     "data": "2026-11-27",
     "mittente": "Brevo (notifica di invio della campagna di un cliente)",
     "esito": "avviso di account, non newsletter di prodotto"
+   },
+   "giro-2026-11-30": {
+    "data": "2026-11-30",
+    "mittente": "nessuna newsletter di prodotto dal 29/11 (Search Console sitemap, Google Business Profile orari festivi, ricevuta WordPress.com, codici LinkedIn, Google Maps, Substack)",
+    "esito": "avvisi di account e notifiche, non newsletter di prodotto"
    }
   }
  },
