@@ -857,15 +857,6 @@
     "25/11 🟡 sez. 6: sapere via Mother: Redirection confronta la query in modo esatto, URL rediretto con UTM o fbclid risponde 404"
    ]
   },
-  "gtm": {
-   "dal": "2026-11-23",
-   "livello": "sostanziale",
-   "voci": [
-    "23/11 🔴 release notes rilette per intero su richiesta di Cristiano: tag per destinazione sui container ottimizzati, permessi validi per Tag Assistant, bfcache fra le cause, eventi raccolti in automatico da Google Ads dal 04/02/2026, upgrade forzato a gennaio 2027, tre domande da verificare",
-    "24/11 🟡 sez. 5: saperi via Mother (Ignora modifica per scartare una modifica non pubblicata di un altro utente; aggiornamento di un modello Stape giudicato dal diff del commit)",
-    "🟡 Sez. 11: Custom Loader con Stape Gateway, snippet generato nel gateway e non nel container server; Cookie Keeper incluso di default con dominio personalizzato (30/11)."
-   ]
-  },
   "google-ads-performance": {
    "dal": "2026-11-23",
    "livello": "minore",
@@ -873,40 +864,6 @@
     "23/11 🟡 sez. 5: dal 04/02/2026 Google Ads raccoglie in automatico più eventi dal sito (richieste di rete in più)",
     "24/11 🟡 sez. 4: rettifiche delle conversioni (Ridefinisci solo valore e ROAS, Ritira anche CPA, GBRAID solo ID ordine, più rettifiche in ordine di data); import offline via Google Ads API chiuso ai nuovi utenti dal 15/06/2026, errore CUSTOMER_NOT_ALLOWLISTED_FOR_THIS_FEATURE, si passa dalla Data Manager API",
     "26/11 🟡 sez. 1: controlli di AI Max senza spegnerlo (keyword negative, esclusioni brand, corrispondenza termini spenta per gruppo, esclusioni URL, linee guida testuali); sez. 4: caricamenti offline duplicati contati una volta sola"
-   ]
-  },
-  "trello": {
-   "dal": "2026-11-24",
-   "livello": "sostanziale",
-   "voci": [
-    "24/11 🔴 sez. 5: dal 23/11 feriali a casa 9-19:30 e weekend a casa 10-18; la giornata di oggi è chiusa ai task nuovi o spostati (eccezioni posta e Trustpilot, --oggi solo quando Cristiano fa partire il task); a ogni task chiuso card aggiornata, copia tolta dal calendario e riga a Cristiano con l'esito (regole di Cristiano del 22 e 23/11/2026)",
-    "24/11 🔴 sez. 9: la copia a calendario dura il tempo di Cristiano, minimo 15 minuti, nessun task fuori dal calendario, stima dalle ore vere (Cristiano, 22/11/2026)",
-    "24/11 🔴 sez. 5 e 9: dal 24/11/2026 un task con la scadenza non va mai oltre la scadenza: passa davanti ai task che possono aspettare, altrimenti resta prima della scadenza sovrapposto dove pesa meno, mai sopra una Pausa (Cristiano, via Mother)",
-    "27/11 🔴 sez. 5: dal 26/11/2026 fra task ci si accavalla con --sovrapponi senza chiedere (permesso solo sopra appuntamenti fisici e call); un lavoro programmato e verificato chiude subito la sua voce (regole di Cristiano del 26/11/2026)",
-    "🔴 Sez. 5: una domanda di Cristiano non è un ordine, nessuna voce aperta, spostata o chiusa senza ordine o permesso (regola globale del 29/11).",
-    "🔴 Sez. 6: un incidente (sito compromesso, guasto che tocca il cliente) si racconta per intero in un commento sulla card del progetto, aggiornato a ogni svolta (29/11).",
-    "🔴 Sez. 7: la riga del registro solleciti si aggiorna nello stesso turno in cui si legge la risposta; dal 29/11 un segnale orario blocca la chiusura finché non è aggiornata."
-   ]
-  },
-  "social-media-manager": {
-   "dal": "2026-11-24",
-   "livello": "sostanziale",
-   "voci": [
-    "24/11 🔴 sez. 7: fact checking gentile e umile, commenti sui post salvati chiari e filosofici, giro dei commenti su tutti i canali con post salvati e messaggi privati (regole di Cristiano del 23/11/2026)",
-    "24/11 🟡 sez. 7: Direct, app di messaggistica separata di Instagram in test in Türkiye e Thailandia (Meta, 16/11/2026)",
-    "24/11 🔴 sez. 5: in ogni testo a nome di Cristiano, Claude scrive come Cristiano (parole di tutti i giorni, frasi semplici e dirette, prima persona, niente tono da assistente), regola globale di Cristiano del 24/11/2026",
-    "25/11 🟡 sez. 3: novità del blog Creators di Instagram (content protection 17/11, link affiliati Amazon 16/11, Edits Cloud 19/11)",
-    "26/11 🟡 sez. 8: Analisi Pagina LinkedIn, tre blocchi solo con Premium Company Page Plus o Pro",
-    "26/11 🟡 sez. 12: sapere via Mother: immagine di un post Google Business caricata da Chrome (input d'appoggio e DataTransfer nell'iframe)",
-    "🔴 Sez. 7: prima di proporre un commento si guardano immagini, grafici, video e documenti del post, non solo il testo (29/11).",
-    "🔴 Sez. 7: commenti e risposte su ogni canale li pubblica solo Cristiano: testi tutti insieme in chat, poi col permesso scritti nelle caselle, schede lasciate aperte, mai premuto «Pubblica» (29/11)."
-   ]
-  },
-  "linkedin-ads": {
-   "dal": "2026-11-24",
-   "livello": "sostanziale",
-   "voci": [
-    "24/11 🔴 sez. 6: Dynamic Group Budget (minimo 30 USD al giorno, non disattivabile dopo l'avvio), budget giornaliero predefinito consigliato nel nuovo ad set, pacing a vita consigliato, niente cambi di data di inizio entro 24 ore"
    ]
   },
   "brevo": {
@@ -918,20 +875,6 @@
     "25/11 🟡 sez. 5: quote dell'account e delle automazioni del nuovo editor (pagina del 25/11); trigger e regole aggiornati il 24/11 (Best channel, WhatsApp reply, ritardo minimo un minuto, web push e wallet)",
     "27/11 🟡 sez. 3: import con EXT_ID nuovo su un'email già presente sostituisce il contatto (storico perso, blocklist che può azzerarsi); sez. 5b: priorità dei task None/Low/Medium/High",
     "🟡 Sez. 11: changelog del 30/11/2026, API delle automazioni nel riferimento API (catalogo, validazione, stato e metriche dei flussi); SDK Rust dal 24/11."
-   ]
-  },
-  "cristiano-gallinelli-persona": {
-   "dal": "2026-11-24",
-   "livello": "sostanziale",
-   "voci": [
-    "24/11 🔴 in testa alla skill: in ogni testo a nome di Cristiano, Claude scrive come Cristiano (parole di tutti i giorni, frasi semplici e dirette, prima persona, niente tono da assistente), regola globale di Cristiano del 24/11/2026"
-   ]
-  },
-  "substack-intelligence": {
-   "dal": "2026-11-24",
-   "livello": "sostanziale",
-   "voci": [
-    "24/11 🔴 M4: in ogni testo a nome di Cristiano, Claude scrive come Cristiano (regola globale di Cristiano del 24/11/2026), in testa alle regole di scrittura della newsletter"
    ]
   },
   "meta-ads-performance": {
@@ -947,32 +890,6 @@
    "voci": [
     "24/11 🟡 sez. 2: Claude Sheets con modifiche evidenziate cella per cella e sole funzioni di base, export .xlsx o CSV o Claude for Excel; Claude Data per i cruscotti, Sheets per i fogli",
     "25/11 🟡 sez. 1: Claude Opus 4.5 deprecato, ritiro dall'API il 22/01/2027"
-   ]
-  },
-  "viaggi-treno-italia": {
-   "dal": "2026-11-24",
-   "livello": "sostanziale",
-   "voci": [
-    "24/11 🟡 sez. 6: saperi via Mother: condizioni Italo dal 01/10/2026 (indennizzo solo da 60 minuti, reclamo entro 3 mesi); modulo rimborsi Trenitalia (OTP in scheda dedicata, Runtime Error, CAPTCHA, risposta il giorno dopo)",
-    "27/11 🔴 sez. 11: i tempi di viaggio li calcola la regia chiedendo da dove si parte, Maps più 30 minuti arrotondati al quarto d'ora (Cristiano, 26/11/2026)",
-    "28/11 🟡 sez. 9: sciopero nazionale del Gruppo FS dalle 21:00 del 03/12 alle 21:00 del 04/12/2026; sez. 10: pagina ATAC Tap&Go riletta per intero (una sola carta al lettore, circuiti, app Android per Cotral e ferrovie, PAN troncato sui regionali)"
-   ]
-  },
-  "google-cloud": {
-   "dal": "2026-11-25",
-   "livello": "sostanziale",
-   "voci": [
-    "25/11 🔴 sez. 10: API Workspace e server MCP a due livelli dal 24/11/2026 (Standard 5.000 richieste al giorno per progetto e prodotto, gratis; Scaled con fatturazione), aumenti di quota solo con Scaled, MCP obbligatorio per gli agenti dal 01/02/2027, fatturazione e ritorno alle quote Standard dal 01/04/2027; 🟡 sezione 17 dei Service Specific Terms dal 01/01/2027",
-    "27/11 🟡 sez. 10: dal 01/02/2027 gli agenti passano dai server MCP di Workspace o dalla Workspace CLI"
-   ]
-  },
-  "chatgpt-ads-performance": {
-   "dal": "2026-11-25",
-   "livello": "sostanziale",
-   "voci": [
-    "25/11 🔴 sez. 2: dal 09/12/2026 le app partner approvate possono collegarsi all'account Ads di default (External access → Organization defaults → ChatGPT Ads, solo global admin); per tenerlo spento si risponde all'email OpenAI entro l'08/12",
-    "25/11 🟡 sez. 11: endpoint Sponsored Business Agent Insights",
-    "26/11 🔴 sez. 1: Sponsored Business Agent anche fuori dagli USA per aziende idonee (Business Hub, Agent builder in Ads Manager; Italia da verificare); 🔴 sez. 9: metriche di copertura Reach, Frequency, Click Reach, Unique CTR, Unique CPC, Cost per 1,000 Reached (Edit columns > Ad Viewers); 🟡 sez. 3 Hide product sale prices, sez. 7 Learn more di default, sez. 10 messaggio di revisione con la policy e Policy Center, sez. 11 colonne Availability e Status dei prodotti (newsletter OpenAI del 25/11/2026)"
    ]
   },
   "prestashop": {
@@ -1015,25 +932,25 @@
   "trustpilot": "2026-11-23",
   "google-merchant-center": "2026-11-23",
   "sviluppo-web": "2026-10-22",
-  "cristiano-gallinelli-persona": "2026-11-16",
-  "chatgpt-ads-performance": "2026-11-23",
+  "cristiano-gallinelli-persona": "2026-11-30",
+  "chatgpt-ads-performance": "2026-11-30",
   "ga4-performance": "2026-11-23",
-  "linkedin-ads": "2026-11-23",
+  "linkedin-ads": "2026-11-30",
   "wordpress-woocommerce": "2026-11-20",
   "meta-ads-performance": "2026-11-23",
   "meta-pixel-capi": "2026-11-23",
-  "trello": "2026-11-23",
+  "trello": "2026-11-30",
   "grafica-web-design": "2026-09-30",
   "prestashop": "2026-11-23",
   "redmine-harvest": "2026-11-23",
   "microsoft-ads": "2026-11-16",
   "corsa-allenamento-salute": "2026-10-05",
   "ebay-venditore": "2026-11-23",
-  "social-media-manager": "2026-11-23",
-  "google-cloud": "2026-11-23",
-  "viaggi-treno-italia": "2026-11-23",
-  "gtm": "2026-11-23",
-  "substack-intelligence": "2026-11-23",
+  "social-media-manager": "2026-11-30",
+  "google-cloud": "2026-11-30",
+  "viaggi-treno-italia": "2026-11-30",
+  "gtm": "2026-11-30",
+  "substack-intelligence": "2026-11-30",
   "strumenti-ai": "2026-11-23",
   "consent-mode-privacy": "2026-11-23"
  },
