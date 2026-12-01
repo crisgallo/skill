@@ -5,7 +5,7 @@ description: "Regole operative verificate per vendere su eBay.it da venditore pr
 
 # eBay (venditore): regole operative
 
-**Ultima verifica delle fonti: 30 novembre 2026.**
+**Ultima verifica delle fonti: 1 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -124,7 +124,7 @@ description: "Regole operative verificate per vendere su eBay.it da venditore pr
 - **Non conforme vero**: niente feedback negativo o neutro se si offrono **resi gratuiti**, si accetta il reso e si rimborsa. Reso usato o danneggiato: trattenuta fino al 50 % (sez. 7).
 - **Acquirente che non paga, si ritira da un'asta, chiede cose non previste dall'inserzione** (confermate nei messaggi eBay) o si comporta male: feedback e difetti rimossi, tariffe accreditate; per abusi gravi eBay blocca i resi o sospende l'acquirente. Serve la segnalazione con descrizione chiara.
 - **Ritardi del corriere o meteo**: tasso di ritardo corretto in automatico se la scansione è nei tempi di imballaggio; eventi elencati nella pagina annunci. Chi vince una controversia della Garanzia cliente vede rimossi feedback e difetti. Esclusi: identità false, controprestazioni non onorate, contraffazioni, drop shipping vietato, vendite fuori eBay, veicoli, immobili, servizi, digitale.
-- **Feedback** ([regole](https://www.ebay.it/help/policies/feedback-policies/regole-sul-feedback?id=4208)): eBay rimuove feedback estorsivi o manipolati e quelli negativi o neutri per annullamenti chiesti dall'acquirente, mancato pagamento, consegna nei tempi provata dal tracciamento, dogana, reso escluso dall'inserzione; richiesta **entro 90 giorni** dalla transazione. ⛔ Mai chiedere o scambiare feedback.
+- **Feedback** ([regole](https://www.ebay.it/help/policies/feedback-policies/regole-sul-feedback?id=4208)): eBay rimuove feedback estorsivi o manipolati e quelli negativi o neutri per annullamenti chiesti dall'acquirente, mancato pagamento, consegna nei tempi provata dal tracciamento, dogana, reso escluso dall'inserzione; richiesta **entro 90 giorni** dalla transazione. 🟡 Pagina di nuovo leggibile il 01/12/2026: la rimozione automatica è preventiva, i casi dubbi passano da una verifica manuale su richiesta e possono togliere commento, punteggio o immagini; eBay scrive che **un feedback negativo o neutro non incide sulle performance del venditore** e consiglia di rispondere comunque. ⛔ Mai chiedere o scambiare feedback.
 
 ## 10. Limiti di vendita e Console venditori
 

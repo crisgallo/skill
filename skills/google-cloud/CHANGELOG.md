@@ -1,5 +1,8 @@
 # Changelog google-cloud
 
+## 01/12/2026
+- 🟡 Sez. 10: panoramica quote riletta il 01/12: cruscotto Cloud Quotas integrato con Cloud Monitoring, avvisi a soglia o a rapporto sulle quote.
+
 ## 27/11/2026
 - 🟡 Sez. 10: dal 01/02/2027 gli agenti passano dai server MCP di Workspace o dalla Workspace CLI (pagina tools-safety riletta il 27/11/2026).
 

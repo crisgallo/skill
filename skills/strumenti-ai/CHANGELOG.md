@@ -1,5 +1,10 @@
 # Changelog strumenti-ai
 
+## 01/12/2026
+- 🔴 Sez. 1: Sonnet 4.5 ritirato dall'API il 30/11/2026 (errore sulle richieste), fast mode tolto su Opus 4.8; l'API non ha piano gratuito né crediti per gli account nuovi.
+- 🔴 Sez. 2: crediti API mensili inclusi (Max 100 $, Ultra 200 $, Team fino a 500 $ in comune), Fable sul Team solo sui posti Premium a metà dei limiti, Enterprise self-serve e sales-assisted (pagina prezzi riletta il 01/12); 🟡 progetti nuovi in beta su Team ed Enterprise (30/11).
+- 🟡 Sez. 6: connettori personalizzati con chiave API in intestazione («No sign in», nomi standard o «Custom header»).
+
 ## 25/11/2026
 - 🟡 Sez. 1: Claude Opus 4.5 deprecato, ritiro dall'API il 22/01/2027 (release notes del 23/11/2026); script con il vecchio ID da migrare a Opus 5.5.
 

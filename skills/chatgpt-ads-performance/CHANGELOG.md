@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 01/12/2026
+- 🔴 Sez. 1: pagina Sponsored Business Agent aggiornata il 30/11/2026: obiettivo Conversion optimization e «Enable agent chats» obbligatori, collegamento del Business Agent di Business Hub all'account Ads (Connect ad account, assegnazione permanente del profilo all'organizzazione dell'account, un solo profilo per account).
+
 ## 26/11/2026
 - 🟡 Sez. 11: scheda Products del feed, colonne Availability e Status, trattino e Unavailable non sono rifiuti (pagina 20001268 aggiornata il 25/11/2026).
 - 🔴 Sez. 1: Sponsored Business Agent fuori dagli USA per aziende idonee nei mercati supportati (Business Hub, Agent builder in Ads Manager; Italia da verificare). 🔴 Sez. 9: metriche di copertura Reach, Frequency, Click Reach, Unique CTR, Unique CPC, Cost per 1,000 Reached (Edit columns > Ad Viewers). 🟡 Sez. 3 Hide product sale prices nei gruppi da feed; sez. 7 Learn more di default sulle immagini singole; sez. 10 messaggio di revisione con la policy e Policy Center. Newsletter OpenAI del 25/11/2026, pagine 20001651, 20001212 e 20001214 lette il 26/11.

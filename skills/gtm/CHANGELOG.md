@@ -1,5 +1,8 @@
 # Changelog gtm (fino al 30/10/2026 «gtm-server-side»)
 
+## 01/12/2026
+- 🟡 Sez. 10: diagnostica del tag Google (14681508) riletta il 01/12: diagnosi sul gateway (dati limitati su CDN, gateway non su tutte le pagine, geolocalizzazione mancante) e View details con percentuale e 5 ID transazione non abbinati.
+
 ## 30/11/2026
 - 🟡 Sez. 11: Custom Loader con Stape Gateway, snippet generato nel gateway e non nel container server, dominio del gateway, Cookie Keeper incluso di default con dominio personalizzato (pagina Stape aggiornata il 30/11/2026).
 

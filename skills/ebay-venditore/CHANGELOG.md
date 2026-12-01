@@ -1,5 +1,8 @@
 # Changelog ebay-venditore
 
+## 01/12/2026
+- 🟡 Sez. 9: pagine Regole sui feedback e Regole di spedizione di nuovo leggibili (01/12): rimozione automatica preventiva e verifica manuale, un feedback negativo non incide sulle performance; nessuna regola nuova sulla spedizione.
+
 ## 30/11/2026
 - 🟡 Sez. 8: pagina Ricevere i pagamenti di nuovo leggibile (30/11): criteri per i fondi entro 48 ore dei nuovi venditori privati, progressi visibili nella scheda Pagamenti.
 
