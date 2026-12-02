@@ -5,7 +5,7 @@ description: "Regole operative verificate per configurare, igienizzare e interro
 
 # GA4: regole operative
 
-**Ultima verifica delle fonti: 21 novembre 2026.**
+**Ultima verifica delle fonti: 2 dicembre 2026.**
 
 ---
 
@@ -329,6 +329,8 @@ Tre opzioni: **mista** (User-ID, ID dispositivo, poi modellazione), **osservata*
 ### Google Ads
 
 Il collegamento sblocca tre cose: **esportazione dei pubblici** verso Ads, **importazione degli eventi chiave** come conversioni, e le **dimensioni Ads** dentro i report GA4. Senza, si legge solo l'ultimo clic e non si importa niente (https://support.google.com/analytics/answer/9379420; scollegando, il traffico Ads resta `google / cpc` o con gli UTM disponibili).
+
+🟡 **Dal 01/02/2027 il collegamento porta a Google Ads anche gli indirizzi IP raccolti dal tag GA4** (email di servizio di Google Analytics del 02/12/2026 ai titolari delle proprietà): per gli utenti SEE, UK e Svizzera gli IP, finora usati solo per la localizzazione e poi scartati, confluiscono cifrati nell'account Ads collegato per misurazione e personalizzazione; in GA4 non cambia nulla. Prima di collegare una proprietà a un account Ads di un cliente si controlla che l'informativa lo copra (regole e rimedi nella skill consent-mode-privacy, sez. 6).
 
 ⚠️ **Auto-tagging attivo significa niente UTM manuali, ma per la ragione giusta.** Il `gclid` porta dentro GA4 campagna, gruppo e parola chiave. Se sull'URL ci sono anche UTM scritti a mano, **vincono i valori auto-taggati**: gli UTM vengono ignorati nelle dimensioni di sorgente e mezzo, non sovrascrivono niente e non rompono l'importazione delle conversioni; in GA4 non esiste l'opzione di override che c'era in Universal Analytics (https://support.google.com/analytics/answer/11242870, https://support.google.com/analytics/answer/10723328). Non si mettono comunque: sono lavoro inutile che diverge dai nomi in Ads e confonde chi legge. Il rischio vero è l'opposto: **auto-tagging spento**, traffico che arriva con gli UTM ma senza `gclid`, conversioni che non si importano. Su Google basta nominare bene la campagna. Dal 30/07/2026 GA4 segnala da solo gli URL che perdono i parametri aggregati `gbraid` e `gad_` (note di rilascio https://support.google.com/analytics/answer/9164320).
 

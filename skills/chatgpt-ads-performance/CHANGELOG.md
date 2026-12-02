@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 02/12/2026
+- 🟡 Sez. 3: feed CSV/TXT con «Keep products from expiring» acceso di default (rielaborazione giornaliera; spento, scadenza a 14 giorni), pagina aggiornata il 01/12/2026; 🟡 Sez. 11: pagina API Bidding and budgets riscritta (strategie, finestra 18/11-31/12 in cui `max_bid_micros` può diventare un target, controllo di `bidding_config` prima dell'attivazione).
+
 ## 01/12/2026
 - 🔴 Sez. 1: pagina Sponsored Business Agent aggiornata il 30/11/2026: obiettivo Conversion optimization e «Enable agent chats» obbligatori, collegamento del Business Agent di Business Hub all'account Ads (Connect ad account, assegnazione permanente del profilo all'organizzazione dell'account, un solo profilo per account).
 

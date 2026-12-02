@@ -1,5 +1,8 @@
 # Changelog ga4-performance
 
+## 02/12/2026
+- 🟡 Sez. 7: dal 01/02/2027 il collegamento a Google Ads porta anche gli indirizzi IP del tag GA4 per misurazione e personalizzazione in SEE, UK e Svizzera (email di servizio Google Analytics del 02/12/2026).
+
 ## 26/11/2026
 - 🟡 Sez. 9: sapere via Mother (26/11): un'esplorazione aperta per leggere i dati resta salvata nella proprietà del cliente, da eliminare a mano o da evitare usando i rapporti standard.
 

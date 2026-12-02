@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 02/12/2026
+- 🟡 Sez. 8: stati Action required e Resubmission required della registrazione del Sender ID SMS e come completarla (pagina riletta il 02/12/2026).
+
 ## 01/12/2026
 - 🟡 Sez. 1: articolo sui piani aggiornato il 30/11/2026: Free 300 invii al giorno non cumulabili, elenco delle funzioni Enterprise (push da 40.000 iscritti, 1 IP dedicato, SSO), passaggio da annuale a mensile solo cancellando.
 

@@ -1,5 +1,8 @@
 # Changelog redmine-harvest
 
+## 02/12/2026
+- 🟡 Sez. 13: pagina di Forecast riscritta (prospect, ferie e festività, spese pianificate, stima a completamento, report di redditività), riletta il 02/12/2026.
+
 ## 25/11/2026
 - 🟡 Sez. 10: endpoint beta del documento UBL (`/v2/invoices/{id}/e_invoice_document`, XML, 422 senza numero d'ordine o dati IVA) e campi `fee_schedule`/`milestones` dei progetti (API Harvest rilette il 25/11/2026).
 

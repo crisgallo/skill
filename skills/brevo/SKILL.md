@@ -5,7 +5,7 @@ description: "Regole operative verificate per gestire Brevo (ex Sendinblue) su u
 
 # Brevo: regole operative
 
-**Ultima verifica delle fonti: 1 dicembre 2026.**
+**Ultima verifica delle fonti: 2 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -168,7 +168,7 @@ Fonti lette il 25/09/2026 ([4409354969746](https://help.brevo.com/hc/en-us/artic
 
 ## 8. SMS e WhatsApp in Italia
 
-- **Sender ID: registrazione obbligatoria per ogni paese**, marketing e transazionali, da Settings → Campaigns → SMS Sender ID; 3-11 caratteri; solo numeri non ammessi salvo numeri forniti da Brevo; niente emoji ([28255350696466](https://help.brevo.com/hc/en-us/articles/28255350696466)).
+- **Sender ID: registrazione obbligatoria per ogni paese**, marketing e transazionali, da Settings → Campaigns → SMS Sender ID; 3-11 caratteri; solo numeri non ammessi salvo numeri forniti da Brevo; niente emoji ([28255350696466](https://help.brevo.com/hc/en-us/articles/28255350696466)). 🟡 Pagina riletta il 02/12/2026: se la richiesta passa in stato **Action required** o **Resubmission required**, Brevo ha bisogno di altre informazioni per presentarla agli operatori: da Settings > Campaigns > SMS Sender ID si apre la matita accanto al mittente, si legge l'avviso in testa al modulo che dice cosa manca, si completa e si rimanda.
 - 🔴 **Italia: i mittenti alfanumerici internazionali sono vietati (AGCOM)**; sono supportati solo i **Long Virtual Number `+39…` forniti da Brevo ai piani Professional ed Enterprise**; mittenti generici (INFO, SMS, NOTICE) vietati; contenuti vietati: politica, religione, gioco d'azzardo, promozione non sollecitata; in coda a ogni SMS marketing va **"Invia STOP a [STOP_CODE]"** ([11884482521234](https://help.brevo.com/hc/en-us/articles/11884482521234), [115001945670](https://help.brevo.com/hc/en-us/articles/115001945670)). [DA VERIFICARE] se un Sender ID alfanumerico con società registrata in Italia ("Local") viene accettato: la pagina non lo dice esplicitamente. Le fasce orarie per l'Italia non sono elencate nella tabella dei paesi: [DA VERIFICARE].
 - **Consenso SMS separato da quello email**, raccolto con un form SMS che dica che si invieranno SMS; blocklist SMS separata da quella email ([213405965](https://help.brevo.com/hc/en-us/articles/213405965), [209452025](https://help.brevo.com/hc/en-us/articles/209452025)). 160 caratteri GSM, 153 per SMS concatenato, **70 con caratteri Unicode o emoji**; anche i test consumano crediti ([16603051344146](https://help.brevo.com/hc/en-us/articles/16603051344146)). Prezzo per SMS verso l'Italia: non letto su pagina ufficiale, si legge in "My plan" prima di stimare un budget [DA VERIFICARE].
 - **WhatsApp**: campagne solo Professional/Enterprise; ogni template va **approvato da Meta (fino a 24 ore)** e non si programma prima; consenso con **logo WhatsApp e campo numero modificabile** obbligatori, non raccoglibile "per email o SMS" ma solo via form/landing/chat; consenso per canale (SMS ≠ WhatsApp); tier di invio da 250 (non verificato) → 2.000 → 10.000 → 100.000 destinatari unici/24 h, con declassamento se la quality rating resta bassa 7 giorni ([4416169133074](https://help.brevo.com/hc/en-us/articles/4416169133074), [5738497866514](https://help.brevo.com/hc/en-us/articles/5738497866514), [4416154854546](https://help.brevo.com/hc/en-us/articles/4416154854546)). Costi per conversazione WhatsApp: non documentati nelle pagine lette [DA VERIFICARE].

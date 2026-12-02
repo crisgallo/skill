@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 02/12/2026
+- 🟡 Sez. 1: WooCommerce 11.4 in beta dal 01/12/2026 (MPN nativo, collezioni e filtri, MCP abilities), rilascio nella settimana del 14/12/2026.
+
 ## 25/11/2026
 - 🟡 Sez. 6: sapere via Mother (25/11): Redirection confronta la query in modo esatto, un URL rediretto con UTM o fbclid risponde 404; si testa con curl anche con una query finta.
 

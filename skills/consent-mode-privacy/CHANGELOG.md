@@ -1,5 +1,8 @@
 # Changelog consent-mode-privacy
 
+## 02/12/2026
+- 🔴 Sez. 6: dal 01/02/2027 Google Ads usa gli indirizzi IP raccolti dalle proprietà GA4 collegate per misurazione e personalizzazione in SEE, UK e Svizzera (email di servizio Google Analytics del 02/12/2026): informativa con il link alla pagina Google, troncamento dell'IP solo via sGTM, collegamento da togliere se non serve.
+
 ## 22/11/2026
 - 🟡 Sez. 7: sapere via Mother (22/11): Complianz blocca Jetpack Stats fino al consenso, calo delle visite Jetpack da leggere con la data di attivazione della CMP.
 

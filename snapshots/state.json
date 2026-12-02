@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-01",
+  "ultima_lettura": "2026-12-02",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -678,6 +678,22 @@
    "feedback_autocorreggersi_sempre.md": {
     "modificato": "2026-11-29",
     "esito": "30/11: regola globale di processo (autocorrezione della regia Mother, segnali.py): non riguarda le skill del repo, solo registrata"
+   },
+   "feedback_motivo_natale_dicembre.md": {
+    "modificato": "2026-12-01",
+    "esito": "02/12: regola LOCALE del progetto e-commerce (grafica di dicembre, taglio del marchio, pulizia del modulo CSS, tabelle delle etichette): non riguarda le skill del repo, solo registrata"
+   },
+   "feedback_taglio_diagonale_sempre.md": {
+    "modificato": "2026-12-01",
+    "esito": "02/12: regola LOCALE del progetto e-commerce (grafica di dicembre, taglio del marchio, pulizia del modulo CSS, tabelle delle etichette): non riguarda le skill del repo, solo registrata"
+   },
+   "feedback_modulo_pulizia_scaduti.md": {
+    "modificato": "2026-12-01",
+    "esito": "02/12: regola LOCALE del progetto e-commerce (grafica di dicembre, taglio del marchio, pulizia del modulo CSS, tabelle delle etichette): non riguarda le skill del repo, solo registrata"
+   },
+   "feedback_tabella_vera_cosa_contiene.md": {
+    "modificato": "2026-12-01",
+    "esito": "02/12: regola LOCALE del progetto e-commerce (grafica di dicembre, taglio del marchio, pulizia del modulo CSS, tabelle delle etichette): non riguarda le skill del repo, solo registrata"
    }
   }
  },
@@ -854,7 +870,8 @@
     "22/11 🟡 date di supporto PHP 8.6",
     "22/11 🟡 Complianz blocca Jetpack Stats (via Mother)",
     "24/11 🟡 sez. 1: WordPress 7.2 compatibile con PHP 8.6 dalla Beta 5 (nota del 23/11/2026); sez. 10: Email Design di WordPress.com (Aspetto → Design dell'e-mail)",
-    "25/11 🟡 sez. 6: sapere via Mother: Redirection confronta la query in modo esatto, URL rediretto con UTM o fbclid risponde 404"
+    "25/11 🟡 sez. 6: sapere via Mother: Redirection confronta la query in modo esatto, URL rediretto con UTM o fbclid risponde 404",
+    "02/12 🟡 sez. 1: WooCommerce 11.4 in beta dal 01/12/2026 (MPN nativo, collezioni e filtri, MCP abilities), rilascio nella settimana del 14/12/2026"
    ]
   },
   "google-ads-performance": {
@@ -875,7 +892,8 @@
     "25/11 🟡 sez. 5: quote dell'account e delle automazioni del nuovo editor (pagina del 25/11); trigger e regole aggiornati il 24/11 (Best channel, WhatsApp reply, ritardo minimo un minuto, web push e wallet)",
     "27/11 🟡 sez. 3: import con EXT_ID nuovo su un'email già presente sostituisce il contatto (storico perso, blocklist che può azzerarsi); sez. 5b: priorità dei task None/Low/Medium/High",
     "🟡 Sez. 11: changelog del 30/11/2026, API delle automazioni nel riferimento API (catalogo, validazione, stato e metriche dei flussi); SDK Rust dal 24/11.",
-    "01/12 🟡 sez. 1: articolo sui piani aggiornato il 30/11: Free 300 invii al giorno non cumulabili, funzioni Enterprise, da annuale a mensile solo cancellando"
+    "01/12 🟡 sez. 1: articolo sui piani aggiornato il 30/11: Free 300 invii al giorno non cumulabili, funzioni Enterprise, da annuale a mensile solo cancellando",
+    "02/12 🟡 sez. 8: stati Action required e Resubmission required della registrazione del Sender ID SMS"
    ]
   },
   "meta-ads-performance": {
@@ -906,7 +924,8 @@
    "dal": "2026-11-25",
    "livello": "minore",
    "voci": [
-    "25/11 🟡 sez. 10: endpoint beta del documento UBL e campi fee_schedule/milestones dei progetti (API Harvest)"
+    "25/11 🟡 sez. 10: endpoint beta del documento UBL e campi fee_schedule/milestones dei progetti (API Harvest)",
+    "02/12 🟡 sez. 13: pagina di Forecast riscritta (prospect, ferie e festività, spese pianificate, stima a completamento, report di redditività)"
    ]
   },
   "ebay-venditore": {
@@ -916,21 +935,24 @@
     "25/11 🟡 sez. 4, 5 e 10: saperi via Mother (categoria e specifiche da rileggere, percentuale precompilata della Strategia generale, limite mensile salito da solo a 100 oggetti e 4.588,63 €)",
     "26/11 🟡 sez. 4: pagina del catalogo eBay (foto del catalogo solo con Condizione Nuovo, niente scheda se non corrisponde del tutto)",
     "🟡 Sez. 8: pagina Ricevere i pagamenti di nuovo leggibile: criteri per i fondi entro 48 ore dei nuovi venditori privati, progressi visibili nella scheda Pagamenti (30/11).",
-    "01/12 🟡 sez. 9: pagine feedback e spedizione di nuovo leggibili, un feedback negativo non incide sulle performance"
+    "01/12 🟡 sez. 9: pagine feedback e spedizione di nuovo leggibili, un feedback negativo non incide sulle performance",
+    "02/12 🟡 sez. 5: pagina della strategia prioritaria di nuovo leggibile: selezione a regole non modificabile dopo il lancio, 200 inserzioni in massa, categorie non idonee"
    ]
   },
   "ga4-performance": {
    "dal": "2026-11-26",
    "livello": "minore",
    "voci": [
-    "26/11 🟡 sez. 9: sapere via Mother: un'esplorazione aperta per leggere i dati resta nella proprietà del cliente, da eliminare a mano"
+    "26/11 🟡 sez. 9: sapere via Mother: un'esplorazione aperta per leggere i dati resta nella proprietà del cliente, da eliminare a mano",
+    "02/12 🟡 sez. 7: dal 01/02/2027 il collegamento a Google Ads porta anche gli indirizzi IP del tag GA4 (email di servizio Google Analytics del 02/12/2026)"
    ]
   },
   "chatgpt-ads-performance": {
    "dal": "2026-12-01",
    "livello": "sostanziale",
    "voci": [
-    "01/12 🔴 sez. 1: pagina Sponsored Business Agent aggiornata il 30/11/2026: obiettivo Conversion optimization e «Enable agent chats» obbligatori; collegamento del Business Agent di Business Hub all'account Ads (Connect ad account, il profilo viene assegnato per sempre all'organizzazione dell'account, un solo profilo per account, conferma con il cliente prima)"
+    "01/12 🔴 sez. 1: pagina Sponsored Business Agent aggiornata il 30/11/2026: obiettivo Conversion optimization e «Enable agent chats» obbligatori; collegamento del Business Agent di Business Hub all'account Ads (Connect ad account, il profilo viene assegnato per sempre all'organizzazione dell'account, un solo profilo per account, conferma con il cliente prima)",
+    "02/12 🟡 sez. 3: feed CSV/TXT con «Keep products from expiring» acceso di default (spento, scadenza a 14 giorni); 🟡 sez. 11: pagina API Bidding and budgets riscritta, finestra 18/11-31/12 in cui max_bid_micros può diventare un target, controllo di bidding_config prima dell'attivazione"
    ]
   },
   "gtm": {
@@ -944,7 +966,22 @@
    "dal": "2026-12-01",
    "livello": "minore",
    "voci": [
-    "01/12 🟡 sez. 10: cruscotto Cloud Quotas integrato con Cloud Monitoring, avvisi a soglia o a rapporto sulle quote"
+    "01/12 🟡 sez. 10: cruscotto Cloud Quotas integrato con Cloud Monitoring, avvisi a soglia o a rapporto sulle quote",
+    "02/12 🟡 sez. 10: pagina tools-safety: agenti esterni su REST API fermi alle quote Standard dal 01/02/2027, eccezione per uso interno, iscrizione al livello prima della fatturazione"
+   ]
+  },
+  "consent-mode-privacy": {
+   "dal": "2026-12-02",
+   "livello": "sostanziale",
+   "voci": [
+    "02/12 🔴 sez. 6: dal 01/02/2027 Google Ads usa gli indirizzi IP raccolti dalle proprietà GA4 collegate per misurazione e personalizzazione in SEE, UK e Svizzera (email di servizio Google Analytics del 02/12/2026): informativa con il link alla pagina Google, troncamento dell'IP solo via sGTM, collegamento Ads da togliere se non serve"
+   ]
+  },
+  "google-search-console": {
+   "dal": "2026-12-02",
+   "livello": "minore",
+   "voci": [
+    "02/12 🟡 sez. 4: scheda Search generative AI features del rapporto Insights con quota di impressioni a fasce di 20 punti (minimo 100 impressioni) e sezione «Measure visibility» della guida all'IA generativa"
    ]
   }
  },
@@ -980,7 +1017,7 @@
   "consent-mode-privacy": "2026-11-23"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-01",
+  "ultima_lettura": "2026-12-02",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1382,6 +1419,16 @@
    "giro-2026-12-01": {
     "data": "2026-12-01",
     "mittente": "nessuna newsletter di prodotto dal 30/11 (Google Play Points, Google Business Profile orari festivi, ricevuta WordPress.com, avvisi lavoro LinkedIn, commenti Docs e Substack, spedizione eBay)",
+    "esito": "avvisi di account e notifiche, non newsletter di prodotto"
+   },
+   "1a23443ec2d23969": {
+    "data": "2026-12-02",
+    "mittente": "Google Analytics (email di servizio: indirizzi IP delle proprietà collegate usati da Google Ads in SEE, UK e Svizzera dal 01/02/2027)",
+    "esito": "integrata in consent-mode-privacy sez. 6 (🔴) e ga4-performance sez. 7 (🟡); pagina 17016975 ancora senza la data"
+   },
+   "giro-2026-12-02": {
+    "data": "2026-12-02",
+    "mittente": "altre mail dal 01/12 (Google privacy consumer, fattura Google Ads, rendiconto e pagamento eBay, biglietto Trenitalia, LinkedIn, Substack)",
     "esito": "avvisi di account e notifiche, non newsletter di prodotto"
    }
   }

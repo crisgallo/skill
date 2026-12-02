@@ -1,5 +1,8 @@
 # Changelog google-cloud
 
+## 02/12/2026
+- 🟡 Sez. 10: pagina tools-safety riletta il 02/12: agenti esterni su REST API fermi alle quote Standard dal 01/02/2027, eccezione per uso interno, iscrizione prima della fatturazione.
+
 ## 01/12/2026
 - 🟡 Sez. 10: panoramica quote riletta il 01/12: cruscotto Cloud Quotas integrato con Cloud Monitoring, avvisi a soglia o a rapporto sulle quote.
 

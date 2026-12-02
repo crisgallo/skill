@@ -1,5 +1,8 @@
 # Changelog ebay-venditore
 
+## 02/12/2026
+- 🟡 Sez. 5: pagina della strategia prioritaria di nuovo leggibile (02/12): selezione a regole non modificabile dopo il lancio, varianti e esclusioni, 200 inserzioni in massa, categorie non idonee.
+
 ## 01/12/2026
 - 🟡 Sez. 9: pagine Regole sui feedback e Regole di spedizione di nuovo leggibili (01/12): rimozione automatica preventiva e verifica manuale, un feedback negativo non incide sulle performance; nessuna regola nuova sulla spedizione.
 
