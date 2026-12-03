@@ -89,6 +89,8 @@ Il posto dove si vede il doppio colpo è **DebugView**: due righe uguali nello s
 - **«Errore di invio dell'area di lavoro».** Su «Pubblica e crea versione» è comparso due volte con il permesso Pubblicazione già verificato in Gestione utenti. Su una scheda caricata da poco è passata al primo colpo: sembra dovuta a una scheda aperta a lungo. Prima di riprovare si controlla in Versioni che non sia nata una versione nascosta (cliente B2B, 15/08/2026).
 - **Importare in GTM una modifica preparata come JSON.** Amministrazione > Importa contenitore, «Unifica» con «sovrascrivi i conflitti», in un'area di lavoro nuova. Per un modello personalizzato non della Galleria il tag ha tipo `cvt_<containerId>_<templateId>` e il modello id `cvt_temp_public_id`, se no «Tipo di entità sconosciuto». L'Anteprima ha dato «1 modificato, 3 aggiunti»: il modo più rapido e preciso per una modifica scritta in JSON (gruppo editoriale, 16/11/2026).
 
+📌 **Ogni modifica a un container si chiude solo con il piano di misurazione allineato (Cristiano, 03/12/2026, via Mother, regola globale `feedback_piattaforme_e_campagne`: «sì falla e allinea sempre il measurement plan, sempre per tutti i gtm»).** Ogni modifica a un container GTM, web o server (un tag, un attivatore, una soglia, una variabile, un evento), si porta **nello stesso task** nel piano di misurazione (measurement plan) di quel sito, così piano e container dicono sempre la stessa cosa. Una modifica provata in Anteprima ma non ancora pubblicata va nel piano con la nota **«da pubblicare»**, da togliere quando la versione esce. Il task non si chiude finché il piano non è allineato. Vale per tutti i container, di ogni cliente e progetto. Primo caso, lo stesso giorno: una soglia di scroll portata al 90% su un container, piano aggiornato con la nota «da pubblicare» prima della pubblicazione.
+
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, sapere `gtm.md`, voci del 22/11/2026, ricevute il 24/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Una modifica non pubblicata di un altro utente nella Default Workspace si scarta con «Ignora modifica»** (menu della modifica nell'elenco delle modifiche dell'area): dopo, l'area torna a 0 modifiche e il `gtm.js` pubblico non cambia, perché la modifica non era mai stata pubblicata. Un'area con modifiche vecchie lasciate lì **resta indietro** rispetto alle versioni pubblicate dopo: prima di lavorarci si sincronizza o si scarta (22/11/2026).
 - **L'aggiornamento di un modello della galleria si giudica dal diff del commit, non dal titolo.** L'avviso di aggiornamento del modello «Facebook Pixel by Stape» visto il 09/11/2026 (da `7a79e38` a `a8bac`) cambiava solo il caricamento del Parameter Builder SDK nei checkout di Magento 2: si apre il confronto fra i due commit nel repository GitHub del modello e si accetta solo se tocca qualcosa che il sito usa (22/11/2026).
@@ -193,6 +195,7 @@ Il posto dove si vede il doppio colpo è **DebugView**: due righe uguali nello s
 9. **Attivatori doppi** (sez. 3) e misurazione avanzata GA4 sovrapposta ai tag.
 10. **Aree di lavoro aperte** e versioni senza nome; ultima pubblicazione e da chi (sez. 5).
 11. **Google tag gateway** attivo? Se il sito è su Cloudflare e non lo è, è il primo intervento (sez. 9).
+12. 📌 **Piano di misurazione** del sito: esiste, ed è allineato all'ultima versione del container? Se no, il primo task è riscriverlo dal container pubblicato, voce per voce (Cristiano, 03/12/2026, sez. 5).
 
 ---
 
@@ -226,6 +229,7 @@ Il posto dove si vede il doppio colpo è **DebugView**: due righe uguali nello s
 - Vendere il server-side come "recupero dei dati degli utenti che hanno rifiutato": recupera Safari e ad blocker, non il consenso.
 - Creare il container sull'account del consulente o dell'agenzia.
 - Pubblicare versioni senza nome.
+- 📌 Chiudere una modifica a un container senza aver aggiornato il piano di misurazione (Cristiano, 03/12/2026, sez. 5).
 - Accettare il banner "ottimizza il container" del 20/08/2026 su un container ereditato senza leggere cosa cambia; e nemmeno ignorarlo per sempre: per le installazioni non supportate l'unificazione arriva comunque a gennaio 2027 (sez. 9).
 
 ---
