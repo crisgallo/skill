@@ -5,7 +5,7 @@ description: "Regole operative verificate per Google Consent Mode v2, banner coo
 
 # Consent Mode e privacy cookie: regole operative
 
-**Ultima verifica delle fonti: 2 dicembre 2026.**
+**Ultima verifica delle fonti: 3 dicembre 2026.**
 
 **Cosa è cambiato nel 2026 (per chi arriva da una configurazione del 2024-2025):**
 
@@ -196,6 +196,9 @@ Finestra anonima, DevTools aperti (Rete + Applicazione → Cookie), Tag Assistan
 - **Regole GTM per lingua.** Confrontando le pagine in due lingue della stessa campagna (stesso container, stesso consenso), clic e moduli scattano uguali ma il video no: in una lingua GA4 riceveva `video_start` e `video_progress` generici perché la regola copriva solo l'altra. Un attivatore «Page Path contiene <slug>» non scatta se la traduzione ha un altro slug, senza errore. A ogni lingua nuova si rifà il controllo pagina per pagina (cliente B2B, 21/10/2026).
 - **Uno script che resta nel DOM dopo aver spento lo snippet.** Spento lo snippet WordPress che inseriva AdSense, il DOM mostrava ancora lo script e un `<ins class="adsbygoogle">` con lo slot segnaposto: lo iniettava il container GTM con un tag HTML su «Initialization - All Pages», senza consenso aggiuntivo, quindi prima del banner. Trovato scaricando `gtm.js?id=GTM-…` e cercando `adsbygoogle`. Il segnale è la differenza fra HTML servito e DOM (Blog, 07-08/08/2026).
 - **Prove del banner con Chrome headless.** Con l'identità «HeadlessChrome» un banner perde la scelta a ogni pagina e cambia viewer-id; con uno user agent normale (Chrome e Safari, computer e telefono) la scelta resta, anche dal lucchetto > «Gestione cookie». Il difetto era delle prove: prima di dire che un banner non salva si rifà la prova con un'identità normale (e-commerce, 03/11/2026). **Chrome su iPhone**: la chiusura del banner lasciava la pagina scrollata di circa 120 px; corretto con uno script che riporta in cima, verificato con l'identità di Chrome iPhone (03/11/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Un pop-up può coprire il banner dei cookie.** Con un pop-up promozionale a z-index più alto del banner, i tocchi sul banner finiscono sul pop-up e il visitatore non può dare né negare il consenso. Correzione: alzare lo z-index del banner sopra quello del pop-up; nell'audit si prova il banner con il pop-up aperto, su telefono e computer (e-commerce PrestaShop con Creative Popup e Acconsento, 28/11/2026).
 
 ---
 

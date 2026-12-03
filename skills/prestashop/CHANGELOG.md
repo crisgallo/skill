@@ -1,5 +1,8 @@
 # Changelog prestashop
 
+## 03/12/2026
+- 🟡 Sez. 10 e 15: saperi via Mother (03/12): sito compromesso riconosciuto da un iframe prima del doctype servito solo a iOS (Slider Revolution, dipendente falso, backdoor nel modulo); widget Slides di AxonCreator; Creative Popup sopra il banner dei cookie (z-index); regole carrello disattivate ma ancora applicate ai carrelli aperti.
+
 ## 25/11/2026
 - 🟡 Sez. 10: checklist di igiene di sicurezza del progetto (post del 24/11/2026): 12 delle 18 falle della 9.2.1 richiedono un account back office o una chiave webservice; WAF e rate limiting, cartella admin con IP o Basic Auth, 2FA via modulo e nativa prevista nella 9.3, niente rotazione password a 90 giorni, prefisso tabelle non `ps_`.
 

@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Google Ads: regole operative
 
-**Ultima verifica delle fonti: 26 novembre 2026.**
+**Ultima verifica delle fonti: 3 dicembre 2026.**
 
 **Cosa è cambiato (revisione del 20/09/2026, precedente 11/08/2026):**
 
@@ -192,6 +192,9 @@ Ordine di controllo che fa emergere i problemi:
 📌 **Verificato in pratica dalle chat di progetto (sapere `google_ads.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati: un cliente B2B, un e-commerce, un cliente nuovo) e sul Blog, non documentazione ufficiale; restano i rapporti e le percentuali, mai i numeri assoluti.
 - **Reach Planner assente su alcuni account.** Lo strumento è «non disponibile in tutte le regioni e in tutti gli account». Le previsioni di copertura (copertura efficace, CPM target suggerito) si leggono da una bozza di campagna video, che vive solo nell'editor, non compare in Campagne né in Bozze, non si elimina e non spende: si chiama «…_NON_PUBBLICARE» e se ne tiene il link (cliente B2B, 18/10/2026).
 - **Niente «Archivia», solo «Rimuovi».** «Rimuovi» è definitivo, i dati restano leggibili col filtro di stato. Una campagna finita per data di fine resta «Attivata» (banner «Nessuno dei tuoi annunci è pubblicato»): spostando la data in avanti, anche col «Correggi» della notifica, riparte con il budget di prima. Va messa in pausa (Blog, 13/08 e 07/10/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **«Sito compromesso» solo nella Raccolta di asset.** Dopo una compromissione del sito, quasi tutte le immagini dell'account risultavano limitate da «Sito compromesso» nella Raccolta di asset (filtro Restrizioni, finestrella di ogni immagine), senza «Presenta ricorso», mentre Gestione norme non elencava niente e Search Console e Navigazione sicura erano puliti. Il segno si cerca di persona nella Raccolta di asset; un controllo su Gestione norme non lo vede (e-commerce, 02/12/2026).
 
 ---
 

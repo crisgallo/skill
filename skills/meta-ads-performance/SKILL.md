@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Meta Ads: regole operative
 
-**Ultima verifica delle fonti: 24 novembre 2026.**
+**Ultima verifica delle fonti: 3 dicembre 2026.**
 
 🔄 **Cosa è cambiato (verifica del 20/09/2026), con la data del cambio di Meta, non quella in cui ce ne siamo accorti:**
 
@@ -205,6 +205,10 @@ Sulle inserzioni viste in Europa Meta addebita un sovrapprezzo per Paese **fuori
 - **Inserzione creata da un'altra, prodotti del catalogo e clic di prova.** «Crea» partendo da un'altra inserzione si porta dietro i prodotti del catalogo accesi sotto il video (Carosello e Raccolta): si spengono in Opzioni di visualizzazione del formato, «Mostra prodotti». Se dall'anteprima il pulsante non è cliccabile, l'URL si controlla a mano e il clic vero si verifica in GA4 con `utm_content` (e-commerce, 26/10 e 11/11/2026).
 - **Storia di Facebook programmata.** Da Business Suite non si modifica né si elimina: un errore nel link (un `utm_source` sbagliato) resta e se ne tiene conto in GA4 (e-commerce, 28/10/2026).
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Destinazione profilo Instagram: un solo formato per inserzione.** In Traffico con destinazione il profilo, un video con 4:5 nel feed e 9:16 in storie e reel passa l'editor ma è respinto alla pubblicazione (#1885805, «L'oggetto promosso ig profile and fb page non è supportato con la personalizzazione delle risorse»): un formato solo su tutti i posizionamenti. Nell'inserzione immagine del flusso nuovo l'editor non crea nemmeno i gruppi per posizionamento. Meta aggiunge da sola un «contenuto multimediale correlato» da togliere; una campagna copiata da una spenta esce spenta e va accesa dopo la pubblicazione (e-commerce, 30/11/2026).
+- **«Ritocchi di video» azzerati al cambio del video.** Sostituendo il video in un'inserzione copiata Meta spegne i «Ritocchi di video» che nell'originale erano accesi: dopo ogni sostituzione si ricontrollano, insieme allo «Smart padded» nel 9:16 e al video di origine che può restare ereditato (e-commerce, 02/12/2026).
+
 ## 7. Come si legge un pannello che non si conosce
 
 Ordine di lettura che fa emergere i problemi veri:
@@ -229,6 +233,9 @@ Ordine di lettura che fa emergere i problemi veri:
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 12 al 17/11/2026, ricevute il 18/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Colonne personalizzate senza «Applica».** Cambiando le colonne per una lettura, il dialogo di Gestione inserzioni non offriva «Applica» e ha salvato nell'account un preset nuovo («Copia di Configurazione»). Per leggere senza lasciare tracce si usa un preset già esistente, oppure si accetta il preset e lo si annota (16/11/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Cambiare l'obiettivo a una bozza azzera tutto.** Passando da Interazioni a Traffico, in tutti i gruppi tornano ai valori predefiniti date, luogo, età suggerita, posizionamenti (Advantage+ con Facebook e la «spesa limitata sui posizionamenti esclusi», fino al 5% fuori) e luogo della conversione, e le creatività di tutte le inserzioni restano senza media né testo. Sul carosello rimontato Meta aggiunge tag di prodotto automatici (#2238069) e riaccende «unità finale del profilo» e «metti in evidenza». Non si parte da una campagna copiata con un altro obiettivo: si ricrea (e-commerce, 30/11/2026).
 
 ---
 
@@ -275,6 +282,9 @@ Il caso tipo: un profilo personale professionale da qualche migliaio di follower
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 12 al 17/11/2026, ricevute il 18/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Follow attribuiti e follow netti.** In una campagna follower i follow attribuiti stanno nella colonna «Follow di Instagram» di Gestione inserzioni, accanto alle visite al profilo; il costo a follow si fa con la spesa e quella colonna. I follow netti si leggono negli Insights del profilo, e Business Suite li mostra solo per i profili collegati a quel portfolio: prima si controlla di essere sul profilo giusto (17/11/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Campagna follower verso il profilo Instagram: obiettivo Traffico, non Interazioni.** Con obiettivo Interazioni e destinazione il profilo, un'inserzione video non si pubblica (errore #1885396, «VIEW_INSTAGRAM_PROFILE non supportato per OUTCOME_ENGAGEMENT … creatività dinamiche»); il CTA resta bloccato su «Visita profilo Instagram» e togliere l'adesivo col pulsante da storie e reel non cambia niente. In Traffico, luogo «Instagram o Facebook» con la sola casella Profilo Instagram, lo stesso video passa (e-commerce, 30/11/2026).
 
 ---
 

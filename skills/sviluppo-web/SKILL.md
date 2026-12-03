@@ -5,7 +5,7 @@ description: "Regole operative verificate per coordinare sviluppatori e agenzie 
 
 # Sviluppo web (lato PM e marketing): regole operative
 
-**Ultima verifica delle fonti: 25 settembre 2026.**
+**Ultima verifica delle fonti: 3 dicembre 2026.**
 
 **Cosa cambia fra il 2026 e il 2028 (per chi ha ancora la checklist del 2024):**
 
@@ -213,6 +213,9 @@ Titolo con il risultato atteso; **criteri di accettazione** verificabili ("il fo
 - Dopo un cambio di nameserver: il pannello del vecchio provider mostra ancora i record TXT/MX da copiare, o li cancella al trasferimento?
 - Search Console, dopo un cambio tema: la proprietà verificata via meta tag cade **subito** o al successivo controllo periodico? Quanto tempo passa?
 - Rapporto Core Web Vitals di Search Console: quanti giorni dopo il go-live compare il primo gruppo di URL per un sito piccolo?
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Safari iOS: `100vh` è più alto della parte visibile.** Su Safari iOS `100vh` vale l'altezza con la barra degli indirizzi chiusa (circa 86 px più del visibile): un pannello con `max-height:calc(100vh - 45px)` usciva dallo schermo. Si aggiunge una seconda regola con `100dvh`. WebKit con Playwright non vede il difetto (lì vh = innerHeight): per gli elementi alti quanto lo schermo si prova sul telefono vero (e-commerce, 02/12/2026).
 
 ## 15. Cosa non fare mai
 

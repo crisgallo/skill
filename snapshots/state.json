@@ -852,7 +852,8 @@
    "dal": "2026-10-24",
    "livello": "minore",
    "voci": [
-    "🟡 24/10: sez. 0: avviso informativo php.net del 23/10/2026 su session upload progress (CVE-2026-115560): nessuna release nuova, la mitigazione session.upload_progress.enabled=0 del 21/10 resta al suo posto"
+    "🟡 24/10: sez. 0: avviso informativo php.net del 23/10/2026 su session upload progress (CVE-2026-115560): nessuna release nuova, la mitigazione session.upload_progress.enabled=0 del 21/10 resta al suo posto",
+    "03/12 🟡 sez. 14: sapere via Mother: su Safari iOS 100vh supera la parte visibile, si aggiunge 100dvh"
    ]
   },
   "microsoft-ads": {
@@ -881,7 +882,8 @@
    "voci": [
     "23/11 🟡 sez. 5: dal 04/02/2026 Google Ads raccoglie in automatico più eventi dal sito (richieste di rete in più)",
     "24/11 🟡 sez. 4: rettifiche delle conversioni (Ridefinisci solo valore e ROAS, Ritira anche CPA, GBRAID solo ID ordine, più rettifiche in ordine di data); import offline via Google Ads API chiuso ai nuovi utenti dal 15/06/2026, errore CUSTOMER_NOT_ALLOWLISTED_FOR_THIS_FEATURE, si passa dalla Data Manager API",
-    "26/11 🟡 sez. 1: controlli di AI Max senza spegnerlo (keyword negative, esclusioni brand, corrispondenza termini spenta per gruppo, esclusioni URL, linee guida testuali); sez. 4: caricamenti offline duplicati contati una volta sola"
+    "26/11 🟡 sez. 1: controlli di AI Max senza spegnerlo (keyword negative, esclusioni brand, corrispondenza termini spenta per gruppo, esclusioni URL, linee guida testuali); sez. 4: caricamenti offline duplicati contati una volta sola",
+    "03/12 🟡 sez. 7: sapere via Mother: restrizione «Sito compromesso» visibile solo nella Raccolta di asset"
    ]
   },
   "brevo": {
@@ -895,14 +897,16 @@
     "🟡 Sez. 11: changelog del 30/11/2026, API delle automazioni nel riferimento API (catalogo, validazione, stato e metriche dei flussi); SDK Rust dal 24/11.",
     "01/12 🟡 sez. 1: articolo sui piani aggiornato il 30/11: Free 300 invii al giorno non cumulabili, funzioni Enterprise, da annuale a mensile solo cancellando",
     "02/12 🟡 sez. 8: stati Action required e Resubmission required della registrazione del Sender ID SMS",
-    "03/12 🟡 sez. 11: il changelog del 02/12 riduce le API delle automazioni a tre endpoint di sola lettura, sostituendo la voce del 30/11"
+    "03/12 🟡 sez. 11: il changelog del 02/12 riduce le API delle automazioni a tre endpoint di sola lettura, sostituendo la voce del 30/11",
+    "03/12 🟡 sez. 3 e 5: saperi via Mother: query dei contatti al massimo 100 per pagina; blocchi a data nei template delle automazioni"
    ]
   },
   "meta-ads-performance": {
    "dal": "2026-11-24",
    "livello": "minore",
    "voci": [
-    "24/11 🟡 sez. 3: attribuzione incrementale come campo is_incremental_attribution_enabled del gruppo di inserzioni nella Marketing API; è un modello, non un test con controllo"
+    "24/11 🟡 sez. 3: attribuzione incrementale come campo is_incremental_attribution_enabled del gruppo di inserzioni nella Marketing API; è un modello, non un test con controllo",
+    "03/12 🟡 sez. 6, 7 e 10: saperi via Mother: campagna follower verso il profilo Instagram solo con obiettivo Traffico, un solo formato per inserzione con destinazione profilo, cambiare obiettivo a una bozza azzera tutto, Ritocchi di video spenti al cambio del video"
    ]
   },
   "strumenti-ai": {
@@ -913,14 +917,16 @@
     "25/11 🟡 sez. 1: Claude Opus 4.5 deprecato, ritiro dall'API il 22/01/2027",
     "01/12 🔴 sez. 1: Sonnet 4.5 ritirato dall'API il 30/11/2026 (le richieste danno errore), fast mode tolto su Opus 4.8; l'API non ha piano gratuito né crediti per gli account nuovi",
     "01/12 🔴 sez. 2: crediti API mensili inclusi (Max 100 $, Ultra 200 $, Team fino a 500 $ in comune), Fable sul Team solo sui posti Premium a metà dei limiti, Enterprise self-serve e sales-assisted; 🟡 progetti nuovi in beta su Team ed Enterprise; 🟡 sez. 6 connettori personalizzati con chiave API in intestazione",
-    "03/12 🟡 sez. 4: precedenza delle impostazioni di Claude Code e impostazioni utente ignorate nelle sessioni cloud; sez. 1: Managed Agents su Bedrock e Claude on premises via AWS AI Factories (02/12)"
+    "03/12 🟡 sez. 4: precedenza delle impostazioni di Claude Code e impostazioni utente ignorate nelle sessioni cloud; sez. 1: Managed Agents su Bedrock e Claude on premises via AWS AI Factories (02/12)",
+    "03/12 🟡 sez. 7: sapere via Mother: Claude for Small Business (plugin di Cowork, 43 flussi dal 15/09/2026) e conoscenza aziendale di ChatGPT"
    ]
   },
   "prestashop": {
    "dal": "2026-11-25",
    "livello": "minore",
    "voci": [
-    "25/11 🟡 sez. 10: checklist di igiene di sicurezza del progetto PrestaShop (post del 24/11/2026: WAF, cartella admin con IP o Basic Auth, 2FA via modulo e nativa prevista nella 9.3, niente rotazione password a 90 giorni, prefisso tabelle non ps_)"
+    "25/11 🟡 sez. 10: checklist di igiene di sicurezza del progetto PrestaShop (post del 24/11/2026: WAF, cartella admin con IP o Basic Auth, 2FA via modulo e nativa prevista nella 9.3, niente rotazione password a 90 giorni, prefisso tabelle non ps_)",
+    "03/12 🟡 sez. 10 e 15: saperi via Mother: sito compromesso riconosciuto da un iframe prima del doctype servito solo a iOS; widget Slides di AxonCreator; Creative Popup sopra il banner dei cookie; regole carrello disattivate ma ancora applicate"
    ]
   },
   "ebay-venditore": {
@@ -971,7 +977,8 @@
    "dal": "2026-12-02",
    "livello": "sostanziale",
    "voci": [
-    "02/12 🔴 sez. 6: dal 01/02/2027 Google Ads usa gli indirizzi IP raccolti dalle proprietà GA4 collegate per misurazione e personalizzazione in SEE, UK e Svizzera (email di servizio Google Analytics del 02/12/2026): informativa con il link alla pagina Google, troncamento dell'IP solo via sGTM, collegamento Ads da togliere se non serve"
+    "02/12 🔴 sez. 6: dal 01/02/2027 Google Ads usa gli indirizzi IP raccolti dalle proprietà GA4 collegate per misurazione e personalizzazione in SEE, UK e Svizzera (email di servizio Google Analytics del 02/12/2026): informativa con il link alla pagina Google, troncamento dell'IP solo via sGTM, collegamento Ads da togliere se non serve",
+    "03/12 🟡 sez. 11: sapere via Mother: un pop-up con z-index più alto del banner impedisce il consenso, nell'audit si prova col pop-up aperto"
    ]
   },
   "google-search-console": {
@@ -979,6 +986,13 @@
    "livello": "minore",
    "voci": [
     "02/12 🟡 sez. 4: scheda Search generative AI features del rapporto Insights con quota di impressioni a fasce di 20 punti (minimo 100 impressioni) e sezione «Measure visibility» della guida all'IA generativa"
+   ]
+  },
+  "google-merchant-center": {
+   "dal": "2026-12-03",
+   "livello": "minore",
+   "voci": [
+    "03/12 🟡 sez. 16 e 18: saperi via Mother: avviso «product reviews are active» e stelle su Shopping; modulo di una promozione"
    ]
   }
  },

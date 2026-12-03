@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 03/12/2026
+- 🟡 Sez. 7: sapere via Mother (03/12): la restrizione «Sito compromesso» compare solo nella Raccolta di asset (filtro Restrizioni), non in Gestione norme.
+
 ## 26/11/2026
 - 🟡 Sez. 1: controlli di AI Max senza spegnerlo (keyword negative, esclusioni di brand, corrispondenza dei termini spenta per gruppo, esclusioni URL, linee guida testuali; FAQ 15910187 del 26/11/2026). 🟡 Sez. 4: i caricamenti offline duplicati si contano una volta sola anche con «OK» (15081888).
 

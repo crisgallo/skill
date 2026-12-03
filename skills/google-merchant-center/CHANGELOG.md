@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 03/12/2026
+- 🟡 Sez. 16 e 18: saperi via Mother (03/12): avviso «product reviews are active» e stelle su Shopping gratuito e sponsorizzato; modulo di una promozione (omaggio da inventario o descritto, fine alle 00:00 del giorno scelto, nessun campo per le condizioni).
+
 ## 19/11/2026
 - 🔴 Sez. 18: pagina 14549080 riscritta (riletta il 19/11/2026): partecipazione senza aggregatore da Recensioni → Join Product Reviews con origine dati XML (GTIN o marca più MPN), stato inattivo 3-4 giorni, stelle in 2-4 settimane, ricarico mensile obbligatorio, dominio del product_url uguale a quello registrato.
 

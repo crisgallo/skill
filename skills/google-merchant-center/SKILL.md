@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 19 novembre 2026.**
+**Ultima verifica delle fonti: 3 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -220,6 +220,9 @@ Annunci di inventario locale e schede locali gratuite servono un negozio fisico:
 - Dopo una revisione fallita, il pannello mostra la durata del periodo di attesa o solo il pulsante disabilitato?
 - L'opt-out sull'uso delle email di marketing (Termini modificati il 01/06/2026): in quale menu sta, se esiste? Nei Termini non c'è.
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Modulo di una promozione.** Omaggio «da inventario» (ID del feed) o «descritto», codice facoltativo, acquisto minimo per importo, fine alle 00:00 del giorno scelto (per durare fino al 15 si mette il 16), nessun campo per termini o condizioni (vincoli come «soglia dopo gli sconti» o «esclusi certi marchi» non si scrivono); canali Shopping e schede senza costi; dopo il salvataggio «in corso di revisione» (e-commerce, 02/12/2026).
+
 ---
 
 ## 17. Cosa non fare mai
@@ -246,6 +249,9 @@ Annunci di inventario locale e schede locali gratuite servono un negozio fisico:
 - **Stato di un caso senza GTIN.** Il programma risultava «Attivo» il 09/11/2026 con la nota «stelle solo con GTIN»: i prodotti senza GTIN (MPN uguale allo SKU del servizio di recensioni) non avevano ancora le stelle. Non verificato se l'abbinamento per marca più MPN basti [DA VERIFICARE] (e-commerce, controllo previsto a fine novembre 2026).
 
 ---
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Valutazioni attive, come si vede.** A programma partito Merchant Center mostra «Your product reviews are active across Google» e le stelle escono su Shopping gratuito e negli annunci Shopping sponsorizzati; nel caso, con il feed di Trustpilot e qualche decina di recensioni di prodotto. Il controllo a mano su Google Shopping può incontrare un captcha, che non si aggira (e-commerce, 26/11/2026).
 
 
 ---

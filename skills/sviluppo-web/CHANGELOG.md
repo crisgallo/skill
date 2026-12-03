@@ -1,5 +1,8 @@
 # Changelog sviluppo-web
 
+## 03/12/2026
+- 🟡 Sez. 14: sapere via Mother (03/12): su Safari iOS 100vh supera la parte visibile, si aggiunge 100dvh e si prova sul telefono vero.
+
 ## 24/10/2026
 - 🟡 Sez. 0: avviso informativo php.net del 23/10/2026 su session upload progress (CVE-2026-115560): nessuna release nuova, la mitigazione `session.upload_progress.enabled=0` del 21/10 resta al suo posto; riguarda solo chi cambia il serialize handler a runtime. Fonte aggiunta.
 

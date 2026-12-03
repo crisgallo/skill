@@ -1,5 +1,8 @@
 # Changelog consent-mode-privacy
 
+## 03/12/2026
+- 🟡 Sez. 11: sapere via Mother (03/12): un pop-up promozionale con z-index più alto del banner impedisce di dare o negare il consenso; nell'audit il banner si prova col pop-up aperto.
+
 ## 02/12/2026
 - 🔴 Sez. 6: dal 01/02/2027 Google Ads usa gli indirizzi IP raccolti dalle proprietà GA4 collegate per misurazione e personalizzazione in SEE, UK e Svizzera (email di servizio Google Analytics del 02/12/2026): informativa con il link alla pagina Google, troncamento dell'IP solo via sGTM, collegamento da togliere se non serve.
 
