@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 03/12/2026
+- 🟡 Sez. 11: il changelog Brevo del 02/12 sostituisce la voce del 30/11: API delle automazioni solo in lettura (elenco, singolo flusso, metriche), niente creazione o validazione dei flussi da API.
+
 ## 02/12/2026
 - 🟡 Sez. 8: stati Action required e Resubmission required della registrazione del Sender ID SMS e come completarla (pagina riletta il 02/12/2026).
 

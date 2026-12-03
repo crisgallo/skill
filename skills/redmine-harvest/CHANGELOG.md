@@ -1,5 +1,8 @@
 # Changelog redmine-harvest
 
+## 03/12/2026
+- 🔴 Sez. 13: patch di sicurezza Redmine 7.0.4, 6.1.7 e 6.0.13 del 02/12/2026 (quattordici falle, due critiche: lettura di file via anteprima Office e validazione immagini nell'export PDF; ore spostabili su progetti non abilitati), aggiornare subito.
+
 ## 02/12/2026
 - 🟡 Sez. 13: pagina di Forecast riscritta (prospect, ferie e festività, spese pianificate, stima a completamento, report di redditività), riletta il 02/12/2026.
 

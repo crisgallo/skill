@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-02",
+  "ultima_lettura": "2026-12-03",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -825,7 +825,8 @@
    "voci": [
     "🟡 Sez. 14: spam update di settembre 2026 ancora in corso al 02/10 con una seconda ondata il 30/09 (fonte terza); pagina creating-helpful-content aggiornata il 01/10/2026 (chi, come, perché; automazione).",
     "🟡 09/10: sez. 14: September 2026 spam update completato l'08/10/2026 (14 giorni)",
-    "24/11 🟡 sez. 12: back button hijacking, policy spam dal 13/04/2026 con FAQ del 23/11/2026"
+    "24/11 🟡 sez. 12: back button hijacking, policy spam dal 13/04/2026 con FAQ del 23/11/2026",
+    "03/12 🟡 sez. 13: pagina ai-features riscritta come guida ufficiale alle feature di IA generativa (RAG, query fan-out, AEO/GEO = SEO, contenuti non-commodity); sez. 1: robots.txt in 5xx/429, 12 ore di stop e 30 giorni di cache"
    ]
   },
   "looker-studio": {
@@ -893,7 +894,8 @@
     "27/11 🟡 sez. 3: import con EXT_ID nuovo su un'email già presente sostituisce il contatto (storico perso, blocklist che può azzerarsi); sez. 5b: priorità dei task None/Low/Medium/High",
     "🟡 Sez. 11: changelog del 30/11/2026, API delle automazioni nel riferimento API (catalogo, validazione, stato e metriche dei flussi); SDK Rust dal 24/11.",
     "01/12 🟡 sez. 1: articolo sui piani aggiornato il 30/11: Free 300 invii al giorno non cumulabili, funzioni Enterprise, da annuale a mensile solo cancellando",
-    "02/12 🟡 sez. 8: stati Action required e Resubmission required della registrazione del Sender ID SMS"
+    "02/12 🟡 sez. 8: stati Action required e Resubmission required della registrazione del Sender ID SMS",
+    "03/12 🟡 sez. 11: il changelog del 02/12 riduce le API delle automazioni a tre endpoint di sola lettura, sostituendo la voce del 30/11"
    ]
   },
   "meta-ads-performance": {
@@ -910,7 +912,8 @@
     "24/11 🟡 sez. 2: Claude Sheets con modifiche evidenziate cella per cella e sole funzioni di base, export .xlsx o CSV o Claude for Excel; Claude Data per i cruscotti, Sheets per i fogli",
     "25/11 🟡 sez. 1: Claude Opus 4.5 deprecato, ritiro dall'API il 22/01/2027",
     "01/12 🔴 sez. 1: Sonnet 4.5 ritirato dall'API il 30/11/2026 (le richieste danno errore), fast mode tolto su Opus 4.8; l'API non ha piano gratuito né crediti per gli account nuovi",
-    "01/12 🔴 sez. 2: crediti API mensili inclusi (Max 100 $, Ultra 200 $, Team fino a 500 $ in comune), Fable sul Team solo sui posti Premium a metà dei limiti, Enterprise self-serve e sales-assisted; 🟡 progetti nuovi in beta su Team ed Enterprise; 🟡 sez. 6 connettori personalizzati con chiave API in intestazione"
+    "01/12 🔴 sez. 2: crediti API mensili inclusi (Max 100 $, Ultra 200 $, Team fino a 500 $ in comune), Fable sul Team solo sui posti Premium a metà dei limiti, Enterprise self-serve e sales-assisted; 🟡 progetti nuovi in beta su Team ed Enterprise; 🟡 sez. 6 connettori personalizzati con chiave API in intestazione",
+    "03/12 🟡 sez. 4: precedenza delle impostazioni di Claude Code e impostazioni utente ignorate nelle sessioni cloud; sez. 1: Managed Agents su Bedrock e Claude on premises via AWS AI Factories (02/12)"
    ]
   },
   "prestashop": {
@@ -922,10 +925,11 @@
   },
   "redmine-harvest": {
    "dal": "2026-11-25",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "25/11 🟡 sez. 10: endpoint beta del documento UBL e campi fee_schedule/milestones dei progetti (API Harvest)",
-    "02/12 🟡 sez. 13: pagina di Forecast riscritta (prospect, ferie e festività, spese pianificate, stima a completamento, report di redditività)"
+    "02/12 🟡 sez. 13: pagina di Forecast riscritta (prospect, ferie e festività, spese pianificate, stima a completamento, report di redditività)",
+    "03/12 🔴 sez. 13: patch di sicurezza Redmine 7.0.4, 6.1.7 e 6.0.13 del 02/12/2026, quattordici falle, due critiche (lettura arbitraria di file via anteprima Office/LibreOffice su 7.0.x, validazione delle immagini nell'export PDF su tutte), tre alte (XSS), ore spostabili su progetti non abilitati: aggiornare subito"
    ]
   },
   "ebay-venditore": {
@@ -952,14 +956,16 @@
    "livello": "sostanziale",
    "voci": [
     "01/12 🔴 sez. 1: pagina Sponsored Business Agent aggiornata il 30/11/2026: obiettivo Conversion optimization e «Enable agent chats» obbligatori; collegamento del Business Agent di Business Hub all'account Ads (Connect ad account, il profilo viene assegnato per sempre all'organizzazione dell'account, un solo profilo per account, conferma con il cliente prima)",
-    "02/12 🟡 sez. 3: feed CSV/TXT con «Keep products from expiring» acceso di default (spento, scadenza a 14 giorni); 🟡 sez. 11: pagina API Bidding and budgets riscritta, finestra 18/11-31/12 in cui max_bid_micros può diventare un target, controllo di bidding_config prima dell'attivazione"
+    "02/12 🟡 sez. 3: feed CSV/TXT con «Keep products from expiring» acceso di default (spento, scadenza a 14 giorni); 🟡 sez. 11: pagina API Bidding and budgets riscritta, finestra 18/11-31/12 in cui max_bid_micros può diventare un target, controllo di bidding_config prima dell'attivazione",
+    "03/12 🟡 sez. 1: Agent builder propone Business info e Guidelines dal sito, domande di prova, pubblicare l'agente non avvia inserzioni"
    ]
   },
   "gtm": {
    "dal": "2026-12-01",
    "livello": "minore",
    "voci": [
-    "01/12 🟡 sez. 10: diagnosi nuove del tag Google sul gateway (dati limitati su CDN, gateway non su tutte le pagine, geolocalizzazione) e View details con 5 ID transazione non abbinati"
+    "01/12 🟡 sez. 10: diagnosi nuove del tag Google sul gateway (dati limitati su CDN, gateway non su tutte le pagine, geolocalizzazione) e View details con 5 ID transazione non abbinati",
+    "03/12 🟡 sez. 1: Site Kit con plugin conversion tracking manda da solo purchase, add_to_cart e lead, doppio con gli attivatori GTM"
    ]
   },
   "google-cloud": {
@@ -1017,7 +1023,7 @@
   "consent-mode-privacy": "2026-11-23"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-02",
+  "ultima_lettura": "2026-12-03",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1429,6 +1435,11 @@
    "giro-2026-12-02": {
     "data": "2026-12-02",
     "mittente": "altre mail dal 01/12 (Google privacy consumer, fattura Google Ads, rendiconto e pagamento eBay, biglietto Trenitalia, LinkedIn, Substack)",
+    "esito": "avvisi di account e notifiche, non newsletter di prodotto"
+   },
+   "giro-2026-12-03": {
+    "data": "2026-12-03",
+    "mittente": "mail dal 02/12 (fatture Google Cloud e Workspace, rifiuto promozioni Merchant Center di un cliente, invito Clarity, avviso budget Harvest, messaggi eBay, biglietto Trenitalia, Substack)",
     "esito": "avvisi di account e notifiche, non newsletter di prodotto"
    }
   }

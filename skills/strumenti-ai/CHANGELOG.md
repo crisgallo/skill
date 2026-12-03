@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 03/12/2026
+- 🟡 Sez. 4: precedenza delle impostazioni di Claude Code (gestite, riga di comando, progetto, utente), riga Setting sources, impostazioni utente e locali ignorate nelle sessioni cloud (pagina riletta il 03/12/2026); Sez. 1: Claude Managed Agents su Bedrock in anteprima pubblica e Claude on premises via AWS AI Factories (02/12/2026).
+
 ## 01/12/2026
 - 🔴 Sez. 1: Sonnet 4.5 ritirato dall'API il 30/11/2026 (errore sulle richieste), fast mode tolto su Opus 4.8; l'API non ha piano gratuito né crediti per gli account nuovi.
 - 🔴 Sez. 2: crediti API mensili inclusi (Max 100 $, Ultra 200 $, Team fino a 500 $ in comune), Fable sul Team solo sui posti Premium a metà dei limiti, Enterprise self-serve e sales-assisted (pagina prezzi riletta il 01/12); 🟡 progetti nuovi in beta su Team ed Enterprise (30/11).

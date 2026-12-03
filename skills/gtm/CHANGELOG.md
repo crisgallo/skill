@@ -1,5 +1,8 @@
 # Changelog gtm (fino al 30/10/2026 «gtm-server-side»)
 
+## 03/12/2026
+- 🟡 Sez. 1: Site Kit con plugin conversion tracking acceso manda purchase, add_to_cart e lead da solo, doppio con gli attivatori GTM (documentazione Site Kit riletta il 03/12/2026).
+
 ## 01/12/2026
 - 🟡 Sez. 10: diagnostica del tag Google (14681508) riletta il 01/12: diagnosi sul gateway (dati limitati su CDN, gateway non su tutte le pagine, geolocalizzazione mancante) e View details con percentuale e 5 ID transazione non abbinati.
 

@@ -1,5 +1,8 @@
 # Changelog seo-tecnica
 
+## 03/12/2026
+- 🟡 Sez. 13: pagina ai-features di Google riscritta come guida ufficiale alle feature di IA generativa (RAG, query fan-out, AEO/GEO = SEO, contenuti non-commodity, niente pagine per ogni query di fan-out); Sez. 1: comportamento di Google con robots.txt in 5xx/429 (12 ore di stop, 30 giorni di cache, niente fallback su errori DNS). Riletti il 03/12/2026.
+
 ## 24/11/2026
 - 🟡 Sez. 12: back button hijacking, policy spam dal 13/04/2026 (applicazione dal 15/06/2026) con le FAQ aggiunte il 23/11/2026: responsabilità del sito anche per codice di piattaforme pubblicitarie, vale su Discover e da canali non Google, non per le app esterne.
 
