@@ -1,7 +1,7 @@
 # Changelog strumenti-ai
 
 ## 03/12/2026
-- 🟡 Sez. 7: sapere via Mother (03/12): Claude for Small Business (plugin di Cowork, 43 flussi dal 15/09/2026) e conoscenza aziendale di ChatGPT (Business, Enterprise, Edu dal 23/10/2025), con le pagine ufficiali rilette.
+- 🟡 Sez. 7: sapere via Mother (03/12): Claude for Small Business (plugin di Cowork; flussi e connettori [DA VERIFICARE], post Anthropic non leggibile) e conoscenza aziendale di ChatGPT (Business, Enterprise, Edu dal 23/10/2025, pagina OpenAI riletta).
 - 🟡 Sez. 4: precedenza delle impostazioni di Claude Code (gestite, riga di comando, progetto, utente), riga Setting sources, impostazioni utente e locali ignorate nelle sessioni cloud (pagina riletta il 03/12/2026); Sez. 1: Claude Managed Agents su Bedrock in anteprima pubblica e Claude on premises via AWS AI Factories (02/12/2026).
 
 ## 01/12/2026

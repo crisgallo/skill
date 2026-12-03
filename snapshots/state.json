@@ -918,7 +918,7 @@
     "01/12 🔴 sez. 1: Sonnet 4.5 ritirato dall'API il 30/11/2026 (le richieste danno errore), fast mode tolto su Opus 4.8; l'API non ha piano gratuito né crediti per gli account nuovi",
     "01/12 🔴 sez. 2: crediti API mensili inclusi (Max 100 $, Ultra 200 $, Team fino a 500 $ in comune), Fable sul Team solo sui posti Premium a metà dei limiti, Enterprise self-serve e sales-assisted; 🟡 progetti nuovi in beta su Team ed Enterprise; 🟡 sez. 6 connettori personalizzati con chiave API in intestazione",
     "03/12 🟡 sez. 4: precedenza delle impostazioni di Claude Code e impostazioni utente ignorate nelle sessioni cloud; sez. 1: Managed Agents su Bedrock e Claude on premises via AWS AI Factories (02/12)",
-    "03/12 🟡 sez. 7: sapere via Mother: Claude for Small Business (plugin di Cowork, 43 flussi dal 15/09/2026) e conoscenza aziendale di ChatGPT"
+    "03/12 🟡 sez. 7: sapere via Mother: Claude for Small Business (plugin di Cowork; numeri di flussi e connettori [DA VERIFICARE]) e conoscenza aziendale di ChatGPT (pagina OpenAI riletta)"
    ]
   },
   "prestashop": {
