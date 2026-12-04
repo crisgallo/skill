@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 04/12/2026
+- 🔴 Sez. 12: dal 16/12/2026 Google rimuove temporaneamente gli annunci Shopping (merchant, CSS e inventario locale) da Ricerca, Immagini e Lens in Italia dopo una richiesta di ingiunzione provvisoria; schede gratuite, Search, YouTube e Display continuano; budget da riassegnare prima del 16/12; esperienza Shopping nuova nello SEE a gennaio 2027 (email di servizio Google Ads del 03/12/2026).
+
 ## 03/12/2026
 - 🟡 Sez. 7: sapere via Mother (03/12): la restrizione «Sito compromesso» compare solo nella Raccolta di asset (filtro Restrizioni), non in Gestione norme.
 

@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Google Ads: regole operative
 
-**Ultima verifica delle fonti: 3 dicembre 2026.**
+**Ultima verifica delle fonti: 4 dicembre 2026.**
 
 **Cosa è cambiato (revisione del 20/09/2026, precedente 11/08/2026):**
 
@@ -259,6 +259,8 @@ Fonti ufficiali rilette il 07/10/2026 ([12497613](https://support.google.com/goo
 ---
 
 ## 12. Performance Max
+
+🔴 **Dal 16/12/2026 niente annunci Shopping sulla Ricerca Google in Italia, fino a nuovo avviso** (email di servizio «Aggiornamento sugli annunci Shopping nella Ricerca Google in Italia» di Google Ads, mandata il 03/12/2026 agli account con campagne Shopping sull'Italia e ricevuta da Cristiano; confermata da più testate di settore il 03-04/12, nessuna pagina ufficiale pubblica al 04/12/2026). In risposta a una richiesta di ingiunzione provvisoria sugli annunci Shopping, Google **rimuove temporaneamente, entro la mattina di mercoledì 16/12/2026 ora italiana, gli annunci Shopping dei commercianti, quelli dei Servizi di shopping comparativo (CSS) e gli annunci di inventario locale da Ricerca, Google Immagini e Lens in Italia**; non c'è una data di fine, Google parla di «un'esperienza pubblicitaria Shopping aggiornata in tutto lo SEE, Italia inclusa, a gennaio 2027». **Non cambiano**: le schede gratuite, gli annunci di testo Search, YouTube Shopping, Display e app, le campagne Shopping sugli altri mercati europei e globali. **Cosa fare prima del 16/12, cliente per cliente con Shopping o PMax sull'Italia**: 1) leggere il rapporto per canale (sez. 7) e stimare quanta spesa e quante conversioni stanno sulla Ricerca con il feed; 2) riassegnare quel budget a Search (anche con AI Max e feed), YouTube, Display o app, e nelle PMax aspettarsi che la spesa si sposti da sola sugli altri canali, da controllare giorno per giorno; 3) sulle offerte, budget che seguono la domanda e ROAS target meno rigidi per le feste, offerte manuali riviste; 4) **i feed in Merchant Center restano**: servono alle schede gratuite e alle campagne da feed su YouTube e Display, non si spengono; 5) avvisare il cliente oggi, con numeri suoi, e prendere nota che il calo di Shopping da metà dicembre non è un guasto del tracciamento. Da ricontrollare a gennaio 2027 cosa torna e come.
 
 Solo quello che le fonti verificate sostengono; nessuna soglia numerica inventata.
 

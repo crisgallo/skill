@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 3 dicembre 2026.**
+**Ultima verifica delle fonti: 4 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -134,6 +134,8 @@ Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagi
 
 ## 9. Collegamento con Google Ads: Shopping e Performance Max
 
+🔴 **Dal 16/12/2026 gli annunci Shopping non escono sulla Ricerca Google in Italia, fino a nuovo avviso** (email di servizio Google Ads del 03/12/2026 agli inserzionisti con Shopping sull'Italia, ricevuta da Cristiano; nessuna pagina ufficiale pubblica al 04/12/2026): per una richiesta di ingiunzione provvisoria Google toglie temporaneamente, entro la mattina del 16/12 ora italiana, gli annunci Shopping dei commercianti, quelli CSS e gli annunci di inventario locale da Ricerca, Immagini e Lens in Italia; **le schede gratuite restano**, e i feed continuano a servire alle campagne da feed su YouTube e Display e agli altri mercati; Google annuncia un'esperienza Shopping nuova in tutto lo SEE a gennaio 2027. Quindi in Merchant Center **non si spegne niente**: feed, promozioni e valutazioni continuano a lavorare sulle schede gratuite, e il calo delle conversioni Shopping da metà dicembre va letto in Google Ads (skill `google-ads-performance`, sez. 12), non come un problema del feed.
+
 - **In PMax l'account Merchant Center non si cambia dopo la creazione della campagna**: account sbagliato = campagna da rifare; si scelgono anche paese di vendita o feed label ([13717096](https://support.google.com/google-ads/answer/13717096?hl=en)). **Una sola feed label per campagna**, valida per Shopping, PMax e Demand Gen ([14994087](https://support.google.com/merchants/answer/14994087?hl=en)).
 - **Multi-paese:** si aggiungono i paesi nelle impostazioni dell'origine dati, con spedizione per ogni paese nella **stessa valuta dell'offerta**; la conversione automatica di valuta è ammessa ma l'utente capisce che non sei locale; il targeting geografico della campagna deve coprire i paesi dell'origine ([15404838](https://support.google.com/merchants/answer/15404838?hl=en)); `shopping_ads_excluded_country` per escludere un paese dagli annunci ma non dalle schede gratuite ([9837523](https://support.google.com/merchants/answer/9837523?hl=en-GB)).
 - **Prodotti disapprovati:** non servono, e in una PMax la spesa si sposta sul resto del catalogo e sugli altri canali senza alcun avviso di campagna; si controlla la scheda Prodotti della campagna cercando gli stati diversi da "Approvato" ([13359353](https://support.google.com/google-ads/answer/13359353?hl=en)). Un calo del ROAS PMax si legge prima in Merchant Center, poi in Ads.
@@ -191,7 +193,7 @@ Annunci di inventario locale e schede locali gratuite servono un negozio fisico:
 - **18/08/2026:** Content API spenta; **01/09/2026** errori progressivi (sez. 4). Nella Merchant API: sovrascrittura resi a livello offerta (`returns`), integrazione UCP, notifiche `ACCOUNT_SERVICE` ([latest updates](https://developers.google.com/merchant/api/latest-updates)).
 - **24/08/2026:** report rendimento riscritti, retroattivi al 01/07/2026 (sez. 11).
 - **Settembre 2026:** norme unificate nel Centro assistenza (sez. 12). **30/09/2026:** obbligo `pickup_cost` e `minimum_order_value` per il ritiro in negozio nel SEE (sez. 7).
-- Prossima scadenza: **31/01/2027** immagini sotto 500×500 px non più accettate (sez. 5).
+- Prossima scadenza: **31/01/2027** immagini sotto 500×500 px non più accettate (sez. 5). 🔴 **16/12/2026**: stop temporaneo degli annunci Shopping sulla Ricerca in Italia, schede gratuite invariate (sez. 9).
 
 ---
 

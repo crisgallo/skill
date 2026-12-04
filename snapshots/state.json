@@ -878,12 +878,13 @@
   },
   "google-ads-performance": {
    "dal": "2026-11-23",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "23/11 🟡 sez. 5: dal 04/02/2026 Google Ads raccoglie in automatico più eventi dal sito (richieste di rete in più)",
     "24/11 🟡 sez. 4: rettifiche delle conversioni (Ridefinisci solo valore e ROAS, Ritira anche CPA, GBRAID solo ID ordine, più rettifiche in ordine di data); import offline via Google Ads API chiuso ai nuovi utenti dal 15/06/2026, errore CUSTOMER_NOT_ALLOWLISTED_FOR_THIS_FEATURE, si passa dalla Data Manager API",
     "26/11 🟡 sez. 1: controlli di AI Max senza spegnerlo (keyword negative, esclusioni brand, corrispondenza termini spenta per gruppo, esclusioni URL, linee guida testuali); sez. 4: caricamenti offline duplicati contati una volta sola",
-    "03/12 🟡 sez. 7: sapere via Mother: restrizione «Sito compromesso» visibile solo nella Raccolta di asset"
+    "03/12 🟡 sez. 7: sapere via Mother: restrizione «Sito compromesso» visibile solo nella Raccolta di asset",
+    "04/12 🔴 sez. 12: dal 16/12/2026 Google rimuove temporaneamente gli annunci Shopping (merchant, CSS e inventario locale) da Ricerca, Immagini e Lens in Italia per una richiesta di ingiunzione provvisoria; schede gratuite, Search, YouTube, Display e gli altri mercati continuano; budget da riassegnare e offerte da rivedere prima del 16/12; esperienza Shopping nuova nello SEE a gennaio 2027 (email di servizio Google Ads del 03/12/2026)"
    ]
   },
   "brevo": {
@@ -991,9 +992,10 @@
   },
   "google-merchant-center": {
    "dal": "2026-12-03",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
-    "03/12 🟡 sez. 16 e 18: saperi via Mother: avviso «product reviews are active» e stelle su Shopping; modulo di una promozione"
+    "03/12 🟡 sez. 16 e 18: saperi via Mother: avviso «product reviews are active» e stelle su Shopping; modulo di una promozione",
+    "04/12 🔴 sez. 9 e 14: dal 16/12/2026 stop temporaneo degli annunci Shopping sulla Ricerca in Italia; in Merchant Center non si spegne niente, feed e schede gratuite restano; il calo si legge in Google Ads"
    ]
   }
  },
@@ -1447,6 +1449,11 @@
     "data": "2026-12-03",
     "mittente": "mail dal 02/12 (fatture Google Cloud e Workspace, rifiuto promozioni Merchant Center di un cliente, invito Clarity, avviso budget Harvest, messaggi eBay, biglietto Trenitalia, Substack)",
     "esito": "avvisi di account e notifiche, non newsletter di prodotto"
+   },
+   "1a23b6ff97e318ba": {
+    "data": "2026-12-03",
+    "mittente": "Google Ads (email di servizio: rimozione temporanea degli annunci Shopping dalla Ricerca in Italia dal 16/12/2026)",
+    "esito": "integrata in google-ads-performance sez. 12 e google-merchant-center sez. 9 e 14 (🔴), mail urgente del 04/12"
    }
   }
  },

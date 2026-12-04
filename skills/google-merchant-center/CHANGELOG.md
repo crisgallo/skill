@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 04/12/2026
+- 🔴 Sez. 9 e 14: dal 16/12/2026 stop temporaneo degli annunci Shopping (merchant, CSS, inventario locale) sulla Ricerca, Immagini e Lens in Italia; schede gratuite e feed restano; esperienza nuova nello SEE a gennaio 2027 (email di servizio Google Ads del 03/12/2026).
+
 ## 03/12/2026
 - 🟡 Sez. 16 e 18: saperi via Mother (03/12): avviso «product reviews are active» e stelle su Shopping gratuito e sponsorizzato; modulo di una promozione (omaggio da inventario o descritto, fine alle 00:00 del giorno scelto, nessun campo per le condizioni).
 
