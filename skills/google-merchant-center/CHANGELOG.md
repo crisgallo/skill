@@ -1,6 +1,7 @@
 # Changelog google-merchant-center
 
 ## 04/12/2026
+- 🟡 Sez. 11: report Prezzi riscritto con la scheda «How prices affect clicks» per strategia (sale prices, promozioni, cambi di prezzo, sconti automatici), pagina 9626903 riletta il 04/12.
 - 🔴 Sez. 9 e 14: dal 16/12/2026 stop temporaneo degli annunci Shopping (merchant, CSS, inventario locale) sulla Ricerca, Immagini e Lens in Italia; schede gratuite e feed restano; esperienza nuova nello SEE a gennaio 2027 (email di servizio Google Ads del 03/12/2026).
 
 ## 03/12/2026

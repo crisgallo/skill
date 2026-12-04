@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 04/12/2026
+- 🟡 Sez. 2: warm-up dell'IP dedicato da rifare dopo 30 giorni senza invii o al cambio di sottodominio, niente campagne sospese e rimesse in coda durante il warm-up (articoli aggiornati il 03/12/2026).
+
 ## 03/12/2026
 - 🟡 Sez. 3 e 5: saperi via Mother (03/12): query dei contatti al massimo 100 per pagina; blocchi a data nei template delle automazioni con time_in_location e formato di Go, data dell'evento order_completed del modulo PrestaShop.
 - 🟡 Sez. 11: il changelog Brevo del 02/12 sostituisce la voce del 30/11: API delle automazioni solo in lettura (elenco, singolo flusso, metriche), niente creazione o validazione dei flussi da API.

@@ -1,5 +1,8 @@
 # Changelog looker-studio
 
+## 04/12/2026
+- 🟡 Sez. 11: ordine di eredità dei filtri (report, pagina, gruppo, grafico), condizione sui campi dell'origine del figlio, filtri rapidi dei viewer (pagina about-filter-properties riletta il 04/12/2026).
+
 ## 24/11/2026
 - 🟡 Sez. 14: limite di 1.500 principal per la condivisione; i report in regione di residenza dati si aprono solo dal link regionale e non compaiono nella home di chi non ha Pro (pagina riletta il 24/11/2026).
 

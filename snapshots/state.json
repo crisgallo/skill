@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-03",
+  "ultima_lettura": "2026-12-04",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -837,7 +837,8 @@
     "🟡 18/10: sez. 14: pagina embed, interruttore navigazione in modalità incorporata",
     "🟡 28/10: sez. 17: pagina Improve performance del 26/10: tabelle materializzate al posto delle viste pesanti, Storage Read API con i permessi readsessions",
     "🟡 05/11: sez. 7: misure di grafo BigQuery come metriche ad aggregazione fissa",
-    "24/11 🟡 sez. 14: limite di 1.500 principal, report regionali fuori dalla home senza Pro"
+    "24/11 🟡 sez. 14: limite di 1.500 principal, report regionali fuori dalla home senza Pro",
+    "04/12 🟡 sez. 11: ordine di eredità dei filtri (report, pagina, gruppo, grafico) e filtri rapidi dei viewer"
    ]
   },
   "grafica-web-design": {
@@ -876,17 +877,6 @@
     "02/12 🟡 sez. 1: WooCommerce 11.4 in beta dal 01/12/2026 (MPN nativo, collezioni e filtri, MCP abilities), rilascio nella settimana del 14/12/2026"
    ]
   },
-  "google-ads-performance": {
-   "dal": "2026-11-23",
-   "livello": "sostanziale",
-   "voci": [
-    "23/11 🟡 sez. 5: dal 04/02/2026 Google Ads raccoglie in automatico più eventi dal sito (richieste di rete in più)",
-    "24/11 🟡 sez. 4: rettifiche delle conversioni (Ridefinisci solo valore e ROAS, Ritira anche CPA, GBRAID solo ID ordine, più rettifiche in ordine di data); import offline via Google Ads API chiuso ai nuovi utenti dal 15/06/2026, errore CUSTOMER_NOT_ALLOWLISTED_FOR_THIS_FEATURE, si passa dalla Data Manager API",
-    "26/11 🟡 sez. 1: controlli di AI Max senza spegnerlo (keyword negative, esclusioni brand, corrispondenza termini spenta per gruppo, esclusioni URL, linee guida testuali); sez. 4: caricamenti offline duplicati contati una volta sola",
-    "03/12 🟡 sez. 7: sapere via Mother: restrizione «Sito compromesso» visibile solo nella Raccolta di asset",
-    "04/12 🔴 sez. 12: dal 16/12/2026 Google rimuove temporaneamente gli annunci Shopping (merchant, CSS e inventario locale) da Ricerca, Immagini e Lens in Italia per una richiesta di ingiunzione provvisoria; schede gratuite, Search, YouTube, Display e gli altri mercati continuano; budget da riassegnare e offerte da rivedere prima del 16/12; esperienza Shopping nuova nello SEE a gennaio 2027 (email di servizio Google Ads del 03/12/2026)"
-   ]
-  },
   "brevo": {
    "dal": "2026-11-24",
    "livello": "minore",
@@ -899,7 +889,8 @@
     "01/12 🟡 sez. 1: articolo sui piani aggiornato il 30/11: Free 300 invii al giorno non cumulabili, funzioni Enterprise, da annuale a mensile solo cancellando",
     "02/12 🟡 sez. 8: stati Action required e Resubmission required della registrazione del Sender ID SMS",
     "03/12 🟡 sez. 11: il changelog del 02/12 riduce le API delle automazioni a tre endpoint di sola lettura, sostituendo la voce del 30/11",
-    "03/12 🟡 sez. 3 e 5: saperi via Mother: query dei contatti al massimo 100 per pagina; blocchi a data nei template delle automazioni"
+    "03/12 🟡 sez. 3 e 5: saperi via Mother: query dei contatti al massimo 100 per pagina; blocchi a data nei template delle automazioni",
+    "04/12 🟡 sez. 2: warm-up dell'IP dedicato da rifare dopo 30 giorni senza invii o al cambio di sottodominio, niente campagne sospese e rimesse in coda durante il warm-up"
    ]
   },
   "meta-ads-performance": {
@@ -919,7 +910,8 @@
     "01/12 🔴 sez. 1: Sonnet 4.5 ritirato dall'API il 30/11/2026 (le richieste danno errore), fast mode tolto su Opus 4.8; l'API non ha piano gratuito né crediti per gli account nuovi",
     "01/12 🔴 sez. 2: crediti API mensili inclusi (Max 100 $, Ultra 200 $, Team fino a 500 $ in comune), Fable sul Team solo sui posti Premium a metà dei limiti, Enterprise self-serve e sales-assisted; 🟡 progetti nuovi in beta su Team ed Enterprise; 🟡 sez. 6 connettori personalizzati con chiave API in intestazione",
     "03/12 🟡 sez. 4: precedenza delle impostazioni di Claude Code e impostazioni utente ignorate nelle sessioni cloud; sez. 1: Managed Agents su Bedrock e Claude on premises via AWS AI Factories (02/12)",
-    "03/12 🟡 sez. 7: sapere via Mother: Claude for Small Business (plugin di Cowork; numeri di flussi e connettori [DA VERIFICARE]) e conoscenza aziendale di ChatGPT (pagina OpenAI riletta)"
+    "03/12 🟡 sez. 7: sapere via Mother: Claude for Small Business (plugin di Cowork; numeri di flussi e connettori [DA VERIFICARE]) e conoscenza aziendale di ChatGPT (pagina OpenAI riletta)",
+    "04/12 🟡 sez. 4: Claude Code 2.1.336 (hook e status line dall'Enterprise Admin Console, ricerca in /help, timeout dei comandi in background nelle sessioni cloud, computer use macOS più stretto)"
    ]
   },
   "prestashop": {
@@ -955,7 +947,8 @@
    "voci": [
     "01/12 🔴 sez. 1: pagina Sponsored Business Agent aggiornata il 30/11/2026: obiettivo Conversion optimization e «Enable agent chats» obbligatori; collegamento del Business Agent di Business Hub all'account Ads (Connect ad account, il profilo viene assegnato per sempre all'organizzazione dell'account, un solo profilo per account, conferma con il cliente prima)",
     "02/12 🟡 sez. 3: feed CSV/TXT con «Keep products from expiring» acceso di default (spento, scadenza a 14 giorni); 🟡 sez. 11: pagina API Bidding and budgets riscritta, finestra 18/11-31/12 in cui max_bid_micros può diventare un target, controllo di bidding_config prima dell'attivazione",
-    "03/12 🟡 sez. 1: Agent builder propone Business info e Guidelines dal sito, domande di prova, pubblicare l'agente non avvia inserzioni"
+    "03/12 🟡 sez. 1: Agent builder propone Business info e Guidelines dal sito, domande di prova, pubblicare l'agente non avvia inserzioni",
+    "04/12 🔴 sez. 3: le campagne da product feed puntano o escludono anche stati o regioni, mercati e codici postali, non più il solo paese (pagina Create campaigns aggiornata il 03/12/2026; Italia da provare sul pannello)"
    ]
   },
   "gtm": {
@@ -991,11 +984,10 @@
    ]
   },
   "google-merchant-center": {
-   "dal": "2026-12-03",
-   "livello": "sostanziale",
+   "dal": "2026-12-04",
+   "livello": "minore",
    "voci": [
-    "03/12 🟡 sez. 16 e 18: saperi via Mother: avviso «product reviews are active» e stelle su Shopping; modulo di una promozione",
-    "04/12 🔴 sez. 9 e 14: dal 16/12/2026 stop temporaneo degli annunci Shopping sulla Ricerca in Italia; in Merchant Center non si spegne niente, feed e schede gratuite restano; il calo si legge in Google Ads"
+    "04/12 🟡 sez. 11: report Prezzi riscritto con la scheda «How prices affect clicks» per strategia (pagina 9626903)"
    ]
   }
  },
@@ -1003,10 +995,10 @@
   "brevo": "2026-11-23",
   "google-search-console": "2026-11-23",
   "seo-tecnica": "2026-09-25",
-  "google-ads-performance": "2026-11-23",
+  "google-ads-performance": "2026-12-04",
   "looker-studio": "2026-09-29",
   "trustpilot": "2026-11-23",
-  "google-merchant-center": "2026-11-23",
+  "google-merchant-center": "2026-12-04",
   "sviluppo-web": "2026-10-22",
   "cristiano-gallinelli-persona": "2026-11-30",
   "chatgpt-ads-performance": "2026-11-30",
@@ -1031,7 +1023,7 @@
   "consent-mode-privacy": "2026-11-23"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-03",
+  "ultima_lettura": "2026-12-04",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1454,6 +1446,11 @@
     "data": "2026-12-03",
     "mittente": "Google Ads (email di servizio: rimozione temporanea degli annunci Shopping dalla Ricerca in Italia dal 16/12/2026)",
     "esito": "integrata in google-ads-performance sez. 12 e google-merchant-center sez. 9 e 14 (🔴), mail urgente del 04/12"
+   },
+   "giro-2026-12-04": {
+    "data": "2026-12-04",
+    "mittente": "altre mail dal 03/12 (fatture Google Cloud e Workspace, invito Looker Studio di un cliente, avviso Search Console su un sito di un cliente, accesso Uptime Robot, statistiche Substack, promozioni Merchant rifiutate)",
+    "esito": "avvisi di account e notifiche, non newsletter di prodotto"
    }
   }
  },

@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 04/12/2026
+- 🟡 Sez. 4: Claude Code 2.1.336 (hook e status line dall'Enterprise Admin Console, ricerca in /help, BASH_DEFAULT_BACKGROUND_TIMEOUT_MS per le sessioni cloud, computer use macOS più stretto), changelog letto il 04/12/2026.
+
 ## 03/12/2026
 - 🟡 Sez. 7: sapere via Mother (03/12): Claude for Small Business (plugin di Cowork; flussi e connettori [DA VERIFICARE], post Anthropic non leggibile) e conoscenza aziendale di ChatGPT (Business, Enterprise, Edu dal 23/10/2025, pagina OpenAI riletta).
 - 🟡 Sez. 4: precedenza delle impostazioni di Claude Code (gestite, riga di comando, progetto, utente), riga Setting sources, impostazioni utente e locali ignorate nelle sessioni cloud (pagina riletta il 03/12/2026); Sez. 1: Claude Managed Agents su Bedrock in anteprima pubblica e Claude on premises via AWS AI Factories (02/12/2026).

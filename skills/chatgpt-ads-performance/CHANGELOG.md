@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 04/12/2026
+- 🔴 Sez. 3: le campagne da product feed ora puntano o escludono anche stati o regioni, mercati e codici postali, non più il solo paese (pagina Create campaigns aggiornata il 03/12/2026).
+
 ## 03/12/2026
 - 🟡 Sez. 1: pagina Sponsored Business Agent riletta il 03/12: bozza di Business info e Guidelines dal sito, domande di prova, pubblicare l'agente non avvia inserzioni.
 

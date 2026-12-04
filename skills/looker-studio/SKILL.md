@@ -5,7 +5,7 @@ description: "Regole operative verificate per costruire e mantenere report mensi
 
 # Looker Studio (Data Studio): regole operative
 
-**Ultima verifica delle fonti: 24 novembre 2026.**
+**Ultima verifica delle fonti: 4 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -131,7 +131,7 @@ description: "Regole operative verificate per costruire e mantenere report mensi
 
 ## 11. Filtri, controlli, parametri
 
-- I **filtri a livello di report** valgono **solo per i componenti che usano l'origine dati predefinita del report**; un grafico su un'altra origine va filtrato a livello di grafico ([about-filter-properties](https://docs.cloud.google.com/data-studio/about-filter-properties)). Limiti: **10 clausole OR** per filtro, **75 clausole** per componente; dimensioni e metriche **non si mischiano in una clausola OR**; i filtri agiscono per **ID campo**, non per nome visualizzato.
+- I **filtri a livello di report** valgono **solo per i componenti che usano l'origine dati predefinita del report**; un grafico su un'altra origine va filtrato a livello di grafico (🟡 pagina riletta il 04/12/2026: l'ordine di eredità è **report > pagina > gruppo > grafico o controllo**, e un componente figlio eredita il filtro del padre solo se le dimensioni e le metriche del filtro esistono nella sua origine dati; i viewer non toccano i filtri salvati ma, con la barra dei filtri accesa, applicano **filtri rapidi** temporanei) ([about-filter-properties](https://docs.cloud.google.com/data-studio/about-filter-properties)). Limiti: **10 clausole OR** per filtro, **75 clausole** per componente; dimensioni e metriche **non si mischiano in una clausola OR**; i filtri agiscono per **ID campo**, non per nome visualizzato.
 - **Filtri (proprietà)** li vede solo l'editor; **controlli filtro** li muove il cliente. Dal gennaio 2026 i controlli possono filtrare **grafici su origini diverse** ("Filtra fra origini dati"): un solo menu a tendina Campagna può filtrare Ads e GA4 se i campi si chiamano allo stesso modo o vengono mappati ([use-controls-across-data-sources](https://docs.cloud.google.com/data-studio/use-controls-across-data-sources)).
 - **Parametri**: testo, numero, booleano; nascono nell'origine dati e si sovrascrivono lungo report → pagina → gruppo → grafico; si passano nell'URL (`params=` con JSON URL-encoded) solo per i parametri spuntati in **Risorsa → Gestisci variabili (parametri)** ([parameters](https://docs.cloud.google.com/looker/docs/studio/parameters)). Uso tipico: un parametro "obiettivo mensile" per la scorecard di avanzamento, oppure il tipo di ricerca Search Console scelto dal cliente.
 
