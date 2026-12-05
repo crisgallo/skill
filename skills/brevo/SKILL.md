@@ -5,7 +5,7 @@ description: "Regole operative verificate per gestire Brevo (ex Sendinblue) su u
 
 # Brevo: regole operative
 
-**Ultima verifica delle fonti: 4 dicembre 2026.**
+**Ultima verifica delle fonti: 5 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -168,7 +168,7 @@ Fonti lette il 25/09/2026 ([4409354969746](https://help.brevo.com/hc/en-us/artic
 - **Template**: quelli creati in Marketing → Templates si usano in campagne, automazioni e transazionali; le email delle automazioni partono comunque via SMTP Brevo ([360019789080](https://help.brevo.com/hc/en-us/articles/360019789080)).
 - **Log**: Transactional → Logs, filtrabili per destinatario, evento, mittente, tag; export CSV fino a 200.000 righe; conservati senza limite salvo retention personalizzata; **sopra 10 milioni di eventi email, gli eventi più vecchi di 24 mesi vengono cancellati** (retention estesa solo Enterprise, 20% della spesa). Per filtrare le email delle automazioni si usa un mittente o un tag dedicato ([360021533839](https://help.brevo.com/hc/en-us/articles/360021533839), [19317424653586](https://help.brevo.com/hc/en-us/articles/19317424653586)).
 - **Reputazione "separata"**: sugli IP condivisi marketing e transazionali viaggiano sullo stesso pool; la separazione vera è a livello di **mittente e sottodominio** (es. `ordini@t.dominio.it` vs `news@m.dominio.it`) e, con Enterprise, di IP dedicato. La sospensione della piattaforma transazionale è distinta da quella delle campagne e si sblocca solo dal supporto ([360017299259](https://help.brevo.com/hc/en-us/articles/360017299259)). Il report transazionale ha le sue statistiche (bounce, blocked, complaint) e webhook in tempo reale ([208858829](https://help.brevo.com/hc/en-us/articles/208858829)).
-- L'header List-Unsubscribe è presente **anche sulle transazionali**; sostituirlo con List-Help è possibile solo su Enterprise e solo per email prive di contenuto promozionale ([19100260472850](https://help.brevo.com/hc/en-us/articles/19100260472850)). Le transazionali con un'offerta dentro sono marketing per Gmail.
+- L'header List-Unsubscribe è presente **anche sulle transazionali**; sostituirlo con List-Help è possibile solo su Enterprise e solo per email prive di contenuto promozionale ([19100260472850](https://help.brevo.com/hc/en-us/articles/19100260472850)). Le transazionali con un'offerta dentro sono marketing per Gmail. 🟡 Articolo aggiornato il 04/12/2026 (letto via API Zendesk il 05/12): il List-Help è un header con link mailto o https che **non crea il pulsante nella casella**, quindi sparisce anche la disiscrizione a un clic di Gmail; si può chiedere solo per transazionali **avviate dal destinatario** (attivazione, conferma d'ordine, reset password) senza alcun contenuto promozionale, la richiesta passa dal Customer Success Manager ed è valutata caso per caso, senza garanzia; una transazionale senza List-Unsubscribe deve avere il List-Help per restare conforme alla Certified Senders Alliance.
 
 ---
 

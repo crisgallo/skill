@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 05/12/2026
+- 🟡 Sez. 11: pagina Insights queries riscritta (ambito dall'endpoint, aggregation_level, time_granularity con none per i totali), riletta il 05/12/2026.
+
 ## 04/12/2026
 - 🔴 Sez. 3: le campagne da product feed ora puntano o escludono anche stati o regioni, mercati e codici postali, non più il solo paese (pagina Create campaigns aggiornata il 03/12/2026).
 

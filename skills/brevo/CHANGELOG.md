@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 05/12/2026
+- 🟡 Sez. 7: header List-Help al posto di List-Unsubscribe solo su Enterprise, per transazionali avviate dal destinatario senza promozione, richiesta via CSM; niente disiscrizione a un clic in Gmail (articolo aggiornato il 04/12/2026).
+
 ## 04/12/2026
 - 🟡 Sez. 2: warm-up dell'IP dedicato da rifare dopo 30 giorni senza invii o al cambio di sottodominio, niente campagne sospese e rimesse in coda durante il warm-up (articoli aggiornati il 03/12/2026).
 

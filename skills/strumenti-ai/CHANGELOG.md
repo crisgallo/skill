@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 05/12/2026
+- 🟡 Sez. 6: guida ai connettori personalizzati riscritta (Custom > Web, Auto-connect, client OAuth CIMD/DCR/proprio con redirect, API key con «Send as», intestazioni extra), riletta il 05/12/2026.
+
 ## 04/12/2026
 - 🟡 Sez. 4: Claude Code 2.1.336 (hook e status line dall'Enterprise Admin Console, ricerca in /help, BASH_DEFAULT_BACKGROUND_TIMEOUT_MS per le sessioni cloud, computer use macOS più stretto), changelog letto il 04/12/2026.
 
