@@ -5,7 +5,7 @@ description: "Regole operative verificate di grafica e web design per chi commis
 
 # Grafica e web design: regole operative
 
-**Ultima verifica delle fonti: 13 novembre 2026.**
+**Ultima verifica delle fonti: 6 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -44,6 +44,9 @@ description: "Regole operative verificate di grafica e web design per chi commis
 - **Licenze**: i font di Google Fonts sono sotto **SIL Open Font License 1.1** (26/02/2007): uso commerciale, in loghi, siti, stampa e app, modifica e ridistribuzione permessi; il nome riservato non si riusa per una versione modificata ([OFL](https://openfontlicense.org/)). I font commerciali (Adobe Fonts, foundry) hanno licenze separate per web, desktop, app e numero di visualizzazioni: si chiede al grafico **quale licenza copre l'uso web** prima di andare online, e si tiene la ricevuta.
 - 📌 **Il brand kit del Collettivo** (`reference_collettivo_brand_dna.md`, giugno 2026): una sola famiglia, **Archivo** (grotesque, Omnibus-Type, OFL): Light 300 per titoli e display, Regular 400 per il corpo, Medium 500 per l'interfaccia scura, SemiBold 600 per l'interfaccia chiara e le etichette maiuscole con tracking largo.
 - 📌 Il testo nelle grafiche segue le regole di scrittura di Cristiano (`cristiano-gallinelli-persona`, riga sulla punteggiatura): niente trattino lungo, niente due punti a raffica, niente telegramma; nei titoli di checklist e file niente `|` come separatore.
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 02-03/12/2026, ricevute il 06/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Rubik Black ed ExtraBold: simbolo dell'euro impastato.** In questi due pesi il glifo «€» ha le barre orizzontali fuse col corpo e nei titoli il prezzo si legge male. Correzione usata: copie dei due font con il glifo € preso da Rubik Bold, caricate dagli script che generano le grafiche. Vale per social, inserzioni, newsletter e banner; prima di usare un peso pesante per un prezzo si guarda il glifo € alla dimensione reale (03/12/2026).
 
 ## 4. Layout, griglie e dispositivi
 

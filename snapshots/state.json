@@ -846,7 +846,8 @@
    "livello": "minore",
    "voci": [
     "🟡 17/10: sez. 9: carta intestata di Cristiano (regola del 16/10): strumento, font e colori dell'identità del blog",
-    "13/11 🟡 sez. 2: CSS Color 4, CRD del 12/11/2026"
+    "13/11 🟡 sez. 2: CSS Color 4, CRD del 12/11/2026",
+    "06/12 🟡 sez. 3: sapere via Mother: glifo € impastato in Rubik Black ed ExtraBold, si prende da Rubik Bold"
    ]
   },
   "sviluppo-web": {
@@ -991,7 +992,15 @@
    "dal": "2026-12-04",
    "livello": "minore",
    "voci": [
-    "04/12 🟡 sez. 11: report Prezzi riscritto con la scheda «How prices affect clicks» per strategia (pagina 9626903)"
+    "04/12 🟡 sez. 11: report Prezzi riscritto con la scheda «How prices affect clicks» per strategia (pagina 9626903)",
+    "06/12 🟡 sez. 12: sapere via Mother: promozione con omaggio, cosa controlla la revisione (descrizione piena, regalo nell'HTML servito, conferma esplicita nel carrello)"
+   ]
+  },
+  "social-media-manager": {
+   "dal": "2026-12-06",
+   "livello": "minore",
+   "voci": [
+    "06/12 🟡 sez. 5: sapere via Mother: da Business Suite i caroselli Instagram programmati restano quadrati anche con ritaglio 4:5, storie portate a 1152×2048, anteprima reel 720×1280"
    ]
   }
  },

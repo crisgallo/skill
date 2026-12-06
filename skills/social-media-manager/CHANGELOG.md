@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 06/12/2026
+- 🟡 Sez. 5: sapere via Mother (06/12): da Business Suite i caroselli Instagram programmati restano quadrati anche con ritaglio 4:5 (si impaginano a 1440×1440), le storie 1440×2560 vengono portate a 1152×2048 senza tagli, l'anteprima dei reel è 720×1280.
+
 ## 30/11/2026
 - 🔴 Sez. 7: prima di proporre un commento si guardano immagini, grafici, video e documenti del post, non solo il testo (`feedback_commenti_guardare_immagini.md`, 29/11).
 - 🔴 Sez. 7: commenti e risposte su ogni canale li pubblica solo Cristiano: testi tutti insieme in chat, poi col permesso scritti nelle caselle, schede lasciate aperte, mai premuto «Pubblica» (`feedback_commenti_li_pubblica_cris.md`, 29/11).

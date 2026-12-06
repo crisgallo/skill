@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 4 dicembre 2026.**
+**Ultima verifica delle fonti: 6 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -177,6 +177,9 @@ Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagi
 📌 **Verificato in pratica dalle chat di progetto (sapere `merchant_center.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Promozioni con omaggio.** Il titolo dice il prodotto regalato, l'omaggio va indicato nel carrello o nel checkout, l'Italia è ammessa, la promozione si invia almeno 24 ore prima e l'approvazione richiede 24-72 ore: un omaggio a sorpresa non passa ([2877565](https://support.google.com/merchants/answer/2877565), [2877578](https://support.google.com/merchants/answer/2877578), [7322422](https://support.google.com/merchants/answer/7322422), lette il 06/11/2026).
 - **«Pubblicità personalizzata: difficoltà personali».** Limita solo il remarketing dinamico in Italia; Shopping, PMax e schede gratuite restano attivi. Dipende dal contenuto di titoli e pagine, non dalla categoria Google: più della metà dei prodotti limitati era già in «Vitamine e integratori». Cambiare la categoria non la toglie e non va usata per aggirarla; il ricorso sarebbe falso, perché sono davvero prodotti per la salute (e-commerce, 16/10/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 02-03/12/2026, ricevute il 06/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Promozione con omaggio: cosa serve per passare la revisione.** Tipo «Altro regalo (descrivi)», tre rifiuti di fila su un e-commerce: 1) «Regalo non chiaro nella promozione» con la descrizione del regalo vuota e il regalo assente nella cassa: si scrive la descrizione col nome del prodotto, poi «Confermo di aver risolto…» e «Richiedi revisione», senza passkey; 2) «Regalo o servizio inesistente o sbagliato», norme approvate e SKU no: il riquadro del regalo lo inseriva un JavaScript del tema e **l'HTML di carrello e cassa letto con curl non conteneva il regalo**; 3) riquadro scritto dal server nell'HTML (in PrestaShop sull'hook `actionOutputHTMLBefore`): di nuovo «Regalo non chiaro», con un controllo manuale che chiede **una conferma chiara nel carrello o nella cassa che il regalo è stato aggiunto**, non un riquadro che lo annuncia. Regola pratica: descrizione del regalo sempre piena, regalo nell'HTML servito e non solo via JavaScript, conferma esplicita nel carrello sopra soglia o **regalo come riga vera del carrello**. Nel caso la promozione è stata lasciata rifiutata (02-03/12/2026).
 
 ---
 

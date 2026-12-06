@@ -5,7 +5,7 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 
 # Social media manager (Facebook, Instagram, LinkedIn): regole operative
 
-**Ultima verifica delle fonti: 26 novembre 2026.**
+**Ultima verifica delle fonti: 6 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -101,6 +101,9 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 📌 **Verificato in pratica dalle chat di progetto (sapere `linkedin_profilo_e_articoli.md e meta_social_organico.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Business Suite senza Instagram collegato.** Lo strumento delle storie risponde «Selezione precedente non disponibile: nessuna Pagina Facebook o profilo Instagram per …», anche col link diretto all'asset. Con Instagram non collegato a Business Suite la storia dal browser non si può né pubblicare né programmare (Blog, 13/11/2026).
 - **Business Suite, fermare un post programmato.** «Gestisci post > Sposta nelle bozze» toglie il post dalla programmazione senza cancellarlo. In «Programmati» restano per un giorno righe «Pubblicazione non riuscita» (residui annullati), poi spariscono; il post non esce (verificato su Facebook e Instagram). Un post programmato con più foto esce su Facebook come collage, non come carosello (normale per l'organico) (e-commerce, 19-20/10/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 02-03/12/2026, ricevute il 06/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
+- **Meta Business Suite, misure reali dei contenuti programmati.** Programmando dallo Strumento di pianificazione, un **carosello Instagram resta quadrato** nei dettagli del post (1080×1080 o 1440×1440) anche scegliendo il ritaglio 4:5, e un secondo tentativo non lo tiene in 4:5; il post Instagram a immagine singola resta 4:5. Ha funzionato rifare le slide a 1440×1440 e riprogrammarle: un carosello da programmare da Business Suite si impagina quadrato, e dopo il salvataggio si rileggono le misure nei dettagli del post. Le **storie** preparate a 1440×2560 e caricate da «Crea storia» vengono portate a 1152×2048, immagine intera, senza tagli. L'anteprima di un **reel** programmato è 720×1280 anche con file 1080×1920 (solo l'anteprima). I post Facebook non sono stati misurati (03/12/2026).
 
 ## 6. Trasparenza delle collaborazioni commerciali (Italia)
 

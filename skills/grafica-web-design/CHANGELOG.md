@@ -1,5 +1,8 @@
 # Changelog grafica-web-design
 
+## 06/12/2026
+- 🟡 Sez. 3: sapere via Mother (06/12): in Rubik Black ed ExtraBold il glifo € è impastato, si sostituisce con quello di Rubik Bold nelle grafiche con prezzi.
+
 ## 13/11/2026
 - 🟡 Sez. 2: CSS Color 4, nuova Candidate Recommendation Draft del 12/11/2026 (nessuna regola cambia). Data in cima al 13/11/2026.
 
