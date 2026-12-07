@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-06",
+  "ultima_lettura": "2026-12-07",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -676,8 +676,8 @@
     "esito": "30/11: regola globale di Cristiano del 29/11: integrata in trello sez. 5 (voci su Trello); il resto è di processo"
    },
    "feedback_autocorreggersi_sempre.md": {
-    "modificato": "2026-11-29",
-    "esito": "30/11: regola globale di processo (autocorrezione della regia Mother, segnali.py): non riguarda le skill del repo, solo registrata"
+    "modificato": "2026-12-06",
+    "esito": "07/12: versione del 06/12 con i casi del 29/11 e del 06/12 (blocchi in segnali.py): regola di processo della regia, solo registrata"
    },
    "feedback_motivo_natale_dicembre.md": {
     "modificato": "2026-12-01",
@@ -694,6 +694,10 @@
    "feedback_tabella_vera_cosa_contiene.md": {
     "modificato": "2026-12-01",
     "esito": "02/12: regola LOCALE del progetto e-commerce (grafica di dicembre, taglio del marchio, pulizia del modulo CSS, tabelle delle etichette): non riguarda le skill del repo, solo registrata"
+   },
+   "feedback_regola_senza_controllo.md": {
+    "modificato": "2026-12-06",
+    "esito": "07/12: regola globale di processo della regia (ogni regola mancata prende un blocco in uno script o hook, regola_mancata.py, sfuggite dal 06/12): non riguarda le skill del repo, solo registrata; il blocco sui solleciti delle candidature a 30 giorni conferma la regola 2 già in trello sez. 7"
    }
   }
  },
@@ -1036,7 +1040,7 @@
   "consent-mode-privacy": "2026-11-23"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-06",
+  "ultima_lettura": "2026-12-07",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1474,6 +1478,11 @@
     "data": "2026-12-06",
     "mittente": "una sola mail dal 05/12 (newsletter Substack personale)",
     "esito": "non pertinente"
+   },
+   "giro-2026-12-07": {
+    "data": "2026-12-07",
+    "mittente": "mail dal 06/12 (rapporti mensili Google Business Profile, referral Workspace, vendite e proposte eBay, Substack, LinkedIn)",
+    "esito": "avvisi di account e notifiche, non newsletter di prodotto"
    }
   }
  },
