@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 07/12/2026
+- 🔴 Sez. 3: il percorso per caricare una skill su claude.ai è l'indirizzo diretto claude.ai/customize/skills («+», «Upload a skill», con l'esecuzione del codice accesa), non una voce «Personalizza > Skill» del menu (Cristiano, 07/12/2026, via Mother; centro assistenza letto dalla regia).
+
 ## 05/12/2026
 - 🟡 Sez. 6: guida ai connettori personalizzati riscritta (Custom > Web, Auto-connect, client OAuth CIMD/DCR/proprio con redirect, API key con «Send as», intestazioni extra), riletta il 05/12/2026.
 
