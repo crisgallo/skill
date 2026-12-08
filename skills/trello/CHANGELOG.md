@@ -1,5 +1,8 @@
 # Changelog trello
 
+## 08/12/2026
+- 🔴 Sez. 5: dal 07/12/2026 la data su Trello solo sulle scadenze vere e sugli appuntamenti, ogni data vuol dire «entro quel giorno», gli altri task senza data (Cristiano, 07/12, versione del 07/12 di feedback_pianificazione_spazio_calendario.md).
+
 ## 30/11/2026
 - 🔴 Sez. 5: una domanda di Cristiano non è un ordine, nessuna voce aperta, spostata o chiusa senza ordine o permesso (regola globale del 29/11, `feedback_domanda_non_e_ordine.md`).
 - 🔴 Sez. 6: un incidente (sito compromesso, guasto che tocca il cliente) si racconta per intero in un commento sulla card del progetto, aggiornato a ogni svolta (`feedback_incidente_resoconto_su_trello.md`, 29/11).

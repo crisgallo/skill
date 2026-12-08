@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 08/12/2026
+- 🟡 Sez. 11: pagina Ads Manager Beta overview aggiornata il 07/12: impostazioni account con membri, permessi, chiavi API, fatturazione e registro modifiche.
+
 ## 05/12/2026
 - 🟡 Sez. 11: pagina Insights queries riscritta (ambito dall'endpoint, aggregation_level, time_granularity con none per i totali), riletta il 05/12/2026.
 

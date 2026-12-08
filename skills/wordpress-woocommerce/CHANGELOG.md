@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 08/12/2026
+- 🟡 Sez. 2: WooCommerce 11.3.1, sezione nuova del post ufficiale: i moduli di registrazione personalizzati che passano dal gestore di My Account vengono rifiutati se la creazione account nella pagina Il mio account è spenta; da provare dopo l'aggiornamento.
+
 ## 05/12/2026
 - 🟡 Sez. 2: Stripe Gateway, la password nei metadati riguarda solo la 10.9.0 ma le altre falle toccano anche le versioni più vecchie, chiuse solo in 11.1.2 e 11.2.0 (risposta di Automattic del 04/12/2026).
 

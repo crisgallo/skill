@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 08/12/2026
+- 🟡 Sez. 7: tabella avanzata dei costi di spedizione: limiti di 50 righe, 50 colonne e 2 dimensioni, oltre serve la Merchant API (pagina 6069284, versione dell'08/12).
+
 ## 06/12/2026
 - 🟡 Sez. 12: sapere via Mother (06/12): promozione con omaggio rifiutata tre volte, cosa controlla la revisione (descrizione del regalo, regalo nell'HTML servito e non via JavaScript, conferma esplicita nel carrello o riga vera del carrello).
 

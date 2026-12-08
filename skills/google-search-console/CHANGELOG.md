@@ -1,5 +1,8 @@
 # Changelog google-search-console
 
+## 08/12/2026
+- 🟡 Sez. 4: pagina delle anomalie riletta l'08/12: dal 05/12/2026 la classificazione più precisa delle query di brand può abbassare clic e impressioni filtrati per brand; discontinuità da annotare nel report.
+
 ## 02/12/2026
 - 🟡 Sez. 4: scheda Search generative AI features del rapporto Insights con quota di impressioni a fasce di 20 punti (minimo 100 impressioni) e sezione «Measure visibility» della guida all'IA generativa, rilette il 02/12/2026.
 

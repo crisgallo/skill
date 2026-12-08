@@ -1,5 +1,8 @@
 # Changelog google-cloud
 
+## 08/12/2026
+- 🟡 Sez. 10: tools-safety riletta l'08/12: requisiti dell'eccezione per uso interno (stessa organizzazione, super amministratore, OAuth interno o account di servizio, nessun accesso a terzi).
+
 ## 02/12/2026
 - 🟡 Sez. 10: pagina tools-safety riletta il 02/12: agenti esterni su REST API fermi alle quote Standard dal 01/02/2027, eccezione per uso interno, iscrizione prima della fatturazione.
 

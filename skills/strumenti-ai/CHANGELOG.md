@@ -1,5 +1,9 @@
 # Changelog strumenti-ai
 
+## 08/12/2026
+- 🟡 Sez. 3: pagina Using skills riletta l'08/12: in Cowork la directory dell'organizzazione si apre da «Customize» (o «Explore») nella barra laterale e poi «+».
+- 🟡 Sez. 4: Claude Code 2.1.339: Haiku 5.5 su Bedrock, Vertex e Foundry; avviso al cambio di account; fine del controllo di sicurezza integrato della modalità auto.
+
 ## 07/12/2026
 - 🔴 Sez. 3: il percorso per caricare una skill su claude.ai è l'indirizzo diretto claude.ai/customize/skills («+», «Upload a skill», con l'esecuzione del codice accesa), non una voce «Personalizza > Skill» del menu (Cristiano, 07/12/2026, via Mother; centro assistenza letto dalla regia).
 

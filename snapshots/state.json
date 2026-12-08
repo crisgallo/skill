@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-07",
+  "ultima_lettura": "2026-12-08",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -280,8 +280,8 @@
     "esito": "regola di processo, ritocco di sincronizzazione"
    },
    "feedback_pianificazione_spazio_calendario.md": {
-    "modificato": "2026-11-26",
-    "esito": "27/11: versione del 26/11 (37.770 byte): regola del 24/11 sulla scadenza già integrata il 24/11; task 1.42 (buongiorno senza ripianificazione, buonanotte che non sposta più) è strumento di Mother, non integrato"
+    "modificato": "2026-12-07",
+    "esito": "08/12: versione del 07/12 (39.281 byte): nuova sezione «Su Trello la data solo alle scadenze vere e agli appuntamenti (07/12/2026, task 1.144)», regola globale di Cristiano integrata in trello sez. 5 📌 🔴; il resto (date_trello.py, registro dell'agenda) è strumento di Mother"
    },
    "feedback_trello_hub_promemoria.md": {
     "modificato": "2026-11-17",
@@ -388,8 +388,8 @@
     "esito": "regola di processo (chiedere il testo esatto dell errore); letta il 13/10/2026 nella cartella di memoria del 12/10, datata maggio-settembre 2026, non integrata"
    },
    "feedback_competenze_cowork_plugin.md": {
-    "modificato": "2026-11-16",
-    "esito": "17/11: Competenze dell'app desktop da plugin o da Personalizza > Competenze, ~/.claude/skills ignorata: integrata in strumenti-ai sez. 7"
+    "modificato": "2026-12-07",
+    "esito": "08/12: versione del 07/12 (2.316 byte, due copie su Drive): aggiunta la nota «percorso superato il 07/12/2026: oggi claude.ai/customize/skills», già integrata il 07/12 in strumenti-ai sez. 3; nulla di nuovo"
    },
    "feedback_link_cleanup_session_memory_gap.md": {
     "modificato": "2026-10-12",
@@ -880,12 +880,13 @@
     "24/11 🟡 sez. 1: WordPress 7.2 compatibile con PHP 8.6 dalla Beta 5 (nota del 23/11/2026); sez. 10: Email Design di WordPress.com (Aspetto → Design dell'e-mail)",
     "25/11 🟡 sez. 6: sapere via Mother: Redirection confronta la query in modo esatto, URL rediretto con UTM o fbclid risponde 404",
     "02/12 🟡 sez. 1: WooCommerce 11.4 in beta dal 01/12/2026 (MPN nativo, collezioni e filtri, MCP abilities), rilascio nella settimana del 14/12/2026",
-    "05/12 🟡 sez. 2: Stripe Gateway, la password nei metadati riguarda solo la 10.9.0 ma le altre falle toccano anche le versioni più vecchie, chiuse solo in 11.1.2 e 11.2.0"
+    "05/12 🟡 sez. 2: Stripe Gateway, la password nei metadati riguarda solo la 10.9.0 ma le altre falle toccano anche le versioni più vecchie, chiuse solo in 11.1.2 e 11.2.0",
+    "🟡 Sez. 2: WooCommerce 11.3.1, i moduli di registrazione personalizzati vengono rifiutati se la creazione account nella pagina Il mio account è spenta"
    ]
   },
   "brevo": {
    "dal": "2026-11-24",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "24/11 🟡 sez. 11: changelog del 23/11/2026, sezione Brevo MCP (connettore nel marketplace di Claude, connessione diretta con chiave MCP)",
     "24/11 🟡 sez. 2: sapere via Mother: i rapporti DMARC con rua solo verso Brevo non si leggono nel pannello; prima di p=quarantine serve un secondo rua leggibile",
@@ -897,7 +898,10 @@
     "03/12 🟡 sez. 11: il changelog del 02/12 riduce le API delle automazioni a tre endpoint di sola lettura, sostituendo la voce del 30/11",
     "03/12 🟡 sez. 3 e 5: saperi via Mother: query dei contatti al massimo 100 per pagina; blocchi a data nei template delle automazioni",
     "04/12 🟡 sez. 2: warm-up dell'IP dedicato da rifare dopo 30 giorni senza invii o al cambio di sottodominio, niente campagne sospese e rimesse in coda durante il warm-up",
-    "05/12 🟡 sez. 7: header List-Help al posto di List-Unsubscribe solo su Enterprise per transazionali avviate dal destinatario, richiesta via CSM, niente disiscrizione a un clic in Gmail"
+    "05/12 🟡 sez. 7: header List-Help al posto di List-Unsubscribe solo su Enterprise per transazionali avviate dal destinatario, richiesta via CSM, niente disiscrizione a un clic in Gmail",
+    "🔴 Sez. 1: sui primi tre scaglioni di Starter e Standard (500, 1.500, 2.500 contatti) superato il tetto Brevo passa da solo allo scaglione successivo e il costo sale; pausa del mensile fino a 3 mesi; annuale con sconto 10% (articolo riscritto il 07/12)",
+    "🟡 Sez. 1: tabella prezzi degli add-on (postazioni 12 $ e 156,60 $ per 5, logo rimosso 12 $ su Starter, IP dedicato 251 $/anno, SAML 324 $/mese, landing 250 $, multilingua 215 $, dati avanzati 429 $)",
+    "🟡 Sez. 11: changelog API del 07/12: brand kit in lettura e scrittura, HTML di una email convertito in design drag-and-drop"
    ]
   },
   "meta-ads-performance": {
@@ -940,14 +944,16 @@
    "livello": "minore",
    "voci": [
     "01/12 🟡 sez. 10: cruscotto Cloud Quotas integrato con Cloud Monitoring, avvisi a soglia o a rapporto sulle quote",
-    "02/12 🟡 sez. 10: pagina tools-safety: agenti esterni su REST API fermi alle quote Standard dal 01/02/2027, eccezione per uso interno, iscrizione al livello prima della fatturazione"
+    "02/12 🟡 sez. 10: pagina tools-safety: agenti esterni su REST API fermi alle quote Standard dal 01/02/2027, eccezione per uso interno, iscrizione al livello prima della fatturazione",
+    "🟡 Sez. 10: requisiti dell'eccezione per uso interno (stessa organizzazione, super amministratore, OAuth interno o account di servizio)"
    ]
   },
   "google-search-console": {
    "dal": "2026-12-02",
    "livello": "minore",
    "voci": [
-    "02/12 🟡 sez. 4: scheda Search generative AI features del rapporto Insights con quota di impressioni a fasce di 20 punti (minimo 100 impressioni) e sezione «Measure visibility» della guida all'IA generativa"
+    "02/12 🟡 sez. 4: scheda Search generative AI features del rapporto Insights con quota di impressioni a fasce di 20 punti (minimo 100 impressioni) e sezione «Measure visibility» della guida all'IA generativa",
+    "🟡 Sez. 4: dal 05/12/2026 classificazione più precisa delle query di brand, possibile calo di clic e impressioni filtrati per brand"
    ]
   },
   "google-merchant-center": {
@@ -955,7 +961,8 @@
    "livello": "minore",
    "voci": [
     "04/12 🟡 sez. 11: report Prezzi riscritto con la scheda «How prices affect clicks» per strategia (pagina 9626903)",
-    "06/12 🟡 sez. 12: sapere via Mother: promozione con omaggio, cosa controlla la revisione (descrizione piena, regalo nell'HTML servito, conferma esplicita nel carrello)"
+    "06/12 🟡 sez. 12: sapere via Mother: promozione con omaggio, cosa controlla la revisione (descrizione piena, regalo nell'HTML servito, conferma esplicita nel carrello)",
+    "🟡 Sez. 7: tabella avanzata dei costi di spedizione, limiti 50 righe, 50 colonne, 2 dimensioni"
    ]
   },
   "social-media-manager": {
@@ -969,7 +976,29 @@
    "dal": "2026-12-07",
    "livello": "sostanziale",
    "voci": [
-    "07/12 🔴 sez. 3: per caricare una skill su claude.ai si apre l'indirizzo diretto claude.ai/customize/skills («+», «Upload a skill», con l'esecuzione del codice accesa), la voce «Personalizza > Skill» nel menu non esiste (Cristiano, 07/12/2026, via Mother)"
+    "07/12 🔴 sez. 3: per caricare una skill su claude.ai si apre l'indirizzo diretto claude.ai/customize/skills («+», «Upload a skill», con l'esecuzione del codice accesa), la voce «Personalizza > Skill» nel menu non esiste (Cristiano, 07/12/2026, via Mother)",
+    "🟡 Sez. 3: in Cowork la directory dell'organizzazione da «Customize» (o «Explore») e «+»; Sez. 4: Claude Code 2.1.339 (Haiku 5.5 su Bedrock, Vertex, Foundry; fine del controllo di sicurezza integrato della modalità auto)"
+   ]
+  },
+  "trello": {
+   "dal": "2026-12-08",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Sez. 5: dal 07/12/2026 la data su Trello solo sulle scadenze vere e sugli appuntamenti, ogni data vuol dire «entro quel giorno», gli altri task senza data (Cristiano, 07/12)"
+   ]
+  },
+  "google-ads-performance": {
+   "dal": "2026-12-08",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 7: «Nuove ricerche di brand» (53 giorni, solo allowlist) distinte da «Tutte le ricerche di brand», colonne della tabella Campagne"
+   ]
+  },
+  "chatgpt-ads-performance": {
+   "dal": "2026-12-08",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 11: Ads Manager Beta overview del 07/12: impostazioni account con membri, permessi, chiavi API, fatturazione, registro modifiche"
    ]
   }
  },
@@ -1005,7 +1034,7 @@
   "consent-mode-privacy": "2026-12-07"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-07",
+  "ultima_lettura": "2026-12-08",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1448,6 +1477,11 @@
     "data": "2026-12-07",
     "mittente": "mail dal 06/12 (rapporti mensili Google Business Profile, referral Workspace, vendite e proposte eBay, Substack, LinkedIn)",
     "esito": "avvisi di account e notifiche, non newsletter di prodotto"
+   },
+   "giro-2026-12-08": {
+    "data": "2026-12-08",
+    "mittente": "nessuna newsletter di prodotto fra le 12 mail del 07-08/12 (Trustpilot notifica recensione, Clarity digest, eBay transazionali, avvisi sicurezza Google, Trenitalia, Substack)",
+    "esito": "nulla da integrare"
    }
   }
  },
