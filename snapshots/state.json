@@ -917,7 +917,8 @@
    "livello": "minore",
    "voci": [
     "25/11 🟡 sez. 10: checklist di igiene di sicurezza del progetto PrestaShop (post del 24/11/2026: WAF, cartella admin con IP o Basic Auth, 2FA via modulo e nativa prevista nella 9.3, niente rotazione password a 90 giorni, prefisso tabelle non ps_)",
-    "03/12 🟡 sez. 10 e 15: saperi via Mother: sito compromesso riconosciuto da un iframe prima del doctype servito solo a iOS; widget Slides di AxonCreator; Creative Popup sopra il banner dei cookie; regole carrello disattivate ma ancora applicate"
+    "03/12 🟡 sez. 10 e 15: saperi via Mother: sito compromesso riconosciuto da un iframe prima del doctype servito solo a iOS; widget Slides di AxonCreator; Creative Popup sopra il banner dei cookie; regole carrello disattivate ma ancora applicate",
+    "🟡 Sez. 15: Smart Blog, la Published Date non nasconde l'articolo, il testo salvato su un articolo attivo va online subito (sapere via Mother, 08/12)"
    ]
   },
   "ebay-venditore": {

@@ -5,7 +5,7 @@ description: "Regole operative verificate per fare audit, brief agli sviluppator
 
 # PrestaShop: regole operative
 
-**Ultima verifica delle fonti: 3 dicembre 2026.**
+**Ultima verifica delle fonti: 8 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -260,6 +260,9 @@ Pannello: **Parametri negozio > Traffico e SEO > SEO e URL** ([docs 8, SEO and U
 - **AxonCreator, widget Slides.** Le opzioni del widget (lette da `elementor.config.widgets.slides.controls`): per slide una sola immagine per tutti gli schermi, Ken Burns, velo, titolo, frase, un pulsante, link; globali altezza responsive, autoplay, loop, slide o dissolvenza, una Content Animation per tutto il testo, frecce e pallini, Custom CSS, nascondi per schermo; il video solo come fondo del widget. Un'immagine per computer e una per telefono si fanno col Custom CSS del widget (fondo per schermo, altezza con `padding-bottom`, testo nascosto alla vista) (e-commerce, 28/11/2026).
 - **Creative Popup sopra il banner dei cookie.** Il modulo usa z-index 999999 e 9999999, il banner di Acconsento 100001: col pop-up aperto i tocchi sul banner finiscono sul pop-up e il consenso non si dà né si nega. Correzione: `#acconsento-click{z-index:10000000!important}`, provata su iPhone, Android e computer. Un pop-up nuovo si prova sempre col banner aperto (e-commerce, 28/11/2026; vedi anche consent-mode-privacy, sez. 11).
 - **Regole carrello spente ma ancora agganciate.** Una regola automatica messa su «Disattivato» resta agganciata ai carrelli aperti (`cart_cart_rule`) e PrestaShop la applica all'ordine anche spenta. Cancellandola la toglie anche dai carrelli; gli ordini già fatti tengono nome e valore. Per fermarla davvero si cancella, oppure si controllano i carrelli aperti con una richiesta SQL (e-commerce, 02/12/2026).
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voce del 05/12/2026, ricevuta l'08/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; vale finché il pannello non cambia.
+- **Smart Blog non programma l'uscita di un articolo.** Nel modulo Smart Blog di SmartDataSoft la «Published Date» non nasconde l'articolo: le query di lettura in `classes/SmartBlogPost.php` guardano solo `active=1`, quindi il testo nuovo salvato su un articolo attivo va online subito. Se l'articolo deve uscire a un'ora decisa, o se si riscrive un articolo già online senza farlo vedere a metà, si prepara l'HTML a parte e il cambio si fa in quel momento, a mano o con un controllo programmato (e-commerce, 05/12/2026; codice del modulo letto dalla chat del progetto).
+
 
 ---
 

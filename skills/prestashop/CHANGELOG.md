@@ -1,5 +1,8 @@
 # Changelog prestashop
 
+## 08/12/2026
+- 🟡 Sez. 15: sapere via Mother (08/12): la «Published Date» di Smart Blog non nasconde l'articolo (le query guardano solo active=1), il testo salvato su un articolo attivo va online subito; uscita programmata solo preparando l'HTML a parte.
+
 ## 03/12/2026
 - 🟡 Sez. 10 e 15: saperi via Mother (03/12): sito compromesso riconosciuto da un iframe prima del doctype servito solo a iOS (Slider Revolution, dipendente falso, backdoor nel modulo); widget Slides di AxonCreator; Creative Popup sopra il banner dei cookie (z-index); regole carrello disattivate ma ancora applicate ai carrelli aperti.
 
