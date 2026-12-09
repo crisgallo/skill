@@ -1,5 +1,9 @@
 # Changelog strumenti-ai
 
+## 09/12/2026
+- 🟡 Sez. 4: pagina memory riletta il 09/12: @ fra backtick non importa, radice del filesystem saltata, CLAUDE.md delle sottocartelle caricati al primo file toccato, claudeMdExcludes.
+- 🟡 Sez. 6: dall'elenco claude.com dell'08/12: Claude Tag per tutti in Slack, plugin QuickBooks di Intuit, standard Workload Authorization Grant [DA VERIFICARE].
+
 ## 08/12/2026
 - 🟡 Sez. 3: pagina Using skills riletta l'08/12: in Cowork la directory dell'organizzazione si apre da «Customize» (o «Explore») nella barra laterale e poi «+».
 - 🟡 Sez. 4: Claude Code 2.1.339: Haiku 5.5 su Bedrock, Vertex e Foundry; avviso al cambio di account; fine del controllo di sicurezza integrato della modalità auto.

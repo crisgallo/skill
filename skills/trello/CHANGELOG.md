@@ -1,5 +1,8 @@
 # Changelog trello
 
+## 09/12/2026
+- 🔴 Sez. 1: dal rinnovo successivo al 01/02/2027 Standard da 5 a 6 $ annuale (da 6 a 7,50 $ mensile) e Premium da 10 a 12 $ annuale (da 12,50 a 15 $ mensile); Free e Power-Up invariati (email Trello dell'08/12 e pagina ufficiale Trello pricing changes).
+
 ## 08/12/2026
 - 🔴 Sez. 5: dal 07/12/2026 la data su Trello solo sulle scadenze vere e sugli appuntamenti, ogni data vuol dire «entro quel giorno», gli altri task senza data (Cristiano, 07/12, versione del 07/12 di feedback_pianificazione_spazio_calendario.md).
 

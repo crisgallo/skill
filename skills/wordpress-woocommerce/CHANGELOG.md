@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 09/12/2026
+- 🔴 Sez. 1 e 2: WordPress 7.2 «Vince» uscita l'08/12/2026: tema Ipsum, icone nuove dell'amministrazione, endpoint /?random con Random base nei permalink, Note con reazioni, stili dei moduli in Stili globali, supporto a PHP 8.6.
+
 ## 08/12/2026
 - 🟡 Sez. 2: WooCommerce 11.3.1, sezione nuova del post ufficiale: i moduli di registrazione personalizzati che passano dal gestore di My Account vengono rifiutati se la creazione account nella pagina Il mio account è spenta; da provare dopo l'aggiornamento.
 

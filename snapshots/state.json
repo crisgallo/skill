@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-08",
+  "ultima_lettura": "2026-12-09",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -698,6 +698,22 @@
    "feedback_regola_senza_controllo.md": {
     "modificato": "2026-12-06",
     "esito": "07/12: regola globale di processo della regia (ogni regola mancata prende un blocco in uno script o hook, regola_mancata.py, sfuggite dal 06/12): non riguarda le skill del repo, solo registrata; il blocco sui solleciti delle candidature a 30 giorni conferma la regola 2 già in trello sez. 7"
+   },
+   "feedback_tono_mail_fornitori.md": {
+    "modificato": "2026-12-08",
+    "esito": "09/12: LOCALE Gruppo NEM (tono delle mail a fornitori e tecnici dei clienti): regola di progetto, non integrata"
+   },
+   "feedback_verbale_no_mail_trasmissione.md": {
+    "modificato": "2026-12-08",
+    "esito": "09/12: versione dell'08/12 (4.671 byte): pattern dei verbali NEM (mail di pre-annuncio, cartella SAL su Drive dall'08/12): regola di progetto, non integrata"
+   },
+   "feedback_candidature_massima_priorita.md": {
+    "modificato": "2026-12-08",
+    "esito": "09/12: processo Hunter_Job (candidature in cima al backlog, cesto.py): strumento di Mother, non integrato"
+   },
+   "feedback_voce_bloccata_si_sposta.md": {
+    "modificato": "2026-12-08",
+    "esito": "09/12: copia dell'08/12 della regola del 03/09/2026 (voce bloccata, due spostata dietro al blocco senza chiedere), già in trello sez. 5; nulla di nuovo"
    }
   }
  },
@@ -842,7 +858,8 @@
     "🟡 28/10: sez. 17: pagina Improve performance del 26/10: tabelle materializzate al posto delle viste pesanti, Storage Read API con i permessi readsessions",
     "🟡 05/11: sez. 7: misure di grafo BigQuery come metriche ad aggregazione fissa",
     "24/11 🟡 sez. 14: limite di 1.500 principal, report regionali fuori dalla home senza Pro",
-    "04/12 🟡 sez. 11: ordine di eredità dei filtri (report, pagina, gruppo, grafico) e filtri rapidi dei viewer"
+    "04/12 🟡 sez. 11: ordine di eredità dei filtri (report, pagina, gruppo, grafico) e filtri rapidi dei viewer",
+    "🟡 Sez. 3: quota errori server della GA4 Data API (500, 503, 504), esaurita blocca il progetto sulla proprietà per l'ora"
    ]
   },
   "grafica-web-design": {
@@ -872,7 +889,7 @@
   },
   "wordpress-woocommerce": {
    "dal": "2026-11-21",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "21/11 🟡 dettagli 11.3.1 dai commenti al post (hook Store API rimosso, PayPal Payments)",
     "22/11 🟡 date di supporto PHP 8.6",
@@ -881,7 +898,8 @@
     "25/11 🟡 sez. 6: sapere via Mother: Redirection confronta la query in modo esatto, URL rediretto con UTM o fbclid risponde 404",
     "02/12 🟡 sez. 1: WooCommerce 11.4 in beta dal 01/12/2026 (MPN nativo, collezioni e filtri, MCP abilities), rilascio nella settimana del 14/12/2026",
     "05/12 🟡 sez. 2: Stripe Gateway, la password nei metadati riguarda solo la 10.9.0 ma le altre falle toccano anche le versioni più vecchie, chiuse solo in 11.1.2 e 11.2.0",
-    "🟡 Sez. 2: WooCommerce 11.3.1, i moduli di registrazione personalizzati vengono rifiutati se la creazione account nella pagina Il mio account è spenta"
+    "🟡 Sez. 2: WooCommerce 11.3.1, i moduli di registrazione personalizzati vengono rifiutati se la creazione account nella pagina Il mio account è spenta",
+    "🔴 Sez. 1 e 2: WordPress 7.2 «Vince» uscita l'08/12/2026: tema Ipsum, icone nuove dell'amministrazione, endpoint /?random con Random base nei permalink, Note con reazioni, stili dei moduli in Stili globali, supporto a PHP 8.6"
    ]
   },
   "brevo": {
@@ -901,7 +919,8 @@
     "05/12 🟡 sez. 7: header List-Help al posto di List-Unsubscribe solo su Enterprise per transazionali avviate dal destinatario, richiesta via CSM, niente disiscrizione a un clic in Gmail",
     "🔴 Sez. 1: sui primi tre scaglioni di Starter e Standard (500, 1.500, 2.500 contatti) superato il tetto Brevo passa da solo allo scaglione successivo e il costo sale; pausa del mensile fino a 3 mesi; annuale con sconto 10% (articolo riscritto il 07/12)",
     "🟡 Sez. 1: tabella prezzi degli add-on (postazioni 12 $ e 156,60 $ per 5, logo rimosso 12 $ su Starter, IP dedicato 251 $/anno, SAML 324 $/mese, landing 250 $, multilingua 215 $, dati avanzati 429 $)",
-    "🟡 Sez. 11: changelog API del 07/12: brand kit in lettura e scrittura, HTML di una email convertito in design drag-and-drop"
+    "🟡 Sez. 11: changelog API del 07/12: brand kit in lettura e scrittura, HTML di una email convertito in design drag-and-drop",
+    "🟡 Sez. 5b: Brevo AI nell'articolo degli strumenti di vendita (assistenza sulla piattaforma, contenuti e segmenti suggeriti)"
    ]
   },
   "meta-ads-performance": {
@@ -934,19 +953,22 @@
   },
   "ga4-performance": {
    "dal": "2026-11-26",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "26/11 🟡 sez. 9: sapere via Mother: un'esplorazione aperta per leggere i dati resta nella proprietà del cliente, da eliminare a mano",
-    "02/12 🟡 sez. 7: dal 01/02/2027 il collegamento a Google Ads porta anche gli indirizzi IP del tag GA4 (email di servizio Google Analytics del 02/12/2026)"
+    "02/12 🟡 sez. 7: dal 01/02/2027 il collegamento a Google Ads porta anche gli indirizzi IP del tag GA4 (email di servizio Google Analytics del 02/12/2026)",
+    "🔴 Sez. 7: suggerimenti di conversione (nota di rilascio del 18/11/2026): accettandoli GA4 crea conversioni secondarie nell'account Google Ads collegato; controllare i doppioni prima di accettare"
    ]
   },
   "google-cloud": {
    "dal": "2026-12-01",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "01/12 🟡 sez. 10: cruscotto Cloud Quotas integrato con Cloud Monitoring, avvisi a soglia o a rapporto sulle quote",
     "02/12 🟡 sez. 10: pagina tools-safety: agenti esterni su REST API fermi alle quote Standard dal 01/02/2027, eccezione per uso interno, iscrizione al livello prima della fatturazione",
-    "🟡 Sez. 10: requisiti dell'eccezione per uso interno (stessa organizzazione, super amministratore, OAuth interno o account di servizio)"
+    "🟡 Sez. 10: requisiti dell'eccezione per uso interno (stessa organizzazione, super amministratore, OAuth interno o account di servizio)",
+    "🔴 Sez. 11: Essential Contacts (Contatti essenziali): categorie Technical e Security, alias di gruppo monitorato e ruolo Advisory Notifications Viewer; Google ha chiesto la revisione entro il 09/12/2026 (email di servizio dell'08/12)",
+    "🟡 Sez. 6: quota errori del server della GA4 Data API conta solo 500, 503 e 504 e, esaurita, blocca il progetto su quella proprietà"
    ]
   },
   "google-search-console": {
@@ -978,14 +1000,16 @@
    "livello": "sostanziale",
    "voci": [
     "07/12 🔴 sez. 3: per caricare una skill su claude.ai si apre l'indirizzo diretto claude.ai/customize/skills («+», «Upload a skill», con l'esecuzione del codice accesa), la voce «Personalizza > Skill» nel menu non esiste (Cristiano, 07/12/2026, via Mother)",
-    "🟡 Sez. 3: in Cowork la directory dell'organizzazione da «Customize» (o «Explore») e «+»; Sez. 4: Claude Code 2.1.339 (Haiku 5.5 su Bedrock, Vertex, Foundry; fine del controllo di sicurezza integrato della modalità auto)"
+    "🟡 Sez. 3: in Cowork la directory dell'organizzazione da «Customize» (o «Explore») e «+»; Sez. 4: Claude Code 2.1.339 (Haiku 5.5 su Bedrock, Vertex, Foundry; fine del controllo di sicurezza integrato della modalità auto)",
+    "🟡 Sez. 4: pagina memory (CLAUDE.md: @ fra backtick, radice saltata, sottocartelle caricate al primo file toccato, claudeMdExcludes); Sez. 6: Claude Tag per tutti in Slack, plugin QuickBooks di Intuit [DA VERIFICARE]"
    ]
   },
   "trello": {
    "dal": "2026-12-08",
    "livello": "sostanziale",
    "voci": [
-    "🔴 Sez. 5: dal 07/12/2026 la data su Trello solo sulle scadenze vere e sugli appuntamenti, ogni data vuol dire «entro quel giorno», gli altri task senza data (Cristiano, 07/12)"
+    "🔴 Sez. 5: dal 07/12/2026 la data su Trello solo sulle scadenze vere e sugli appuntamenti, ogni data vuol dire «entro quel giorno», gli altri task senza data (Cristiano, 07/12)",
+    "🔴 Sez. 1: dal rinnovo successivo al 01/02/2027 Standard da 5 a 6 $ annuale (da 6 a 7,50 $ mensile) e Premium da 10 a 12 $ annuale (da 12,50 a 15 $ mensile); Free e Power-Up invariati; chi paga mensile può passare all'annuale prima del rinnovo (email Trello dell'08/12 e pagina Trello pricing changes)"
    ]
   },
   "google-ads-performance": {
@@ -999,7 +1023,8 @@
    "dal": "2026-12-08",
    "livello": "minore",
    "voci": [
-    "🟡 Sez. 11: Ads Manager Beta overview del 07/12: impostazioni account con membri, permessi, chiavi API, fatturazione, registro modifiche"
+    "🟡 Sez. 11: Ads Manager Beta overview del 07/12: impostazioni account con membri, permessi, chiavi API, fatturazione, registro modifiche",
+    "🟡 Sez. 2, 4, 7, 9: pagine del centro assistenza aggiornate l'08/12: profilo di fatturazione self-serve, fatturazione a impression o a clic scelta alla creazione (cambio solo clonando), hero image 16:9 1200 x 675 in distribuzione graduale, URL di destinazione troppo lungo blocca la consegna, definizioni di Reach e Frequency"
    ]
   }
  },
@@ -1035,7 +1060,7 @@
   "consent-mode-privacy": "2026-12-07"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-08",
+  "ultima_lettura": "2026-12-09",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1483,6 +1508,21 @@
     "data": "2026-12-08",
     "mittente": "nessuna newsletter di prodotto fra le 12 mail del 07-08/12 (Trustpilot notifica recensione, Clarity digest, eBay transazionali, avvisi sicurezza Google, Trenitalia, Substack)",
     "esito": "nulla da integrare"
+   },
+   "1a256e5587015294": {
+    "data": "2026-12-08",
+    "mittente": "no-reply@trello.com (Upcoming price increase)",
+    "esito": "integrata in trello sez. 1 🔴, verificata su support.atlassian.com/trello/docs/trello-pricing-changes"
+   },
+   "1a255534b6607ec7": {
+    "data": "2026-12-08",
+    "mittente": "CloudPlatform-noreply@google.com (Action Required: Essential Contacts entro il 09/12/2026)",
+    "esito": "integrata in google-cloud sez. 11 🔴, verificata su docs.cloud.google.com manage-essential-contacts; nessuna mail urgente: la richiesta non ferma servizi e Cristiano è il destinatario diretto"
+   },
+   "giro-2026-12-09": {
+    "data": "2026-12-09",
+    "mittente": "altre 13 mail del filtro: rendimento mensile Merchant Center e Search Console, promo Google Ads Rewards, avviso Workspace, eBay, Trustpilot, LinkedIn, Substack",
+    "esito": "non newsletter di prodotto, nulla da integrare"
    }
   }
  },

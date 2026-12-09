@@ -1,5 +1,8 @@
 # Changelog looker-studio
 
+## 09/12/2026
+- 🟡 Sez. 3: quota errori server della GA4 Data API (500, 503, 504), esaurita blocca il progetto sulla proprietà per l'ora.
+
 ## 04/12/2026
 - 🟡 Sez. 11: ordine di eredità dei filtri (report, pagina, gruppo, grafico), condizione sui campi dell'origine del figlio, filtri rapidi dei viewer (pagina about-filter-properties riletta il 04/12/2026).
 

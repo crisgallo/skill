@@ -5,7 +5,7 @@ description: "Regole operative verificate per usare Trello da project manager: p
 
 # Trello: regole operative
 
-**Ultima verifica delle fonti: 8 dicembre 2026.**
+**Ultima verifica delle fonti: 9 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -34,6 +34,8 @@ description: "Regole operative verificate per usare Trello da project manager: p
 | Inbox, Planner, Power-Up illimitati, card illimitate | sì | sì | sì | sì |
 
 Fonti: [pricing](https://trello.com/pricing), [confronto piani](https://support.atlassian.com/trello/docs/which-trello-plan-is-best-for-me/), [Standard](https://support.atlassian.com/trello/docs/trello-standard/), [Premium](https://support.atlassian.com/trello/docs/trello-premium-user-guide/), [quote automazioni](https://support.atlassian.com/trello/docs/butler-quotas-and-limits/), [allegati](https://support.atlassian.com/trello/docs/adding-attachments-to-cards/), [collaboratori Free](https://support.atlassian.com/trello/docs/workspace-user-limit/), [board Free](https://support.atlassian.com/trello/docs/why-cant-i-create-a-board/), [AI per piano](https://support.atlassian.com/organization-administration/docs/atlassian-intelligence-features-in-trello/).
+
+🔴 **Aumento dei prezzi dal rinnovo successivo al 01/02/2027** (email di servizio «Upcoming price increase» di Trello dell'08/12/2026 al workspace di Cristiano; [Trello pricing changes](https://support.atlassian.com/trello/docs/trello-pricing-changes/), letta il 09/12/2026): **Standard da 5 a 6 $ per utente al mese con pagamento annuale (da 60 a 72 $ l'anno) e da 6 a 7,50 $ con pagamento mensile**; **Premium da 10 a 12 $ annuale (da 119,99 a 144 $ l'anno) e da 12,50 a 15 $ mensile**; Free e Power-Up non cambiano. Il prezzo nuovo parte dal **primo rinnovo uguale o successivo al 01/02/2027**: un annuale rinnovato il 01/11/2026 paga il vecchio prezzo fino al 01/11/2027. Chi paga mensile può passare all'annuale prima del rinnovo (Standard: 72 $ invece di 90 $ l'anno per utente) o cambiare piano dalla pagina di fatturazione del workspace; gli sconti accademici e Social Impact restano. La tabella qui sopra vale fino al rinnovo di ciascun workspace.
 
 - 🔴 **Un workspace Free che supera i 10 collaboratori diventa di sola lettura e le sue automazioni si fermano.** Contano membri, ospiti di una o più board e inviti in sospeso; non contano gli account disattivati e chi accede solo a board chiuse. Prima di invitare un cliente su una board Free si conta.
 - **Le quote di automazione sono a pool sul workspace** e si azzerano il primo del mese a mezzanotte GMT. Ogni scatto di un'automazione vale un run più tante operazioni quante sono le azioni. Si leggono da qualsiasi board del workspace ([usage](https://support.atlassian.com/trello/docs/opening-the-usage-log/)). Le automazioni di email mandano al massimo 50 destinatari per azione; lo spazio per tutte le automazioni scritte è di 64.000 caratteri.

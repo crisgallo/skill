@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 09/12/2026
+- 🟡 Sez. 5b: Brevo AI nell'articolo degli strumenti di vendita (assistenza sulla piattaforma, contenuti e segmenti suggeriti), riletto il 09/12.
+
 ## 08/12/2026
 - 🔴 Sez. 1: articolo sui piani riscritto il 07/12: sui primi tre scaglioni di Starter e Standard (500, 1.500, 2.500 contatti) superato il tetto Brevo passa da solo allo scaglione successivo e il costo sale; pausa del mensile fino a 3 mesi; annuale con sconto 10%.
 - 🟡 Sez. 1: articolo sugli add-on riscritto il 07/12 con la tabella dei prezzi (postazioni 12 $ e 156,60 $ per 5, logo rimosso 12 $ su Starter, IP dedicato 251 $/anno, SAML 324 $/mese, landing 250 $, multilingua 215 $, dati avanzati 429 $).

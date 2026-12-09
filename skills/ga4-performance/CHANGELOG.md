@@ -1,5 +1,8 @@
 # Changelog ga4-performance
 
+## 09/12/2026
+- 🔴 Sez. 7: suggerimenti di conversione (nota di rilascio del 18/11/2026): accettandoli GA4 crea conversioni secondarie nell'account Google Ads collegato; controllo dei doppioni prima di accettare.
+
 ## 02/12/2026
 - 🟡 Sez. 7: dal 01/02/2027 il collegamento a Google Ads porta anche gli indirizzi IP del tag GA4 per misurazione e personalizzazione in SEE, UK e Svizzera (email di servizio Google Analytics del 02/12/2026).
 

@@ -1,5 +1,9 @@
 # Changelog google-cloud
 
+## 09/12/2026
+- 🔴 Sez. 11: Essential Contacts, categorie Technical e Security, alias di gruppo monitorato e ruolo Advisory Notifications Viewer; revisione chiesta da Google entro il 09/12/2026 (email di servizio dell'08/12, pagina Manage Essential Contacts).
+- 🟡 Sez. 6: quota errori del server della GA4 Data API conta solo 500, 503 e 504 e, esaurita, blocca il progetto su quella proprietà; ritenti con attesa esponenziale.
+
 ## 08/12/2026
 - 🟡 Sez. 10: tools-safety riletta l'08/12: requisiti dell'eccezione per uso interno (stessa organizzazione, super amministratore, OAuth interno o account di servizio, nessun accesso a terzi).
 

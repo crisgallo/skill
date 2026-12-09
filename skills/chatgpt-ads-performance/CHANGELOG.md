@@ -1,5 +1,11 @@
 # Changelog chatgpt-ads-performance
 
+## 09/12/2026
+- 🟡 Sez. 4: campagne a conversione, fatturazione a impression o a clic scelta alla creazione, cambio solo clonando e ricontrollando il budget (pagina 20001412 dell'08/12).
+- 🟡 Sez. 7: hero image ad 16:9 1200 x 675 in distribuzione graduale; URL di destinazione troppo lungo blocca la consegna di un annuncio approvato (pagine 20001207 e 20001217 dell'08/12).
+- 🟡 Sez. 9: definizioni di Reach e Frequency, niente somma di Reach fra campagne (pagina 20001214 dell'08/12).
+- 🟡 Sez. 2: profilo di fatturazione self-serve, correzioni non retroattive, ragione sociale non sostituibile; invito «New to ChatGPT ads?» su Pro (pagine 20001216 e 20001047 dell'08/12).
+
 ## 08/12/2026
 - 🟡 Sez. 11: pagina Ads Manager Beta overview aggiornata il 07/12: impostazioni account con membri, permessi, chiavi API, fatturazione e registro modifiche.
 
