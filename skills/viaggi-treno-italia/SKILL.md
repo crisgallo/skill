@@ -5,7 +5,7 @@ description: "Regole operative verificate per organizzare gli spostamenti di lav
 
 # Viaggi di lavoro in treno e corriera in Italia: regole operative
 
-**Ultima verifica delle fonti: 28 novembre 2026.**
+**Ultima verifica delle fonti: 10 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -188,6 +188,10 @@ Nessun punto confermato sullo schermo in questa prima stesura. Da scrivere qui a
 
 📌 **Verificato in pratica sui viaggi di Cristiano (sapere `treni.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali, non documentazione ufficiale.
 - **Posti singoli sul Frecciarossa.** In Standard i posti sono 2+2 e non ci sono singoli; in Business sono 2+1 e i singoli ci sono (mappa dei posti di lefrecce.it, due treni diversi controllati il 28/10 e il 15/11/2026). **Scelta del posto**: la mappa mostra «+0,00 €» finché il posto non è selezionato; selezionato, costa 4,00 euro (15/11/2026). Il prezzo si rilegge dopo il clic, prima di confermare.
+
+📌 **Verificato in pratica sui viaggi di Cristiano (saperi della regia Mother, voce del 07/12/2026, ricevuta il 10/12/2026):** casi reali, non documentazione ufficiale.
+- **Gli eventi del viaggio li crea la chat, non il sito.** Dopo l'acquisto su Le Frecce i treni comparivano nel calendario Google come inviti di Trenitalia «da accettare» e poco dopo sono spariti. Gli eventi del viaggio si creano nel calendario principale e si rileggono dopo averli creati (07/12/2026).
+
 
 ---
 

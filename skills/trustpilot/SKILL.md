@@ -136,6 +136,10 @@ Scala di enforcement ([Action we take, marzo 2026](https://corporate.trustpilot.
 - ⛔ Google vieta di aggregare recensioni da altri siti nel proprio markup e le recensioni incentivate non dichiarate (stessa pagina Google).
 - Dal 13/08/2026 Trustpilot ospita **Product Review Pages** sul proprio dominio (in beta, "aziende idonee"; dichiara +1.548% citazioni AI nella prima settimana: **numero marketing, non riproducibile**) ([13/08/2026](https://business.trustpilot.com/blog/releases-and-updates/spotlight-product-ai-recommended-search-era)).
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 07-09/12/2026, ricevute il 10/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **Recensioni di prodotto sommate fra più SKU nel TrustBox, senza API.** Mettendo più codici separati da virgola nel `data-sku` del widget, `widget.trustpilot.com/trustbox-data` restituisce le somme giuste e il carosello elenca tutte le recensioni del gruppo (varianti di uno stesso prodotto). Non è documentato da Trustpilot: si ricontrolla a ogni aggiornamento del widget. Il dato strutturato per Google (`reviewCount`) **non segue da solo**: va aggiornato a parte nel modulo o nel plugin SEO. Verificato da Chrome sul computer e da WebKit su iPhone (e-commerce, 08/12/2026).
+
+
 ---
 
 ## 9. Google Seller Ratings (oggi "Valutazioni negozio") via Trustpilot

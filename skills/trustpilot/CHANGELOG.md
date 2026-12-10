@@ -1,6 +1,7 @@
 # Changelog trustpilot
 
 ## 10/12/2026
+- 🟡 Sez. 8: sapere via Mother (10/12): più SKU separati da virgola nel data-sku del TrustBox sommano le recensioni di prodotto (non documentato); il reviewCount del dato strutturato va aggiornato a parte.
 - 🟡 Sez. 6: pagina corporate «Trust» con la sezione AI and reviews: IA ammessa per scrivere un'esperienza vera, rimosse le recensioni inventate; 91% dei 7,8 milioni di false del 2025 intercettate in automatico.
 
 ## 18/11/2026

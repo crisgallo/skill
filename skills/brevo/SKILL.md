@@ -99,6 +99,10 @@ Cosa serve al piano per un e-commerce (stessa fonte):
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 12 al 17/11/2026, ricevute il 18/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Email HTML che si leggono sul telefono.** Nell'app Gmail di iPhone le schede prodotto in colonne di tabella e il piede con i social uscivano sballati. Con `div` inline-block si impilano da soli (foto da 180 px sopra il testo sul telefono, affiancate su schermo largo), tabella esterna al 100% con massimo 600 px e commenti `mso` per Outlook. La prova si fa con e senza media query, perché Gmail può toglierle; un codice sconto a 30 px usciva dallo schermo, a 24 px ci sta (16/11/2026).
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 07-09/12/2026, ricevute il 10/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **Newsletter pianificata: si ferma con «Sospendi».** Una campagna «Pianificata» non si riporta in bozza da «Modifica»: resta pianificata e mostra solo «Sospendi». Con «Sospendi» e «Conferma» risulta sospesa e torna attivo «Programma»; da sospesa si aggiorna l'HTML, si manda una prova e si ripianifica per un'ora nuova (e-commerce, 08-09/12/2026).
+
+
 ---
 
 ## 5. Automazioni, tracker e plugin e-commerce

@@ -1,5 +1,8 @@
 # Changelog viaggi-treno-italia
 
+## 10/12/2026
+- 🟡 Sez. 14: sapere via Mother (10/12): gli inviti di Trenitalia nel calendario spariscono, gli eventi del viaggio si creano a mano nel calendario principale e si rileggono.
+
 ## 28/11/2026
 - 🟡 Sez. 9: sciopero nazionale del Gruppo FS dalle 21:00 del 03/12 alle 21:00 del 04/12/2026 (avviso Trenitalia letto il 28/11). 🟡 Sez. 10: pagina ATAC Tap&Go riletta per intero (una sola carta al lettore, circuiti accettati, app Android per Cotral e ferrovie regionali, PAN troncato sui regionali Trenitalia).
 

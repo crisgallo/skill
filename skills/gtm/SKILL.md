@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, controllare e riparare il
 
 # Google Tag Manager (gtm), container web e server: regole operative
 
-**Ultima verifica delle fonti: 3 dicembre 2026.**
+**Ultima verifica delle fonti: 10 dicembre 2026.**
 
 ---
 
@@ -94,6 +94,10 @@ Il posto dove si vede il doppio colpo è **DebugView**: due righe uguali nello s
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, sapere `gtm.md`, voci del 22/11/2026, ricevute il 24/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Una modifica non pubblicata di un altro utente nella Default Workspace si scarta con «Ignora modifica»** (menu della modifica nell'elenco delle modifiche dell'area): dopo, l'area torna a 0 modifiche e il `gtm.js` pubblico non cambia, perché la modifica non era mai stata pubblicata. Un'area con modifiche vecchie lasciate lì **resta indietro** rispetto alle versioni pubblicate dopo: prima di lavorarci si sincronizza o si scarta (22/11/2026).
 - **L'aggiornamento di un modello della galleria si giudica dal diff del commit, non dal titolo.** L'avviso di aggiornamento del modello «Facebook Pixel by Stape» visto il 09/11/2026 (da `7a79e38` a `a8bac`) cambiava solo il caricamento del Parameter Builder SDK nei checkout di Magento 2: si apre il confronto fra i due commit nel repository GitHub del modello e si accetta solo se tocca qualcosa che il sito usa (22/11/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 07-09/12/2026, ricevute il 10/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **Il tag Google è un container: ogni sua modifica passa da una versione pubblicata.** Un dominio aggiunto ai referral indesiderati nelle impostazioni del tag Google resta «in attesa, non pubblicata» finché non si clicca **«Invia»** e si pubblica la versione; dopo si controlla che il dominio compaia nel `gtag.js` servito (progetto cliente, 09/12/2026; vedi `ga4-performance` sez. 2).
+
 
 ---
 

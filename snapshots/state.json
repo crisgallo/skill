@@ -929,7 +929,8 @@
     "🟡 Sez. 1: tabella prezzi degli add-on (postazioni 12 $ e 156,60 $ per 5, logo rimosso 12 $ su Starter, IP dedicato 251 $/anno, SAML 324 $/mese, landing 250 $, multilingua 215 $, dati avanzati 429 $)",
     "🟡 Sez. 11: changelog API del 07/12: brand kit in lettura e scrittura, HTML di una email convertito in design drag-and-drop",
     "🟡 Sez. 5b: Brevo AI nell'articolo degli strumenti di vendita (assistenza sulla piattaforma, contenuti e segmenti suggeriti)",
-    "🟡 Sez. 7: retention degli eventi email: cancellazione solo con oltre 10 milioni di eventi e dati oltre 24 mesi, clic esclusi, avviso a 9 milioni, 7 giorni di preavviso, retention estesa Enterprise a 10 anni"
+    "🟡 Sez. 7: retention degli eventi email: cancellazione solo con oltre 10 milioni di eventi e dati oltre 24 mesi, clic esclusi, avviso a 9 milioni, 7 giorni di preavviso, retention estesa Enterprise a 10 anni",
+    "🟡 Sez. 4: campagna pianificata si ferma con «Sospendi» e «Conferma», poi si modifica e si riprogramma (sapere via Mother, 10/12)"
    ]
   },
   "meta-ads-performance": {
@@ -957,7 +958,8 @@
     "26/11 🟡 sez. 4: pagina del catalogo eBay (foto del catalogo solo con Condizione Nuovo, niente scheda se non corrisponde del tutto)",
     "🟡 Sez. 8: pagina Ricevere i pagamenti di nuovo leggibile: criteri per i fondi entro 48 ore dei nuovi venditori privati, progressi visibili nella scheda Pagamenti (30/11).",
     "01/12 🟡 sez. 9: pagine feedback e spedizione di nuovo leggibili, un feedback negativo non incide sulle performance",
-    "02/12 🟡 sez. 5: pagina della strategia prioritaria di nuovo leggibile: selezione a regole non modificabile dopo il lancio, 200 inserzioni in massa, categorie non idonee"
+    "02/12 🟡 sez. 5: pagina della strategia prioritaria di nuovo leggibile: selezione a regole non modificabile dopo il lancio, 200 inserzioni in massa, categorie non idonee",
+    "🟡 Sez. 4: proposta agli interessati rifiutata con sconto del 7,16%, soglia non letta (sapere via Mother, 10/12)"
    ]
   },
   "ga4-performance": {
@@ -966,7 +968,8 @@
    "voci": [
     "26/11 🟡 sez. 9: sapere via Mother: un'esplorazione aperta per leggere i dati resta nella proprietà del cliente, da eliminare a mano",
     "02/12 🟡 sez. 7: dal 01/02/2027 il collegamento a Google Ads porta anche gli indirizzi IP del tag GA4 (email di servizio Google Analytics del 02/12/2026)",
-    "🔴 Sez. 7: suggerimenti di conversione (nota di rilascio del 18/11/2026): accettandoli GA4 crea conversioni secondarie nell'account Google Ads collegato; controllare i doppioni prima di accettare"
+    "🔴 Sez. 7: suggerimenti di conversione (nota di rilascio del 18/11/2026): accettandoli GA4 crea conversioni secondarie nell'account Google Ads collegato; controllare i doppioni prima di accettare",
+    "🟡 Sez. 2: referral indesiderati nel tag Google pubblicati con «Invia», verifica nel gtag.js (sapere via Mother, 10/12)"
    ]
   },
   "google-cloud": {
@@ -1029,7 +1032,8 @@
    "livello": "sostanziale",
    "voci": [
     "🟡 Sez. 7: «Nuove ricerche di brand» (53 giorni, solo allowlist) distinte da «Tutte le ricerche di brand», colonne della tabella Campagne",
-    "🔴 Sez. 10: nessuna campagna si accende finché ogni annuncio non è «Eccellente» sul pannello, «In attesa» non basta, vale anche per i gruppi di asset PMax; leve: 6 sitelink di campagna e titoli con le parole chiave della scheda (Cristiano, 09/12)"
+    "🔴 Sez. 10: nessuna campagna si accende finché ogni annuncio non è «Eccellente» sul pannello, «In attesa» non basta, vale anche per i gruppi di asset PMax; leve: 6 sitelink di campagna e titoli con le parole chiave della scheda (Cristiano, 09/12)",
+    "🟡 Sez. 9 e 10: saperi via Mother (10/12): efficacia letta sul dettaglio e non sulla colonna, gruppi nascosti dal filtro di stato, sitelink già nell'account come prima leva"
    ]
   },
   "chatgpt-ads-performance": {
@@ -1044,7 +1048,22 @@
    "dal": "2026-12-10",
    "livello": "minore",
    "voci": [
-    "🟡 Sez. 6: IA ammessa per scrivere una recensione su un'esperienza vera, rimosse quelle inventate; «sembra scritta dall'IA» non è motivo di segnalazione"
+    "🟡 Sez. 6: IA ammessa per scrivere una recensione su un'esperienza vera, rimosse quelle inventate; «sembra scritta dall'IA» non è motivo di segnalazione",
+    "🟡 Sez. 8: più SKU nel data-sku del TrustBox sommano le recensioni, reviewCount da aggiornare a parte (sapere via Mother, 10/12)"
+   ]
+  },
+  "gtm": {
+   "dal": "2026-12-10",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 5: il tag Google è un container, ogni modifica passa da una versione pubblicata (sapere via Mother, 10/12)"
+   ]
+  },
+  "viaggi-treno-italia": {
+   "dal": "2026-12-10",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 14: eventi del viaggio creati dalla chat nel calendario principale, gli inviti Trenitalia spariscono (sapere via Mother, 10/12)"
    ]
   }
  },

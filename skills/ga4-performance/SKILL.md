@@ -5,7 +5,7 @@ description: "Regole operative verificate per configurare, igienizzare e interro
 
 # GA4: regole operative
 
-**Ultima verifica delle fonti: 9 dicembre 2026.**
+**Ultima verifica delle fonti: 10 dicembre 2026.**
 
 ---
 
@@ -124,6 +124,9 @@ Una regola su IP funziona finché l'IP non cambia. Su una linea residenziale ruo
 **Non pulisce un referral: gli toglie il ruolo di sorgente.** L'esclusione aggiunge `ignore_referrer=true` all'evento; per la regola dell'ultimo clic non diretto la sessione **eredita la sorgente precedente se c'è**, altrimenti finisce in *diretto*. In entrambi i casi si perde l'informazione su chi lo ha portato (https://support.google.com/analytics/answer/10327750).
 
 Lo stesso dominio e i suoi sottodomini **sono già esclusi da soli**: GA4 non li tratta come referral. La lista serve per domini diversi dal nostro (gateway di pagamento, dominio secondario), massimo 50 voci per stream. Un canale che porta traffico vero (una newsletter, un sito amico) non si nasconde: si tagga con gli UTM, così arriva come canale dichiarato invece che come referral da cancellare.
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 07-09/12/2026, ricevute il 10/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **Referral indesiderati nel tag Google: vanno pubblicati.** Aggiungere un dominio di pagamento all'elenco dei referral indesiderati del tag Google lascia la modifica «in attesa, non pubblicata»: il tag Google è un contenitore di Tag Manager e serve **«Invia»** per pubblicare una versione. Dopo la pubblicazione si verifica che il dominio compaia nel `gtag.js` servito (nel caso, un minuto dopo). Vale per ogni gateway di pagamento (Sella, PayPal, Nexi, Axerve) (progetto cliente, 09/12/2026; vedi `gtm` sez. 5).
 
 ---
 

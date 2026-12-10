@@ -1,5 +1,8 @@
 # Changelog ebay-venditore
 
+## 10/12/2026
+- 🟡 Sez. 4: sapere via Mother (10/12): «Invia proposta agli interessati» rifiutata con sconto del 7,16% per «sconto troppo basso», soglia non letta.
+
 ## 02/12/2026
 - 🟡 Sez. 5: pagina della strategia prioritaria di nuovo leggibile (02/12): selezione a regole non modificabile dopo il lancio, varianti e esclusioni, 200 inserzioni in massa, categorie non idonee.
 

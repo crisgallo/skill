@@ -5,7 +5,7 @@ description: "Regole operative verificate per vendere su eBay.it da venditore pr
 
 # eBay (venditore): regole operative
 
-**Ultima verifica delle fonti: 2 dicembre 2026.**
+**Ultima verifica delle fonti: 10 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -68,6 +68,10 @@ description: "Regole operative verificate per vendere su eBay.it da venditore pr
 
 📌 **Verificato in pratica sull'account personale di Cristiano (saperi della regia Mother, voci del 24/11/2026, ricevute il 25/11/2026):** casi reali, non documentazione ufficiale; gli importi sono esempi di calcolo.
 - **Categoria, specifiche e foto si rileggono prima di salvare la bozza.** Nel modulo di inserzione di eBay.it la categoria suggerita può essere sbagliata (uno smartwatch proposto come «Proteggi schermo», corretto a mano in «Smartwatch»); le specifiche compilate dal catalogo possono avere la RAM sbagliata o scambiare RAM e SSD (un Mac mini); un primo caricamento delle foto le ha doppiate, tolte e ricaricate. Il catalogo fa risparmiare tempo ma non si pubblica senza rileggere categoria, specifiche e galleria (24/11/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 07-09/12/2026, ricevute il 10/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **«Invia proposta agli interessati»: sconto troppo basso.** Una proposta con sconto del 7,16% è stata rifiutata da eBay con «sconto troppo basso» e non è partita; la soglia esatta non è stata letta [DA VERIFICARE]. Si prova con uno sconto più ampio o si abbassa il prezzo dell'inserzione (account di Cristiano, 09/12/2026).
+
 
 ## 5. Inserzioni sponsorizzate: tre strategie, tre modi di pagare
 

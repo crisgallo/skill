@@ -1,5 +1,8 @@
 # Changelog ga4-performance
 
+## 10/12/2026
+- 🟡 Sez. 2: sapere via Mother (10/12): i referral indesiderati aggiunti nel tag Google restano «non pubblicati» finché non si manda una versione con «Invia»; verifica nel gtag.js servito.
+
 ## 09/12/2026
 - 🔴 Sez. 7: suggerimenti di conversione (nota di rilascio del 18/11/2026): accettandoli GA4 crea conversioni secondarie nell'account Google Ads collegato; controllo dei doppioni prima di accettare.
 

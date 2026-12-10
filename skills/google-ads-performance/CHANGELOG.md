@@ -1,6 +1,7 @@
 # Changelog google-ads-performance
 
 ## 10/12/2026
+- 🟡 Sez. 9 e 10: saperi via Mother (10/12): efficacia degli annunci Search letta sul dettaglio e non sulla colonna della tabella; gruppi «spariti» nascosti dal filtro «Stato campagna: Attivato»; sitelink già nell'account come prima leva.
 - 🔴 Sez. 10: nessuna campagna si accende finché ogni annuncio non è «Eccellente» sul pannello, «In attesa» non basta, vale anche per i gruppi di asset PMax; leve: 6 sitelink di campagna e titoli con le parole chiave della scheda (Cristiano, 09/12, feedback_annunci_solo_eccellenti.md).
 
 ## 08/12/2026

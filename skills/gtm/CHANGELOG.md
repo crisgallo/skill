@@ -1,5 +1,8 @@
 # Changelog gtm (fino al 30/10/2026 «gtm-server-side»)
 
+## 10/12/2026
+- 🟡 Sez. 5: sapere via Mother (10/12): le modifiche alle impostazioni del tag Google (referral indesiderati) si pubblicano con «Invia» come ogni versione del container.
+
 ## 03/12/2026
 - 🔴 Sez. 5, 12 e 14: ogni modifica a un container, web o server, si porta nello stesso task nel piano di misurazione del sito (nota «da pubblicare» per le modifiche in Anteprima), il task non si chiude finché il piano non è allineato (regola di Cristiano del 03/12/2026, via Mother).
 - 🟡 Sez. 1: Site Kit con plugin conversion tracking acceso manda purchase, add_to_cart e lead da solo, doppio con gli attivatori GTM (documentazione Site Kit riletta il 03/12/2026).
