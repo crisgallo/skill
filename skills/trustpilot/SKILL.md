@@ -5,7 +5,7 @@ description: "Regole operative verificate per gestire Trustpilot su un e-commerc
 
 # Trustpilot: regole operative
 
-**Ultima verifica delle fonti: 18 novembre 2026.**
+**Ultima verifica delle fonti: 10 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -114,6 +114,7 @@ Fonte unica: [Guidelines for Businesses v7.3, settembre 2026](https://corporate.
 - Per "non basata su esperienza reale": il software di rilevazione decide per primo; se l'azienda non è d'accordo, **risponde all'email della decisione con documentazione** (nessun ordine nel periodo, riferimenti a prodotti/sedi inesistenti); se Trustpilot concorda "sposta la recensione offline e avvisa il recensore", che può controbattere con prove ([Changes to reported reviews](https://business.trustpilot.com/blog/build-trusted-brand/changes-to-reported-reviews)). Prima si usa **Find Reviewer** per cercare il cliente nel proprio database.
 - ⛔ **Non si segnala per il tono, per "è ingiusta" o per far sparire le 1 stella.** Segnalare troppo in fretta, per motivi sbagliati o in modo sbilanciato sulle negative è misuso e porta a warning, poi a restrizioni della funzione (sez. 7).
 - Tempi di risposta: 1-3 giorni sui piani a pagamento, 1-2 settimane sul Free: **regola empirica di terzi, non numero Trustpilot** ([reverbico](https://reverbico.com/blog/remove-trustpilot-reviews/)).
+- 🟡 **Recensioni scritte con l'aiuto dell'IA** ([corporate.trustpilot.com/trust](https://corporate.trustpilot.com/trust), sezione «AI and reviews» aggiunta, letta il 10/12/2026): chi ha avuto un'esperienza vera **può usare l'IA per scrivere** (trovare le parole, tradurre); Trustpilot rimuove le recensioni generate dall'IA che descrivono esperienze mai avvenute e giudica l'autenticità guardando l'account e i suoi collegamenti, non lo stile del testo. Nel 2025 la tecnologia ha intercettato da sola il **91% dei 7,8 milioni di recensioni false rimosse**. Quindi «sembra scritta dall'IA» non è un motivo di segnalazione: si segnala solo con uno dei motivi ammessi qui sopra.
 
 ---
 

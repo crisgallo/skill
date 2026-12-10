@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 10/12/2026
+- 🟡 Sez. 5: sessioni cloud: copia dell'ID di sessione, elenco delle archiviate, Auto-fix di una PR dal menu, da /autofix-pr o dall'app mobile.
+
 ## 09/12/2026
 - 🟡 Sez. 4: pagina memory riletta il 09/12: @ fra backtick non importa, radice del filesystem saltata, CLAUDE.md delle sottocartelle caricati al primo file toccato, claudeMdExcludes.
 - 🟡 Sez. 6: dall'elenco claude.com dell'08/12: Claude Tag per tutti in Slack, plugin QuickBooks di Intuit, standard Workload Authorization Grant [DA VERIFICARE].

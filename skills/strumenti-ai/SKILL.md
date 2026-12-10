@@ -5,7 +5,7 @@ description: "Regole operative verificate per usare gli strumenti Anthropic da c
 
 # Strumenti AI di Anthropic: regole operative
 
-**Ultima verifica delle fonti: 9 dicembre 2026.**
+**Ultima verifica delle fonti: 10 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -112,7 +112,7 @@ Claude Code è «uno strumento agentico che legge il codice, modifica file, eseg
 - **Ambienti**: configurazione salvata con accesso di rete, variabili e script di avvio; il primo si chiama **Default** e parte con rete «Limited». Lo script di avvio è messo in cache solo se finisce in **circa cinque minuti**. GitHub: serve la **Claude GitHub App** (indispensabile per Auto-fix, che segue una PR e corregge CI e commenti), oppure `/web-setup` con il proprio token.
 - Da cloud a locale: `claude --teleport` (o `/teleport`) riporta la sessione nel terminale, con git pulito e lo stesso account. Da locale si continua una sessione cloud con `claude -p "messaggio" --cloud <id>`.
 - **Attività pianificate** (`/schedule`, pagina claude.ai/code/routines; prima si chiamavano «routines»): girano in autonomia e **non possono fare domande**, quindi il prompt deve bastare da solo e le regole devono stare nel repository, non nella testa della chat (il modello è `ROUTINE.md` di questo repository). Alternative: attività pianificate del desktop, GitHub Actions, `/loop` nella sessione corrente.
-- Le sessioni cloud **scadono dopo un periodo di inattività**: la conversazione si recupera, i comandi in corso e i `/loop` no. In cloud funzionano `/compact`, `/context` e `/clear`; `/config` apre il browser. Condivisione: Privata o Pubblica su Pro e Max, Privata o Team su Team ed Enterprise.
+- Le sessioni cloud **scadono dopo un periodo di inattività**: la conversazione si recupera, i comandi in corso e i `/loop` no. In cloud funzionano `/compact`, `/context` e `/clear`; `/config` apre il browser. Condivisione: Privata o Pubblica su Pro e Max, Privata o Team su Team ed Enterprise. 🟡 Pagina [sessioni cloud](https://code.claude.com/docs/en/claude-code-on-the-web) riletta il 10/12/2026: l'**ID di sessione** si copia dal menu «⋯» della sessione nella barra laterale di claude.ai/code (Copy > Session ID); le sessioni **archiviate** stanno in un elenco a parte e si ripristinano con «Unarchive»; la cancellazione è dalla barra laterale, dal menu della sessione o dalla scheda Archived; **Auto-fix di una PR** si accende dal menu «⋯» accanto al titolo della pull request, da terminale con `/autofix-pr` sul ramo della PR o dall'app mobile chiedendo di seguire la PR.
 - **Remote Control** collega una sessione al proprio computer per leggere cartelle e usare il browser locale ([panoramica](https://code.claude.com/docs/en/overview)); una sessione resta legata al primo computer a cui si attacca.
 
 ---

@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 10/12/2026
+- 🟡 Sez. 7: retention degli eventi email (articolo del 09/12): cancellazione solo con oltre 10 milioni di eventi e dati oltre 24 mesi, clic esclusi, avviso a 9 milioni, 7 giorni di preavviso, retention estesa Enterprise a 10 anni.
+
 ## 09/12/2026
 - 🟡 Sez. 5b: Brevo AI nell'articolo degli strumenti di vendita (assistenza sulla piattaforma, contenuti e segmenti suggeriti), riletto il 09/12.
 

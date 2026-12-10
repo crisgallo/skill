@@ -1,5 +1,8 @@
 # Changelog google-search-console
 
+## 10/12/2026
+- 🟡 Sez. 9: API Search Analytics, parametro scope overall/generativeAi (dati dal 18/05/2026, senza posizione media), proprietà piattaforma sc-creator-profile.
+
 ## 08/12/2026
 - 🟡 Sez. 4: pagina delle anomalie riletta l'08/12: dal 05/12/2026 la classificazione più precisa delle query di brand può abbassare clic e impressioni filtrati per brand; discontinuità da annotare nel report.
 

@@ -1,5 +1,8 @@
 # Changelog trustpilot
 
+## 10/12/2026
+- 🟡 Sez. 6: pagina corporate «Trust» con la sezione AI and reviews: IA ammessa per scrivere un'esperienza vera, rimosse le recensioni inventate; 91% dei 7,8 milioni di false del 2025 intercettate in automatico.
+
 ## 18/11/2026
 - 🟡 Sez. 15: sapere via Mother #28 (18/11): la data degli inviti in coda si cambia solo un invito alla volta con «Modifica invito», nessuna azione in blocco.
 

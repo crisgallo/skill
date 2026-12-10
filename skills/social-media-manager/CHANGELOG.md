@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 10/12/2026
+- 🔴 Sez. 5: dal 09/12/2026 nei reel degli articoli niente commento da fissare, il rimando a Substack resta solo nella didascalia; prima di portare a Cristiano un passo suo si controlla che si sia già fatto nelle consegne uguali (Cristiano, 09/12, feedback_reel_rimando_substack.md e feedback_reel_senza_commento_fissato.md).
+
 ## 06/12/2026
 - 🟡 Sez. 5: sapere via Mother (06/12): da Business Suite i caroselli Instagram programmati restano quadrati anche con ritaglio 4:5 (si impaginano a 1440×1440), le storie 1440×2560 vengono portate a 1152×2048 senza tagli, l'anteprima dei reel è 720×1280.
 

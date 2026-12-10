@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-09",
+  "ultima_lettura": "2026-12-10",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -572,8 +572,8 @@
     "esito": "20/11: versione del 19/11 (voce aperta non vuol dire non fatto), regola di processo di Mother, non integrata"
    },
    "feedback_reel_rimando_substack.md": {
-    "modificato": "2026-11-18",
-    "esito": "19/11: regola finale di Cristiano del 18/11 sui reel degli articoli: integrata in social-media-manager sez. 5 e 12"
+    "modificato": "2026-12-09",
+    "esito": "10/12: versione del 09/12 (3.115 byte): tolto il commento fissato dal 09/12, resta il rimando a Substack in didascalia: integrata in social-media-manager sez. 5 📌 🔴"
    },
    "feedback_reel_rimando_al_blog.md": {
     "modificato": "2026-11-18",
@@ -714,6 +714,14 @@
    "feedback_voce_bloccata_si_sposta.md": {
     "modificato": "2026-12-08",
     "esito": "09/12: copia dell'08/12 della regola del 03/09/2026 (voce bloccata, due spostata dietro al blocco senza chiedere), già in trello sez. 5; nulla di nuovo"
+   },
+   "feedback_reel_senza_commento_fissato.md": {
+    "modificato": "2026-12-09",
+    "esito": "10/12: regola di Cristiano del 09/12 (niente commento da fissare sotto i reel; un passo nuovo per Cristiano si controlla sulle consegne precedenti): integrata in social-media-manager sez. 5 📌 🔴"
+   },
+   "feedback_annunci_solo_eccellenti.md": {
+    "modificato": "2026-12-09",
+    "esito": "10/12: marcata LOCALE di un e-commerce ma con la regola di Cristiano in forma generale (nessun annuncio parte se non è «Eccellente»): integrata anonimizzata in google-ads-performance sez. 10 📌 🔴, senza ID account né nomi di prodotti"
    }
   }
  },
@@ -920,7 +928,8 @@
     "🔴 Sez. 1: sui primi tre scaglioni di Starter e Standard (500, 1.500, 2.500 contatti) superato il tetto Brevo passa da solo allo scaglione successivo e il costo sale; pausa del mensile fino a 3 mesi; annuale con sconto 10% (articolo riscritto il 07/12)",
     "🟡 Sez. 1: tabella prezzi degli add-on (postazioni 12 $ e 156,60 $ per 5, logo rimosso 12 $ su Starter, IP dedicato 251 $/anno, SAML 324 $/mese, landing 250 $, multilingua 215 $, dati avanzati 429 $)",
     "🟡 Sez. 11: changelog API del 07/12: brand kit in lettura e scrittura, HTML di una email convertito in design drag-and-drop",
-    "🟡 Sez. 5b: Brevo AI nell'articolo degli strumenti di vendita (assistenza sulla piattaforma, contenuti e segmenti suggeriti)"
+    "🟡 Sez. 5b: Brevo AI nell'articolo degli strumenti di vendita (assistenza sulla piattaforma, contenuti e segmenti suggeriti)",
+    "🟡 Sez. 7: retention degli eventi email: cancellazione solo con oltre 10 milioni di eventi e dati oltre 24 mesi, clic esclusi, avviso a 9 milioni, 7 giorni di preavviso, retention estesa Enterprise a 10 anni"
    ]
   },
   "meta-ads-performance": {
@@ -976,7 +985,8 @@
    "livello": "minore",
    "voci": [
     "02/12 🟡 sez. 4: scheda Search generative AI features del rapporto Insights con quota di impressioni a fasce di 20 punti (minimo 100 impressioni) e sezione «Measure visibility» della guida all'IA generativa",
-    "🟡 Sez. 4: dal 05/12/2026 classificazione più precisa delle query di brand, possibile calo di clic e impressioni filtrati per brand"
+    "🟡 Sez. 4: dal 05/12/2026 classificazione più precisa delle query di brand, possibile calo di clic e impressioni filtrati per brand",
+    "🟡 Sez. 9: API Search Analytics, parametro scope overall/generativeAi (dati dal 18/05/2026, senza posizione media), proprietà piattaforma sc-creator-profile"
    ]
   },
   "google-merchant-center": {
@@ -990,9 +1000,10 @@
   },
   "social-media-manager": {
    "dal": "2026-12-06",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
-    "06/12 🟡 sez. 5: sapere via Mother: da Business Suite i caroselli Instagram programmati restano quadrati anche con ritaglio 4:5, storie portate a 1152×2048, anteprima reel 720×1280"
+    "06/12 🟡 sez. 5: sapere via Mother: da Business Suite i caroselli Instagram programmati restano quadrati anche con ritaglio 4:5, storie portate a 1152×2048, anteprima reel 720×1280",
+    "🔴 Sez. 5: dal 09/12/2026 nei reel degli articoli niente commento da fissare, il rimando a Substack resta solo nella didascalia; prima di portare a Cristiano un passo suo si controlla che si sia già fatto nelle consegne uguali (Cristiano, 09/12)"
    ]
   },
   "strumenti-ai": {
@@ -1001,7 +1012,8 @@
    "voci": [
     "07/12 🔴 sez. 3: per caricare una skill su claude.ai si apre l'indirizzo diretto claude.ai/customize/skills («+», «Upload a skill», con l'esecuzione del codice accesa), la voce «Personalizza > Skill» nel menu non esiste (Cristiano, 07/12/2026, via Mother)",
     "🟡 Sez. 3: in Cowork la directory dell'organizzazione da «Customize» (o «Explore») e «+»; Sez. 4: Claude Code 2.1.339 (Haiku 5.5 su Bedrock, Vertex, Foundry; fine del controllo di sicurezza integrato della modalità auto)",
-    "🟡 Sez. 4: pagina memory (CLAUDE.md: @ fra backtick, radice saltata, sottocartelle caricate al primo file toccato, claudeMdExcludes); Sez. 6: Claude Tag per tutti in Slack, plugin QuickBooks di Intuit [DA VERIFICARE]"
+    "🟡 Sez. 4: pagina memory (CLAUDE.md: @ fra backtick, radice saltata, sottocartelle caricate al primo file toccato, claudeMdExcludes); Sez. 6: Claude Tag per tutti in Slack, plugin QuickBooks di Intuit [DA VERIFICARE]",
+    "🟡 Sez. 5: sessioni cloud, copia dell'ID di sessione, archiviate, Auto-fix di una PR dal menu, da /autofix-pr o dall'app mobile"
    ]
   },
   "trello": {
@@ -1014,9 +1026,10 @@
   },
   "google-ads-performance": {
    "dal": "2026-12-08",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
-    "🟡 Sez. 7: «Nuove ricerche di brand» (53 giorni, solo allowlist) distinte da «Tutte le ricerche di brand», colonne della tabella Campagne"
+    "🟡 Sez. 7: «Nuove ricerche di brand» (53 giorni, solo allowlist) distinte da «Tutte le ricerche di brand», colonne della tabella Campagne",
+    "🔴 Sez. 10: nessuna campagna si accende finché ogni annuncio non è «Eccellente» sul pannello, «In attesa» non basta, vale anche per i gruppi di asset PMax; leve: 6 sitelink di campagna e titoli con le parole chiave della scheda (Cristiano, 09/12)"
    ]
   },
   "chatgpt-ads-performance": {
@@ -1025,6 +1038,13 @@
    "voci": [
     "🟡 Sez. 11: Ads Manager Beta overview del 07/12: impostazioni account con membri, permessi, chiavi API, fatturazione, registro modifiche",
     "🟡 Sez. 2, 4, 7, 9: pagine del centro assistenza aggiornate l'08/12: profilo di fatturazione self-serve, fatturazione a impression o a clic scelta alla creazione (cambio solo clonando), hero image 16:9 1200 x 675 in distribuzione graduale, URL di destinazione troppo lungo blocca la consegna, definizioni di Reach e Frequency"
+   ]
+  },
+  "trustpilot": {
+   "dal": "2026-12-10",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 6: IA ammessa per scrivere una recensione su un'esperienza vera, rimosse quelle inventate; «sembra scritta dall'IA» non è motivo di segnalazione"
    ]
   }
  },
@@ -1060,7 +1080,7 @@
   "consent-mode-privacy": "2026-12-07"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-09",
+  "ultima_lettura": "2026-12-10",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1523,6 +1543,11 @@
     "data": "2026-12-09",
     "mittente": "altre 13 mail del filtro: rendimento mensile Merchant Center e Search Console, promo Google Ads Rewards, avviso Workspace, eBay, Trustpilot, LinkedIn, Substack",
     "esito": "non newsletter di prodotto, nulla da integrare"
+   },
+   "giro-2026-12-10": {
+    "data": "2026-12-10",
+    "mittente": "10 mail del filtro: notifica Brevo di campagna inviata, avvisi utenti Google Ads, avviso budget Harvest, eBay, Trustpilot, Substack, Workspace",
+    "esito": "nessuna newsletter di prodotto, nulla da integrare"
    }
   }
  },
