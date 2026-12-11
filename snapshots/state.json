@@ -895,23 +895,6 @@
     "26/11 🟡 sez. 13: versionamento API con header Api-Revision"
    ]
   },
-  "wordpress-woocommerce": {
-   "dal": "2026-11-21",
-   "livello": "sostanziale",
-   "voci": [
-    "21/11 🟡 dettagli 11.3.1 dai commenti al post (hook Store API rimosso, PayPal Payments)",
-    "22/11 🟡 date di supporto PHP 8.6",
-    "22/11 🟡 Complianz blocca Jetpack Stats (via Mother)",
-    "24/11 🟡 sez. 1: WordPress 7.2 compatibile con PHP 8.6 dalla Beta 5 (nota del 23/11/2026); sez. 10: Email Design di WordPress.com (Aspetto → Design dell'e-mail)",
-    "25/11 🟡 sez. 6: sapere via Mother: Redirection confronta la query in modo esatto, URL rediretto con UTM o fbclid risponde 404",
-    "02/12 🟡 sez. 1: WooCommerce 11.4 in beta dal 01/12/2026 (MPN nativo, collezioni e filtri, MCP abilities), rilascio nella settimana del 14/12/2026",
-    "05/12 🟡 sez. 2: Stripe Gateway, la password nei metadati riguarda solo la 10.9.0 ma le altre falle toccano anche le versioni più vecchie, chiuse solo in 11.1.2 e 11.2.0",
-    "🟡 Sez. 2: WooCommerce 11.3.1, i moduli di registrazione personalizzati vengono rifiutati se la creazione account nella pagina Il mio account è spenta",
-    "🔴 Sez. 1 e 2: WordPress 7.2 «Vince» uscita l'08/12/2026: tema Ipsum, icone nuove dell'amministrazione, endpoint /?random con Random base nei permalink, Note con reazioni, stili dei moduli in Stili globali, supporto a PHP 8.6",
-    "🟡 Sez. 10: collegamento del sito WordPress.com a ChatGPT e Claude via MCP gratuito su tutti i piani (email del 10/12 e pagina wordpress.com/ai)",
-    "🔴 Sez. 2: WooCommerce 11.3.2 (10/12/2026), patch di sicurezza senza aggiornamento del database: avvisi del negozio e Mini-Cart protetti, blocco Checkout con cambio sessione, compatibilità PHP 8.5; si aggiorna in giornata"
-   ]
-  },
   "brevo": {
    "dal": "2026-11-24",
    "livello": "sostanziale",
@@ -1092,7 +1075,7 @@
   "chatgpt-ads-performance": "2026-12-07",
   "ga4-performance": "2026-11-23",
   "linkedin-ads": "2026-11-30",
-  "wordpress-woocommerce": "2026-11-20",
+  "wordpress-woocommerce": "2026-12-11",
   "meta-ads-performance": "2026-11-23",
   "meta-pixel-capi": "2026-11-23",
   "trello": "2026-11-30",
