@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 11/12/2026
+- 🔴 Sez. 3: Instagram dal 02/12/2026: contenuti IA realistici senza etichetta (ora anche le immagini) fuori dai consigli, profilo compreso; etichetta «Profilo generato con l'IA» dal 31/08.
+
 ## 10/12/2026
 - 🔴 Sez. 5: dal 09/12/2026 nei reel degli articoli niente commento da fissare, il rimando a Substack resta solo nella didascalia; prima di portare a Cristiano un passo suo si controlla che si sia già fatto nelle consegne uguali (Cristiano, 09/12, feedback_reel_rimando_substack.md e feedback_reel_senza_commento_fissato.md).
 

@@ -1,5 +1,10 @@
 # Changelog chatgpt-ads-performance
 
+## 11/12/2026
+- 🟡 Sez. 1: pagina Business Agent dell'11/12: bozze dei testi dal plugin Ads Manager, nessun plugin proprio dentro l'agente.
+- 🔴 Sez. 4: Max Bid e Max CPC si ritirano nella settimana del 04/01/2027 (non il 01/01); target di partenza dal costo medio recente, oppure intelligent bidding (newsletter OpenAI del 10/12).
+- 🟡 Sez. 1 e 2: link diretto al Business Agent da Business Hub senza campagna, formato «Ask [brand] a question» con Enable agent chats; feed di prodotti configurabile dal plugin Ads Manager in ChatGPT (newsletter del 10/12).
+
 ## 09/12/2026
 - 🟡 Sez. 4: campagne a conversione, fatturazione a impression o a clic scelta alla creazione, cambio solo clonando e ricontrollando il budget (pagina 20001412 dell'08/12).
 - 🟡 Sez. 7: hero image ad 16:9 1200 x 675 in distribuzione graduale; URL di destinazione troppo lungo blocca la consegna di un annuncio approvato (pagine 20001207 e 20001217 dell'08/12).

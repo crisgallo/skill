@@ -5,7 +5,7 @@ description: "Regole operative verificate per fare audit, brief agli sviluppator
 
 # PrestaShop: regole operative
 
-**Ultima verifica delle fonti: 8 dicembre 2026.**
+**Ultima verifica delle fonti: 11 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -185,6 +185,9 @@ Pannello: **Parametri negozio > Traffico e SEO > SEO e URL** ([docs 8, SEO and U
 - Supporto post-vendita: dal 01/07/2021 la "Zen Option" è sostituita da **Business Care**, abbonamento nel conto Marketplace ([helpcenter partners, Zen Option](https://helpcenter-partners.prestashop.com/hc/en-us/articles/18371101719314-Zen-Option)). Durata degli aggiornamenti inclusi con l'acquisto: [DA VERIFICARE] sulla pagina del modulo.
 - Prima di un aggiornamento major si verifica **modulo per modulo** la compatibilità dichiarata sulla scheda Addons; se la scheda non elenca la major di arrivo, il modulo va considerato incompatibile finché l'autore non risponde.
 - I moduli "PrestaShop SA / PrestaShop Corp" (Marketing with Google, Social, Account, Checkout) richiedono un **PrestaShop Account** collegato: senza, non si configurano.
+- 🟡 **PrestaShop Payments, annunciato al PS Summit di novembre 2026, disponibile a inizio 2027** ([Core Monthly novembre 2026](https://build.prestashop-project.org/news/2026/core-monthly-2026-11-01-2026-11-30/), 10/12/2026, letto l'11/12): soluzione di pagamento disegnata da PrestaShop sull'infrastruttura di PayPal, **un solo modulo per carte, PayPal, Apple Pay, Google Pay e metodi locali europei** (iDEAL, Bancontact, Blik secondo il mercato); prodotto, prezzi e supporto di PrestaShop, servizi di pagamento di PayPal. Prezzi e disponibilità per l'Italia [DA VERIFICARE] all'uscita: finché non c'è, su un negozio nuovo si sceglie fra i gateway di oggi (sez. 15).
+- 🟡 **DevDocs MCP server** ([post del 01/12/2026](https://build.prestashop-project.org/), letto l'11/12): la documentazione per sviluppatori di PrestaShop 9 si collega agli assistenti IA come server MCP, così le risposte su hook e API vengono dalla documentazione ufficiale e non a memoria; utile a chi scrive brief tecnici con Claude, da indicare allo sviluppatore.
+
 
 ---
 

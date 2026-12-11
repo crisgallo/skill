@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 11/12/2026
+- 🟡 Sez. 9: articolo delle statistiche riscritto il 10/12: «Analyze campaign with AI», MPP incluse per default; Sez. 11: API delle wishlist e limiti in RPS, RPM e RPH.
+
 ## 10/12/2026
 - 🟡 Sez. 4: sapere via Mother (10/12): una campagna pianificata si ferma con «Sospendi» e «Conferma», poi si modifica e si riprogramma.
 - 🟡 Sez. 7: retention degli eventi email (articolo del 09/12): cancellazione solo con oltre 10 milioni di eventi e dati oltre 24 mesi, clic esclusi, avviso a 9 milioni, 7 giorni di preavviso, retention estesa Enterprise a 10 anni.

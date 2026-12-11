@@ -1,5 +1,9 @@
 # Changelog wordpress-woocommerce
 
+## 11/12/2026
+- 🔴 Sez. 2: WooCommerce 11.3.2 (10/12/2026), patch di sicurezza senza aggiornamento del database: avvisi del negozio e Mini-Cart protetti, blocco Checkout con cambio sessione, compatibilità PHP 8.5; si aggiorna in giornata.
+- 🟡 Sez. 10: collegamento del sito WordPress.com a ChatGPT e Claude via MCP gratuito su tutti i piani (email del 10/12 e pagina wordpress.com/ai).
+
 ## 09/12/2026
 - 🔴 Sez. 1 e 2: WordPress 7.2 «Vince» uscita l'08/12/2026: tema Ipsum, icone nuove dell'amministrazione, endpoint /?random con Random base nei permalink, Note con reazioni, stili dei moduli in Stili globali, supporto a PHP 8.6.
 

@@ -5,7 +5,7 @@ description: "Regole operative verificate per usare gli strumenti Anthropic da c
 
 # Strumenti AI di Anthropic: regole operative
 
-**Ultima verifica delle fonti: 10 dicembre 2026.**
+**Ultima verifica delle fonti: 11 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -52,6 +52,8 @@ Quattro modelli correnti, tutti con **finestra di contesto da 1 milione di token
 | Enterprise | 20 $/posto/mese annuale, minimo 20 posti | uso a tariffe API |
 
 🔴 **Pagina prezzi riletta il 01/12/2026**: i **crediti API mensili** inclusi sono **100 $ su Max, 200 $ su Ultra e fino a 500 $ al mese in comune sul Team** (voce nuova, †: si riscattano dal piano, valgono sulla Claude Platform); su Team **Fable è disponibile solo sui posti Premium, per metà dei limiti settimanali**; l'Enterprise ora è in due versioni, **self-serve** (carta o ACH, solo annuale, senza prove né consulenza) e **sales-assisted** (fatturazione, prove, sconti a volume), entrambe 20 $/posto/mese più l'uso a tariffe API. 🟡 **Progetti nuovi in beta su Team ed Enterprise** ([articolo claude.com del 30/11/2026](https://claude.com/resources/articles/sheets-whiteboards-data)): una conversazione sola e Claude lavora in thread paralleli.
+
+🔴 **Pagina prezzi riletta l'11/12/2026**: **Fable sul Pro «a crediti di utilizzo»** (nella tabella: Free no, **Pro «Usage credits»**, **Max e Ultra «50% of weekly limits»**: su Pro Fable non entra nel limite del piano, si paga dai crediti di utilizzo, sez. sotto), voce nuova **«Hand off and schedule tasks»** su Pro, Max e Ultra (delega e attività pianificate, non sul Free) e **Claude Duet** (beta privata su richiesta, incluso in Pro, Max, Ultra e Team, disponibile secondo il paese di fatturazione, consuma lo stesso pool di utilizzo del piano); Ultra con 200 $ al mese di crediti API («up from 100 on Max»). Chiude il [DA VERIFICARE] sotto sul Fable nel Pro: oggi la pagina dice crediti, non limite incluso.
 
 Fonte: [claude.com/pricing](https://claude.com/pricing). Prezzi in euro non mostrati: la fattura italiana si legge sull'account, non si deduce.
 

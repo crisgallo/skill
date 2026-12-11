@@ -1,5 +1,8 @@
 # Changelog ga4-performance
 
+## 11/12/2026
+- 🔴 Sez. 7: dal 10/12/2026 il collegamento Search Console porta il report «Pagine IA generativa» (impressioni, clic e CTR per pagina in AI Overviews e AI Mode); canale «unassigned imported» dal 07/12.
+
 ## 10/12/2026
 - 🟡 Sez. 2: sapere via Mother (10/12): i referral indesiderati aggiunti nel tag Google restano «non pubblicati» finché non si manda una versione con «Invia»; verifica nel gtag.js servito.
 

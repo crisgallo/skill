@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 11/12/2026
+- 🔴 Sez. 2: pagina prezzi dell'11/12: Fable sul Pro a crediti di utilizzo (Max e Ultra 50% dei limiti settimanali), «Hand off and schedule tasks» sui piani a pagamento, Claude Duet in beta privata inclusa in Pro, Max, Ultra e Team.
+
 ## 10/12/2026
 - 🟡 Sez. 5: sessioni cloud: copia dell'ID di sessione, elenco delle archiviate, Auto-fix di una PR dal menu, da /autofix-pr o dall'app mobile.
 

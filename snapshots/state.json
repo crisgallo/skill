@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-10",
+  "ultima_lettura": "2026-12-11",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -907,7 +907,9 @@
     "02/12 🟡 sez. 1: WooCommerce 11.4 in beta dal 01/12/2026 (MPN nativo, collezioni e filtri, MCP abilities), rilascio nella settimana del 14/12/2026",
     "05/12 🟡 sez. 2: Stripe Gateway, la password nei metadati riguarda solo la 10.9.0 ma le altre falle toccano anche le versioni più vecchie, chiuse solo in 11.1.2 e 11.2.0",
     "🟡 Sez. 2: WooCommerce 11.3.1, i moduli di registrazione personalizzati vengono rifiutati se la creazione account nella pagina Il mio account è spenta",
-    "🔴 Sez. 1 e 2: WordPress 7.2 «Vince» uscita l'08/12/2026: tema Ipsum, icone nuove dell'amministrazione, endpoint /?random con Random base nei permalink, Note con reazioni, stili dei moduli in Stili globali, supporto a PHP 8.6"
+    "🔴 Sez. 1 e 2: WordPress 7.2 «Vince» uscita l'08/12/2026: tema Ipsum, icone nuove dell'amministrazione, endpoint /?random con Random base nei permalink, Note con reazioni, stili dei moduli in Stili globali, supporto a PHP 8.6",
+    "🟡 Sez. 10: collegamento del sito WordPress.com a ChatGPT e Claude via MCP gratuito su tutti i piani (email del 10/12 e pagina wordpress.com/ai)",
+    "🔴 Sez. 2: WooCommerce 11.3.2 (10/12/2026), patch di sicurezza senza aggiornamento del database: avvisi del negozio e Mini-Cart protetti, blocco Checkout con cambio sessione, compatibilità PHP 8.5; si aggiorna in giornata"
    ]
   },
   "brevo": {
@@ -930,7 +932,8 @@
     "🟡 Sez. 11: changelog API del 07/12: brand kit in lettura e scrittura, HTML di una email convertito in design drag-and-drop",
     "🟡 Sez. 5b: Brevo AI nell'articolo degli strumenti di vendita (assistenza sulla piattaforma, contenuti e segmenti suggeriti)",
     "🟡 Sez. 7: retention degli eventi email: cancellazione solo con oltre 10 milioni di eventi e dati oltre 24 mesi, clic esclusi, avviso a 9 milioni, 7 giorni di preavviso, retention estesa Enterprise a 10 anni",
-    "🟡 Sez. 4: campagna pianificata si ferma con «Sospendi» e «Conferma», poi si modifica e si riprogramma (sapere via Mother, 10/12)"
+    "🟡 Sez. 4: campagna pianificata si ferma con «Sospendi» e «Conferma», poi si modifica e si riprogramma (sapere via Mother, 10/12)",
+    "🟡 Sez. 9: articolo delle statistiche riscritto il 10/12: «Analyze campaign with AI», MPP incluse per default; Sez. 11: API delle wishlist e limiti in RPS, RPM e RPH"
    ]
   },
   "meta-ads-performance": {
@@ -947,7 +950,8 @@
    "voci": [
     "25/11 🟡 sez. 10: checklist di igiene di sicurezza del progetto PrestaShop (post del 24/11/2026: WAF, cartella admin con IP o Basic Auth, 2FA via modulo e nativa prevista nella 9.3, niente rotazione password a 90 giorni, prefisso tabelle non ps_)",
     "03/12 🟡 sez. 10 e 15: saperi via Mother: sito compromesso riconosciuto da un iframe prima del doctype servito solo a iOS; widget Slides di AxonCreator; Creative Popup sopra il banner dei cookie; regole carrello disattivate ma ancora applicate",
-    "🟡 Sez. 15: Smart Blog, la Published Date non nasconde l'articolo, il testo salvato su un articolo attivo va online subito (sapere via Mother, 08/12)"
+    "🟡 Sez. 15: Smart Blog, la Published Date non nasconde l'articolo, il testo salvato su un articolo attivo va online subito (sapere via Mother, 08/12)",
+    "🟡 Sez. 11: PrestaShop Payments (su PayPal, un modulo per carte, PayPal, Apple Pay, Google Pay e metodi locali, inizio 2027) e DevDocs MCP server (01/12)"
    ]
   },
   "ebay-venditore": {
@@ -969,7 +973,8 @@
     "26/11 🟡 sez. 9: sapere via Mother: un'esplorazione aperta per leggere i dati resta nella proprietà del cliente, da eliminare a mano",
     "02/12 🟡 sez. 7: dal 01/02/2027 il collegamento a Google Ads porta anche gli indirizzi IP del tag GA4 (email di servizio Google Analytics del 02/12/2026)",
     "🔴 Sez. 7: suggerimenti di conversione (nota di rilascio del 18/11/2026): accettandoli GA4 crea conversioni secondarie nell'account Google Ads collegato; controllare i doppioni prima di accettare",
-    "🟡 Sez. 2: referral indesiderati nel tag Google pubblicati con «Invia», verifica nel gtag.js (sapere via Mother, 10/12)"
+    "🟡 Sez. 2: referral indesiderati nel tag Google pubblicati con «Invia», verifica nel gtag.js (sapere via Mother, 10/12)",
+    "🔴 Sez. 7: dal 10/12/2026 il collegamento Search Console porta il report «Pagine IA generativa» (impressioni, clic e CTR per pagina in AI Overviews e AI Mode); canale «unassigned imported» dal 07/12"
    ]
   },
   "google-cloud": {
@@ -989,16 +994,18 @@
    "voci": [
     "02/12 🟡 sez. 4: scheda Search generative AI features del rapporto Insights con quota di impressioni a fasce di 20 punti (minimo 100 impressioni) e sezione «Measure visibility» della guida all'IA generativa",
     "🟡 Sez. 4: dal 05/12/2026 classificazione più precisa delle query di brand, possibile calo di clic e impressioni filtrati per brand",
-    "🟡 Sez. 9: API Search Analytics, parametro scope overall/generativeAi (dati dal 18/05/2026, senza posizione media), proprietà piattaforma sc-creator-profile"
+    "🟡 Sez. 9: API Search Analytics, parametro scope overall/generativeAi (dati dal 18/05/2026, senza posizione media), proprietà piattaforma sc-creator-profile",
+    "🟡 Sez. 8: il collegamento GA4 sblocca anche il rapporto «Pagine IA generativa» (dal 10/12/2026)"
    ]
   },
   "google-merchant-center": {
    "dal": "2026-12-04",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "04/12 🟡 sez. 11: report Prezzi riscritto con la scheda «How prices affect clicks» per strategia (pagina 9626903)",
     "06/12 🟡 sez. 12: sapere via Mother: promozione con omaggio, cosa controlla la revisione (descrizione piena, regalo nell'HTML servito, conferma esplicita nel carrello)",
-    "🟡 Sez. 7: tabella avanzata dei costi di spedizione, limiti 50 righe, 50 colonne, 2 dimensioni"
+    "🟡 Sez. 7: tabella avanzata dei costi di spedizione, limiti 50 righe, 50 colonne, 2 dimensioni",
+    "🔴 Sez. 12: norme delle promozioni riscritte (11/12): titolo con lo sconto minimo e non con il solo tetto, sconto sul prossimo acquisto almeno 5% o 5 $, codice di riscatto per la spedizione gratuita da sola, abbreviazioni ammesse e vietate"
    ]
   },
   "social-media-manager": {
@@ -1006,7 +1013,8 @@
    "livello": "sostanziale",
    "voci": [
     "06/12 🟡 sez. 5: sapere via Mother: da Business Suite i caroselli Instagram programmati restano quadrati anche con ritaglio 4:5, storie portate a 1152×2048, anteprima reel 720×1280",
-    "🔴 Sez. 5: dal 09/12/2026 nei reel degli articoli niente commento da fissare, il rimando a Substack resta solo nella didascalia; prima di portare a Cristiano un passo suo si controlla che si sia già fatto nelle consegne uguali (Cristiano, 09/12)"
+    "🔴 Sez. 5: dal 09/12/2026 nei reel degli articoli niente commento da fissare, il rimando a Substack resta solo nella didascalia; prima di portare a Cristiano un passo suo si controlla che si sia già fatto nelle consegne uguali (Cristiano, 09/12)",
+    "🔴 Sez. 3: Instagram dal 02/12/2026: contenuti IA realistici senza etichetta (ora anche le immagini) fuori dai consigli, profilo compreso; etichetta «Profilo generato con l'IA» dal 31/08"
    ]
   },
   "strumenti-ai": {
@@ -1016,7 +1024,8 @@
     "07/12 🔴 sez. 3: per caricare una skill su claude.ai si apre l'indirizzo diretto claude.ai/customize/skills («+», «Upload a skill», con l'esecuzione del codice accesa), la voce «Personalizza > Skill» nel menu non esiste (Cristiano, 07/12/2026, via Mother)",
     "🟡 Sez. 3: in Cowork la directory dell'organizzazione da «Customize» (o «Explore») e «+»; Sez. 4: Claude Code 2.1.339 (Haiku 5.5 su Bedrock, Vertex, Foundry; fine del controllo di sicurezza integrato della modalità auto)",
     "🟡 Sez. 4: pagina memory (CLAUDE.md: @ fra backtick, radice saltata, sottocartelle caricate al primo file toccato, claudeMdExcludes); Sez. 6: Claude Tag per tutti in Slack, plugin QuickBooks di Intuit [DA VERIFICARE]",
-    "🟡 Sez. 5: sessioni cloud, copia dell'ID di sessione, archiviate, Auto-fix di una PR dal menu, da /autofix-pr o dall'app mobile"
+    "🟡 Sez. 5: sessioni cloud, copia dell'ID di sessione, archiviate, Auto-fix di una PR dal menu, da /autofix-pr o dall'app mobile",
+    "🔴 Sez. 2: pagina prezzi dell'11/12: Fable sul Pro a crediti di utilizzo (Max e Ultra 50% dei limiti settimanali), «Hand off and schedule tasks» sui piani a pagamento, Claude Duet in beta privata inclusa in Pro, Max, Ultra e Team"
    ]
   },
   "trello": {
@@ -1033,15 +1042,18 @@
    "voci": [
     "🟡 Sez. 7: «Nuove ricerche di brand» (53 giorni, solo allowlist) distinte da «Tutte le ricerche di brand», colonne della tabella Campagne",
     "🔴 Sez. 10: nessuna campagna si accende finché ogni annuncio non è «Eccellente» sul pannello, «In attesa» non basta, vale anche per i gruppi di asset PMax; leve: 6 sitelink di campagna e titoli con le parole chiave della scheda (Cristiano, 09/12)",
-    "🟡 Sez. 9 e 10: saperi via Mother (10/12): efficacia letta sul dettaglio e non sulla colonna, gruppi nascosti dal filtro di stato, sitelink già nell'account come prima leva"
+    "🟡 Sez. 9 e 10: saperi via Mother (10/12): efficacia letta sul dettaglio e non sulla colonna, gruppi nascosti dal filtro di stato, sitelink già nell'account come prima leva",
+    "🟡 Sez. 4: pagina italiana delle conversioni avanzate per i lead riscritta: campo consenso, attributi della sessione, tutti gli identificatori, GCLID da importare comunque"
    ]
   },
   "chatgpt-ads-performance": {
    "dal": "2026-12-08",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "🟡 Sez. 11: Ads Manager Beta overview del 07/12: impostazioni account con membri, permessi, chiavi API, fatturazione, registro modifiche",
-    "🟡 Sez. 2, 4, 7, 9: pagine del centro assistenza aggiornate l'08/12: profilo di fatturazione self-serve, fatturazione a impression o a clic scelta alla creazione (cambio solo clonando), hero image 16:9 1200 x 675 in distribuzione graduale, URL di destinazione troppo lungo blocca la consegna, definizioni di Reach e Frequency"
+    "🟡 Sez. 2, 4, 7, 9: pagine del centro assistenza aggiornate l'08/12: profilo di fatturazione self-serve, fatturazione a impression o a clic scelta alla creazione (cambio solo clonando), hero image 16:9 1200 x 675 in distribuzione graduale, URL di destinazione troppo lungo blocca la consegna, definizioni di Reach e Frequency",
+    "🔴 Sez. 4: Max Bid e Max CPC si ritirano nella settimana del 04/01/2027 (non il 01/01); target di partenza dal costo medio recente, oppure intelligent bidding (newsletter OpenAI del 10/12)",
+    "🟡 Sez. 1 e 2: link diretto al Business Agent da Business Hub senza campagna, formato «Ask [brand] a question» con Enable agent chats, feed di prodotti dal plugin Ads Manager in ChatGPT; bozze dei testi dell'agente dal plugin (newsletter e pagina del 10-11/12)"
    ]
   },
   "trustpilot": {
@@ -1099,7 +1111,7 @@
   "consent-mode-privacy": "2026-12-07"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-10",
+  "ultima_lettura": "2026-12-11",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1567,6 +1579,21 @@
     "data": "2026-12-10",
     "mittente": "10 mail del filtro: notifica Brevo di campagna inviata, avvisi utenti Google Ads, avviso budget Harvest, eBay, Trustpilot, Substack, Workspace",
     "esito": "nessuna newsletter di prodotto, nulla da integrare"
+   },
+   "1a26258d0c1ec8f0": {
+    "data": "2026-12-10",
+    "mittente": "noreply@email.openai.com (ChatGPT Ads Product Updates)",
+    "esito": "integrata in chatgpt-ads-performance sez. 4 🔴 (ritiro Max Bid/Max CPC settimana del 04/01/2027), sez. 1 e 2 🟡 (link al Business Agent, Enable agent chats, feed dal plugin); pagina 20001634 illeggibile, [DA VERIFICARE]"
+   },
+   "1a261ee8e27199e2": {
+    "data": "2026-12-10",
+    "mittente": "hello@wordpress.com (ChatGPT and Claude stay on your free plan)",
+    "esito": "integrata in wordpress-woocommerce sez. 10 🟡, verificata su wordpress.com/ai"
+   },
+   "giro-2026-12-11": {
+    "data": "2026-12-11",
+    "mittente": "altre 8 mail del filtro: Trustpilot, eBay, Facebook Business Manager, X-GO Trenitalia, Substack",
+    "esito": "non newsletter di prodotto"
    }
   }
  },

@@ -5,7 +5,7 @@ description: "Regole operative verificate per leggere e usare Google Search Cons
 
 # Google Search Console: regole operative
 
-**Ultima verifica delle fonti: 10 dicembre 2026.**
+**Ultima verifica delle fonti: 11 dicembre 2026.**
 
 ---
 
@@ -140,7 +140,7 @@ description: "Regole operative verificate per leggere e usare Google Search Cons
 ## 8. Collegamento GA4 e rapporto Insights
 
 - **Il collegamento è uno a uno**: "You can link a web data stream to only one Search Console property" e viceversa; serve un **proprietario verificato** GSC con ruolo **Editor** su GA4 ([10737381](https://support.google.com/analytics/answer/10737381?hl=en)). Con proprietà Dominio si collega quella, non il prefisso.
-- Sblocca in GA4 i rapporti *Query di ricerca organica Google* e *Traffico di ricerca organica Google* (landing page con clic/impressioni GSC accanto a sessioni, eventi chiave e ricavi GA4). La raccolta **nasce non pubblicata**: va pubblicata dalla Libreria, altrimenti il cliente non la vede (vedi skill `ga4-performance`, sezione 5). Le metriche GSC si incrociano solo con landing page, dispositivo e Paese, e solo 16 mesi.
+- Sblocca in GA4 i rapporti *Query di ricerca organica Google* e *Traffico di ricerca organica Google* (landing page con clic/impressioni GSC accanto a sessioni, eventi chiave e ricavi GA4). La raccolta **nasce non pubblicata**: va pubblicata dalla Libreria, altrimenti il cliente non la vede (vedi skill `ga4-performance`, sezione 5). Le metriche GSC si incrociano solo con landing page, dispositivo e Paese, e solo 16 mesi. 🟡 Dal 10/12/2026 il collegamento sblocca anche il rapporto **«Pagine IA generativa»** in GA4: impressioni, clic e CTR per pagina in AI Overviews e AI Mode, per paese e dispositivo ([10737381](https://support.google.com/analytics/answer/10737381?hl=en) riletta l'11/12/2026); i numeri sono per pagina, quelli del rapporto IA generativa di Search Console per query e proprietà: si affiancano, non si sommano.
 - ✅ È il modo più veloce per ottenere **ricavi per landing page organica**: la domanda che un e-commerce fa davvero. Le query invece restano quelle di GSC, con gli stessi limiti di anonimizzazione.
 - **Rapporto Insights** in Search Console ([12945954](https://support.google.com/webmasters/answer/12945954?hl=en)): sostituisce il vecchio Search Console Insights beta; schede clic/impressioni, contenuti, query, Paesi, **brand vs non-brand** (assente su sottoproprietà e siti con poche impressioni), fonti aggiuntive, canali social sperimentali. Non richiede GA4. Va bene come pagina da mandare al cliente fra un report e l'altro, non come fonte del report: le definizioni di "brand" sono di Google e non si controllano.
 

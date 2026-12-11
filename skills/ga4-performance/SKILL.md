@@ -5,7 +5,7 @@ description: "Regole operative verificate per configurare, igienizzare e interro
 
 # GA4: regole operative
 
-**Ultima verifica delle fonti: 10 dicembre 2026.**
+**Ultima verifica delle fonti: 11 dicembre 2026.**
 
 ---
 
@@ -342,6 +342,8 @@ Il collegamento sblocca tre cose: **esportazione dei pubblici** verso Ads, **imp
 ### Search Console
 
 Il collegamento sblocca i due report *Query* e *Traffico di ricerca organica Google* (https://support.google.com/analytics/answer/13682862, https://support.google.com/analytics/answer/13682863). Uno stream web si collega a una sola proprietà Search Console e viceversa; 16 mesi di storico; dati disponibili dopo 48 ore.
+
+🔴 **Dal 10/12/2026 il collegamento porta un terzo report, «Pagine IA generativa» (Generative AI pages)** ([note di rilascio del 10/12/2026](https://support.google.com/analytics/answer/9164320?hl=en) e [10737381](https://support.google.com/analytics/answer/10737381?hl=en), lette l'11/12/2026): **impressioni, clic e CTR di ogni pagina del sito nelle funzioni di IA generativa della Ricerca Google (AI Overviews e AI Mode)**, scomponibili per pagina, paese e dispositivo; stessi limiti degli altri due (16 mesi di storico, dati dopo 48 ore, solo dimensioni Search Console più pagina di destinazione, dispositivo e paese). Come gli altri due sta nella raccolta Search Console non pubblicata: va messo in un argomento e pubblicato (sotto). Per il report mensile è il numero da mettere accanto al rapporto IA generativa di Search Console: non si sommano, perché il report GA4 è per pagina e quello GSC per query e per proprietà. 🟡 Stesse note, 07/12/2026: nuovo canale **«unassigned imported»** (non assegnato importato) per gli eventi importati senza tag o SDK, così non finiscono in «Non assegnato» insieme al traffico con UTM sbagliati.
 
 ⚠️ **I due report compaiono in Libreria ma non in nessuna raccolta pubblicata: finché non li si mette in un argomento e non si pubblica, sono invisibili.** Verificato l'11/08/2026, e scritto da Google: *"The Search Console collection of reports is unpublished by default"* (https://support.google.com/analytics/answer/10737381). Sono la base per costruire le keyword di una campagna Search sui dati veri invece che a intuito.
 

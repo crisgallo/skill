@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 11/12/2026
+- 🔴 Sez. 12: norme delle promozioni riscritte (11/12): titolo con lo sconto minimo e non con il solo tetto, sconto sul prossimo acquisto almeno 5% o 5 $, codice di riscatto per la spedizione gratuita da sola, abbreviazioni ammesse e vietate.
+
 ## 08/12/2026
 - 🟡 Sez. 7: tabella avanzata dei costi di spedizione: limiti di 50 righe, 50 colonne e 2 dimensioni, oltre serve la Merchant API (pagina 6069284, versione dell'08/12).
 

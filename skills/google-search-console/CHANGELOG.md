@@ -1,5 +1,8 @@
 # Changelog google-search-console
 
+## 11/12/2026
+- 🟡 Sez. 8: il collegamento GA4 sblocca anche il rapporto «Pagine IA generativa» (dal 10/12/2026).
+
 ## 10/12/2026
 - 🟡 Sez. 9: API Search Analytics, parametro scope overall/generativeAi (dati dal 18/05/2026, senza posizione media), proprietà piattaforma sc-creator-profile.
 

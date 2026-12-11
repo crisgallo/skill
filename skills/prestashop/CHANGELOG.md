@@ -1,5 +1,8 @@
 # Changelog prestashop
 
+## 11/12/2026
+- 🟡 Sez. 11: PrestaShop Payments (su PayPal, un modulo per carte, PayPal, Apple Pay, Google Pay e metodi locali, inizio 2027) e DevDocs MCP server (01/12).
+
 ## 08/12/2026
 - 🟡 Sez. 15: sapere via Mother (08/12): la «Published Date» di Smart Blog non nasconde l'articolo (le query guardano solo active=1), il testo salvato su un articolo attivo va online subito; uscita programmata solo preparando l'HTML a parte.
 
