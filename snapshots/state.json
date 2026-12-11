@@ -1060,6 +1060,20 @@
    "voci": [
     "🟡 Sez. 14: eventi del viaggio creati dalla chat nel calendario principale, gli inviti Trenitalia spariscono (sapere via Mother, 10/12)"
    ]
+  },
+  "statistico": {
+   "dal": "2026-12-11",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Skill nuova (richiesta di Cristiano dell'11/12/2026 via Mother #39): descrittive, test e A/B, piccoli numeri e conteggi, serie storiche e previsioni, causalità e incrementalità, anomalie, grafici onesti, regole di Cristiano; sostituisce per questi lavori data:statistical-analysis"
+   ]
+  },
+  "matematico": {
+   "dal": "2026-12-11",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Skill nuova (richiesta di Cristiano dell'11/12/2026 via Mother #39): margini e markup, break-even, CAC, CLTV, payback, ROAS contro ROI e ROAS di pareggio, elasticità, CAGR, valore attuale, percentuali, probabilità e «chi paga se hai torto», allocazione del budget, controlli di coerenza, come si spiega un conto"
+   ]
   }
  },
  "ultima_mail": {

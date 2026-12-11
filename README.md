@@ -39,3 +39,5 @@ Regola che vale per tutte le skill: le sezioni marcate **✅ VERIFICATO** con un
 | creditsafe-monitoraggio-credito | Creditsafe, verificato a mano | a evento |
 | substack-intelligence | Newsletter «Matematica e Marketing» | a evento |
 | cristiano-gallinelli-persona | La voce di Cristiano, dal blog | settimanale |
+| statistico | Giudicare, confrontare e prevedere i numeri: descrittive, test e A/B, piccoli numeri, serie storiche, incrementalità, grafici onesti | 6 mesi |
+| matematico | Costruire e controllare i conti: margini, break-even, ROAS di pareggio, CLTV, percentuali, budget, controlli di coerenza | 6 mesi |
