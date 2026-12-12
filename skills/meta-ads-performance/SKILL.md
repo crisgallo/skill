@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Meta Ads: regole operative
 
-**Ultima verifica delle fonti: 3 dicembre 2026.**
+**Ultima verifica delle fonti: 12 dicembre 2026.**
 
 🔄 **Cosa è cambiato (verifica del 20/09/2026), con la data del cambio di Meta, non quella in cui ce ne siamo accorti:**
 
@@ -229,7 +229,7 @@ Ordine di lettura che fa emergere i problemi veri:
 - **Copie di inserzioni che si portano dietro l'errore.** Le inserzioni duplicate da una funzionante davano «Il campo link è obbligatorio (#2061015)» a ogni cambio di titolo, anche togliendo Carosello e Raccolta; una copia pubblicata ha portato anche il titolo vecchio. Create da zero con «Crea» nel gruppo si sono pubblicate. Le copie rotte restano in bozza e si eliminano (e-commerce, 08/11/2026).
 - **Elementi eliminati.** Modifica e anteprima sono disattivate: pubblico, posizionamenti, testi, pulsante e URL non si leggono più, restano risultato, offerta, budget, attribuzione e metriche. Si vedono solo col filtro «Pubblicazione delle campagne è Contenuti eliminati»: col solo filtro sulle impression risponde «Nessuna campagna trovata» (Blog, 13/08 e 06/11/2026).
 - **Conferma esterna che gli annunci sono attivi.** Per mostrare che le inserzioni sono attive in un paese si manda il link della Libreria inserzioni filtrato sul paese e sul `page_id` della Pagina: conferma esterna senza accesso al pannello, utile anche come controllo periodico (cliente B2B, 25/06/2026).
-- **Spegnere una campagna con buoni risultati.** Meta apre il modale «campagna con prestazioni elevate»: si conferma «Disattiva» e si rilegge lo stato «Non attivo/a». Su Google Ads lo spegnimento si conferma dal banner «Nessuno dei tuoi annunci è pubblicato», su LinkedIn dallo stato del set di campagne (cliente B2B, 19/08/2026).
+- **Spegnere una campagna con buoni risultati.** Meta apre il modale «campagna con prestazioni elevate»: si conferma «Disattiva» e si rilegge lo stato «Non attivo/a». Su Google Ads lo spegnimento si conferma dal banner «Nessuno dei tuoi annunci è pubblicato», su LinkedIn dallo stato del set di campagne (cliente B2B, 19/08/2026). 🟡 **«Completato» non vuol dire spenta** (sapere della regia Mother, campagna follower Instagram di un progetto di Cristiano, 11/12/2026): una campagna arrivata alla data di fine risulta «Completato» con l'**interruttore ancora acceso** e spesa zero dal giorno dopo; spento l'interruttore, lo stato riletto diventa «Non attivo/a» e i gruppi «Campagna non attiva». Per dire «spenta» si spegne l'interruttore e si rilegge lo stato: con l'interruttore acceso una data di fine allungata o una copia della campagna fanno ripartire la spesa.
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 12 al 17/11/2026, ricevute il 18/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Colonne personalizzate senza «Applica».** Cambiando le colonne per una lettura, il dialogo di Gestione inserzioni non offriva «Applica» e ha salvato nell'account un preset nuovo («Copia di Configurazione»). Per leggere senza lasciare tracce si usa un preset già esistente, oppure si accetta il preset e lo si annota (16/11/2026).

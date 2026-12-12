@@ -5,7 +5,7 @@ description: "Regole operative verificate per Google Consent Mode v2, banner coo
 
 # Consent Mode e privacy cookie: regole operative
 
-**Ultima verifica delle fonti: 3 dicembre 2026.**
+**Ultima verifica delle fonti: 12 dicembre 2026.**
 
 **Cosa è cambiato nel 2026 (per chi arriva da una configurazione del 2024-2025):**
 
@@ -199,6 +199,10 @@ Finestra anonima, DevTools aperti (Rete + Applicazione → Cookie), Tag Assistan
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Un pop-up può coprire il banner dei cookie.** Con un pop-up promozionale a z-index più alto del banner, i tocchi sul banner finiscono sul pop-up e il visitatore non può dare né negare il consenso. Correzione: alzare lo z-index del banner sopra quello del pop-up; nell'audit si prova il banner con il pop-up aperto, su telefono e computer (e-commerce PrestaShop con Creative Popup e Acconsento, 28/11/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 09-11/12/2026, ricevute il 12/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **La prova sulle tre scelte batte la lettura del container.** Un tag senza requisiti di consenso nel `gtm.js` (Microsoft Clarity su sei container di un gruppo editoriale) **non è di per sé una violazione**: in pratica lo tratteneva il widget della CMP, e con browser puliti su nessuna scelta, Rifiuta e Accetta non c'erano chiamate né cookie prima del consenso. Prima di dichiarare a un cliente che un tag parte senza consenso si fa la prova in contesto pulito sulle tre scelte; la correzione (legare il tag al consenso in GTM) si fa comunque, perché il blocco non deve dipendere dal banner (`gtm` sez. 6) (11/12/2026).
+
 
 ---
 

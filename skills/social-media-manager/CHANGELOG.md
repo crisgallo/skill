@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 12/12/2026
+- 🟡 Sez. 8 e 12: saperi via Mother (12/12): utm_content=link_in_bio e fbclid aggiunti da Instagram al link in bio; profilo creato dal Centro gestione account senza password, link in bio e categoria solo dall'app del titolare.
+
 ## 11/12/2026
 - 🔴 Sez. 3: Instagram dal 02/12/2026: contenuti IA realistici senza etichetta (ora anche le immagini) fuori dai consigli, profilo compreso; etichetta «Profilo generato con l'IA» dal 31/08.
 

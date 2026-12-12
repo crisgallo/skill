@@ -5,7 +5,7 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 
 # Social media manager (Facebook, Instagram, LinkedIn): regole operative
 
-**Ultima verifica delle fonti: 11 dicembre 2026.**
+**Ultima verifica delle fonti: 12 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -146,6 +146,10 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 - **Instagram, link dello sticker nelle storie.** Meta aggiunge `fbclid` e un `utm_id=<numero>_v0_…` al link dell'adesivo: sorgente, mezzo e campagna restano quelli scritti, ma in GA4 compare anche un ID campagna non nostro (non è un errore). Lo sticker link si aggiunge solo dall'app (Blog, 22/10 e 09/11/2026).
 - **Avviso di Meta, metrica Copertura.** L'avviso letto in Business Suite il 20/10/2026 dice che la «Copertura» di Facebook non sarà più disponibile dal 31/10/2026 (testo dell'avviso, non riletto su una pagina ufficiale [DA VERIFICARE]): un report che la confronta con i mesi prima va dichiarato. L'editor degli orari della Pagina, mentre carica, mostra un segnaposto che sembra un orario mancante: si ricarica prima di dire che non c'è (e-commerce, 19-20/10/2026).
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 09-11/12/2026, ricevute il 12/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **Il link in bio di Instagram aggiunge parametri suoi.** Oltre agli UTM scritti da noi, Instagram aggiunge al link della bio **`utm_content=link_in_bio`** e **`fbclid`**: in GA4 quel `utm_content` non è un UTM sbagliato da correggere, è la firma del link in bio (progetto del Collettivo, 09/12/2026).
+
+
 ## 9. Accessibilità e qualità del materiale
 
 - **Testo alternativo su ogni immagine che porta informazione** (Instagram sez. 4; su LinkedIn il documento è scaricabile come PDF per lo screen reader). **Sottotitoli** su ogni video: i reel partono spesso senza audio e il testo a schermo si legge anche muto, senza farne un «reel di solo testo» che Instagram penalizza (sez. 3).
@@ -194,6 +198,10 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 18 al 20/11/2026, ricevute il 21/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Business Suite, caricare un file da Chrome con uno script.** Nel compositore di post e storie l'`input[type=file]` non esiste nel DOM prima del clic su «Aggiungi foto/video»: si intercetta `HTMLInputElement.prototype.click` con uno script, poi si passa il file con il caricamento del browser (e-commerce, 18/11/2026).
 - 📌 **Google Business, caricare l'immagine di un post da Chrome (sapere della regia Mother, voce del 26/11/2026, ricevuta il 26/11/2026; Blog).** L'iframe del compositore «Aggiungi post» (`www.google.com/local/business/<id>/promote/updates`) è **sulla stessa origine** della pagina: si aggiunge alla pagina un `input[type=file]` d'appoggio e lo si riempie con lo strumento di caricamento del browser; poi, nella finestra dell'iframe, si crea un `File` dal contenuto, lo si mette in un `DataTransfer` dell'iframe, lo si assegna a `input.files` del campo vero e si lancia l'evento `change`. Funziona anche con «Pianifica questo post». Supera la nota precedente «il file lo carica il titolare»: il post di Google Business si pubblica per intero da Chrome, immagine compresa.
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 09-11/12/2026, ricevute il 12/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **Profilo Instagram creato dal Centro gestione account del titolare, senza email né password proprie.** Su instagram.com non si apre con il cambio account (il dialogo chiede una password che non esiste); **link in bio e passaggio ad account professionale si fanno dall'app** del titolare, e dal browser il profilo risulta senza link e senza categoria finché il titolare non li mette (progetto del Collettivo, 09/12/2026).
+
 
 ---
 

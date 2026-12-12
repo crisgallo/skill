@@ -925,7 +925,8 @@
    "livello": "minore",
    "voci": [
     "24/11 🟡 sez. 3: attribuzione incrementale come campo is_incremental_attribution_enabled del gruppo di inserzioni nella Marketing API; è un modello, non un test con controllo",
-    "03/12 🟡 sez. 6, 7 e 10: saperi via Mother: campagna follower verso il profilo Instagram solo con obiettivo Traffico, un solo formato per inserzione con destinazione profilo, cambiare obiettivo a una bozza azzera tutto, Ritocchi di video spenti al cambio del video"
+    "03/12 🟡 sez. 6, 7 e 10: saperi via Mother: campagna follower verso il profilo Instagram solo con obiettivo Traffico, un solo formato per inserzione con destinazione profilo, cambiare obiettivo a una bozza azzera tutto, Ritocchi di video spenti al cambio del video",
+    "🟡 Sez. 7: «Completato» con interruttore acceso non è spenta, si spegne l'interruttore e si rilegge lo stato (sapere via Mother, 12/12)"
    ]
   },
   "prestashop": {
@@ -947,7 +948,8 @@
     "🟡 Sez. 8: pagina Ricevere i pagamenti di nuovo leggibile: criteri per i fondi entro 48 ore dei nuovi venditori privati, progressi visibili nella scheda Pagamenti (30/11).",
     "01/12 🟡 sez. 9: pagine feedback e spedizione di nuovo leggibili, un feedback negativo non incide sulle performance",
     "02/12 🟡 sez. 5: pagina della strategia prioritaria di nuovo leggibile: selezione a regole non modificabile dopo il lancio, 200 inserzioni in massa, categorie non idonee",
-    "🟡 Sez. 4: proposta agli interessati rifiutata con sconto del 7,16%, soglia non letta (sapere via Mother, 10/12)"
+    "🟡 Sez. 4: proposta agli interessati rifiutata con sconto del 7,16%, soglia non letta (sapere via Mother, 10/12)",
+    "🟡 Sez. 7 e 13: ordine non pagato annullato su richiesta del compratore senza difetto, «Rimetti in vendita» da spegnere; fuori sede programmato, Inserzioni sponsorizzate attive ma a costo zero (saperi via Mother, 12/12)"
    ]
   },
   "ga4-performance": {
@@ -1000,7 +1002,8 @@
    "voci": [
     "06/12 🟡 sez. 5: sapere via Mother: da Business Suite i caroselli Instagram programmati restano quadrati anche con ritaglio 4:5, storie portate a 1152×2048, anteprima reel 720×1280",
     "🔴 Sez. 5: dal 09/12/2026 nei reel degli articoli niente commento da fissare, il rimando a Substack resta solo nella didascalia; prima di portare a Cristiano un passo suo si controlla che si sia già fatto nelle consegne uguali (Cristiano, 09/12)",
-    "🔴 Sez. 3: Instagram dal 02/12/2026: contenuti IA realistici senza etichetta (ora anche le immagini) fuori dai consigli, profilo compreso; etichetta «Profilo generato con l'IA» dal 31/08"
+    "🔴 Sez. 3: Instagram dal 02/12/2026: contenuti IA realistici senza etichetta (ora anche le immagini) fuori dai consigli, profilo compreso; etichetta «Profilo generato con l'IA» dal 31/08",
+    "🟡 Sez. 8 e 12: utm_content=link_in_bio e fbclid dal link in bio; profilo creato dal Centro gestione account, link in bio e categoria solo dall'app (saperi via Mother, 12/12)"
    ]
   },
   "strumenti-ai": {
@@ -1057,7 +1060,8 @@
    "dal": "2026-12-10",
    "livello": "minore",
    "voci": [
-    "🟡 Sez. 5: il tag Google è un container, ogni modifica passa da una versione pubblicata (sapere via Mother, 10/12)"
+    "🟡 Sez. 5: il tag Google è un container, ogni modifica passa da una versione pubblicata (sapere via Mother, 10/12)",
+    "🟡 Sez. 6 e 12: gtm.js contro prova sulle tre scelte (Clarity trattenuto dalla CMP); LiveChat via integrazione GTM e eventi della Chat Widget JS API (saperi via Mother, 12/12)"
    ]
   },
   "viaggi-treno-italia": {
@@ -1072,6 +1076,13 @@
    "livello": "minore",
    "voci": [
     "🟡 Sez. 8: Google for WooCommerce non aggiornato non sincronizza più Merchant Center; l'aggiornamento passa alla Merchant API senza ricollegare"
+   ]
+  },
+  "consent-mode-privacy": {
+   "dal": "2026-12-12",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 11: la lettura del gtm.js non basta per dichiarare una violazione, serve la prova sulle tre scelte (sapere via Mother, 12/12)"
    ]
   }
  },

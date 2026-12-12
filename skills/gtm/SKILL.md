@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, controllare e riparare il
 
 # Google Tag Manager (gtm), container web e server: regole operative
 
-**Ultima verifica delle fonti: 10 dicembre 2026.**
+**Ultima verifica delle fonti: 12 dicembre 2026.**
 
 ---
 
@@ -110,6 +110,10 @@ Il posto dove si vede il doppio colpo è **DebugView**: due righe uguali nello s
 - **Nel container server il consenso non si configura**: arriva dal tag Google del web container come parametri della richiesta e i tag Google server-side lo rispettano da soli ([consent-mode sGTM](https://developers.google.com/tag-platform/tag-manager/server-side/consent-mode)). ⚠️ I tag server non Google (Meta CAPI) **non hanno controlli integrati**: si aggiunge una condizione sull'attivatore server che legge lo stato del consenso dai dati evento (regola operativa; la pagina ufficiale non copre i tag di terzi).
 - [DA VERIFICARE] la pagina ufficiale della policy Google sul consenso UE (Consent Mode obbligatorio per le funzioni pubblicitarie in EEA da marzo 2024): non riletta in questa stesura, la regola "default negato in EEA" vale comunque per il Garante.
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 09-11/12/2026, ricevute il 12/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **Il `gtm.js` dice cosa è configurato, non cosa succede nel browser.** Su sei container di un gruppo editoriale il tag di Microsoft Clarity non aveva requisiti di consenso e il modello non aveva accesso al consenso: sulla carta partiva prima della scelta. La prova con browser puliti (sei siti, WebKit e Chrome, tre scelte: nessuna, Rifiuta, Accetta) non ha trovato chiamate a `clarity.ms` né il cookie `_clck` prima della scelta o dopo Rifiuta, solo dopo Accetta: lo tratteneva il widget della CMP (Iubenda). La correzione resta **legare il tag al consenso in GTM** (attivatore sull'evento di consenso analytics più `analytics_storage`), così non dipende dal banner. Prima di dire a un cliente che un tag parte senza consenso si fa la prova sulle tre scelte (`consent-mode-privacy` sez. 11) (gruppo editoriale, 11/12/2026).
+
+
 ---
 
 ## 7. Container server: cos'è, dominio proprio, client GA4, cookie
@@ -200,6 +204,10 @@ Il posto dove si vede il doppio colpo è **DebugView**: due righe uguali nello s
 10. **Aree di lavoro aperte** e versioni senza nome; ultima pubblicazione e da chi (sez. 5).
 11. **Google tag gateway** attivo? Se il sito è su Cloudflare e non lo è, è il primo intervento (sez. 9).
 12. 📌 **Piano di misurazione** del sito: esiste, ed è allineato all'ultima versione del container? Se no, il primo task è riscriverlo dal container pubblicato, voce per voce (Cristiano, 03/12/2026, sez. 5).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 09-11/12/2026, ricevute il 12/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **LiveChat (Text) installata con l'integrazione GTM.** Nel `gtm.js` pubblicato compare come tag HTML personalizzato con lo snippet (`organizationId`, `integration_name` = `gtm`), su tutte le pagine e senza requisiti di consenso, ed espone `window.LiveChatWidget`. La [Chat Widget JS API](https://www.text.com/docs/api/chat-widget-js-api/methods.md) (letta il 12/12/2026) documenta gli eventi `visibility_changed`, `new_event` (con `author.type` customer o agent), `form_submitted` (prechat, postchat, ticket), `availability_changed` e `customer_status_changed`: un listener in GTM su questi eventi traccia le conversazioni senza accesso all'account LiveChat (sez. 3 per il listener). Il tag dell'integrazione va legato al consenso (gruppo editoriale, 11/12/2026).
+
 
 ---
 

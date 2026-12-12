@@ -1,5 +1,8 @@
 # Changelog ebay-venditore
 
+## 12/12/2026
+- 🟡 Sez. 7 e 13: saperi via Mother (12/12): ordine non pagato annullato su richiesta del compratore senza difetto né rimborso, «Rimetti in vendita» da spegnere; fuori sede programmato con data e ora, Inserzioni sponsorizzate restano attive ma non costano a vendite sospese.
+
 ## 10/12/2026
 - 🟡 Sez. 4: sapere via Mother (10/12): «Invia proposta agli interessati» rifiutata con sconto del 7,16% per «sconto troppo basso», soglia non letta.
 

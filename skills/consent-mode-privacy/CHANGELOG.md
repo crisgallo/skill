@@ -1,5 +1,8 @@
 # Changelog consent-mode-privacy
 
+## 12/12/2026
+- 🟡 Sez. 11: sapere via Mother (12/12): la lettura del gtm.js non basta per dichiarare una violazione, serve la prova sulle tre scelte in browser pulito.
+
 ## 03/12/2026
 - 🟡 Sez. 11: sapere via Mother (03/12): un pop-up promozionale con z-index più alto del banner impedisce di dare o negare il consenso; nell'audit il banner si prova col pop-up aperto.
 

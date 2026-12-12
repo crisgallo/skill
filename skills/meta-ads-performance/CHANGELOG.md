@@ -1,5 +1,8 @@
 # Changelog meta-ads-performance
 
+## 12/12/2026
+- 🟡 Sez. 7: sapere via Mother (12/12): «Completato» con interruttore acceso non è spenta, si spegne l'interruttore e si rilegge lo stato.
+
 ## 03/12/2026
 - 🟡 Sez. 6, 7 e 10: saperi via Mother (03/12): campagna follower verso il profilo Instagram solo con obiettivo Traffico (errore #1885396 con Interazioni), un solo formato per inserzione con destinazione profilo (#1885805), cambiare obiettivo a una bozza azzera gruppi e creatività, «Ritocchi di video» spenti al cambio del video.
 

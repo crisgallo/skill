@@ -1,5 +1,8 @@
 # Changelog gtm (fino al 30/10/2026 «gtm-server-side»)
 
+## 12/12/2026
+- 🟡 Sez. 6 e 12: saperi via Mother (12/12): il gtm.js dice cosa è configurato, la prova sulle tre scelte dice cosa parte (Clarity trattenuto dal widget della CMP); LiveChat via integrazione GTM, eventi della Chat Widget JS API per un listener.
+
 ## 10/12/2026
 - 🟡 Sez. 5: sapere via Mother (10/12): le modifiche alle impostazioni del tag Google (referral indesiderati) si pubblicano con «Invia» come ogni versione del container.
 

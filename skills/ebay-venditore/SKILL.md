@@ -5,7 +5,7 @@ description: "Regole operative verificate per vendere su eBay.it da venditore pr
 
 # eBay (venditore): regole operative
 
-**Ultima verifica delle fonti: 10 dicembre 2026.**
+**Ultima verifica delle fonti: 12 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -104,7 +104,7 @@ description: "Regole operative verificate per vendere su eBay.it da venditore pr
 - 🔴 **Il venditore risponde entro 3 giorni lavorativi.** Se non risponde, l'acquirente chiede l'intervento di eBay (ultimo giorno utile **21 giorni lavorativi**; eBay può intervenire da sola se non c'è tracciamento valido): eBay rimborsa tutto, spedizione inclusa, e lo addebita al venditore. Chi ha torto e ha pagato il rimborso può fare **ricorso entro 30 giorni** dalla decisione.
 - **Cambio di idea**: valgono le regole dell'inserzione (resi gratuiti o a carico dell'acquirente); per il professionale UE il minimo di legge è il **recesso di 14 giorni** senza motivo, da scrivere nelle regole con le istruzioni (nome, indirizzo non casella postale, telefono, email, dichiarazione; codice motivo «Recesso dal contratto»). Non coperti dalla Garanzia: pagamenti fuori eBay (bonifico, contanti), ritiri da terzi, indirizzo errato dell'acquirente, veicoli, immobili, servizi, contenuti digitali, Contatto Diretto.
 - **Reso usato, modificato o danneggiato**: il professionale (non Sotto lo standard) può trattenere **fino al 50 % del rimborso**, senza accredito tariffe; la facoltà sparisce se eBay interviene. Etichetta del reso: dall'Hub etichette eBay (codice aggiunto da solo), propria prepagata, inclusa nel pacco, fondi all'acquirente per una tracciata, o «Conferma che non puoi inviare un'etichetta». Resi dall'estero: dazi, intermediazione e spese doganali li paga il venditore destinatario. Regole automatiche: «Invia un rimborso» (l'acquirente tiene l'oggetto sotto un importo) e «Approva una restituzione».
-- **Annullare un ordine**: fino a **30 giorni** dalla vendita, anche se pagato; «L'acquirente non ha pagato» si può scegliere dopo **4 giorni** pieni e rimuove il suo feedback; una richiesta di annullamento dell'acquirente si accetta o rifiuta **entro 3 giorni**. Annullare per causa propria è un **difetto** (sez. 3); il rimborso parte da solo e le tariffe possono tornare come accredito.
+- **Annullare un ordine**: fino a **30 giorni** dalla vendita, anche se pagato; «L'acquirente non ha pagato» si può scegliere dopo **4 giorni** pieni e rimuove il suo feedback; una richiesta di annullamento dell'acquirente si accetta o rifiuta **entro 3 giorni**. Annullare per causa propria è un **difetto** (sez. 3); il rimborso parte da solo e le tariffe possono tornare come accredito. 🟡 Caso del 10/12/2026 (account di Cristiano, via Mother): un ordine **non pagato** annullato su richiesta del compratore si chiude con il motivo **«L'acquirente ha chiesto di annullare»**: nessun difetto per il venditore e nessun rimborso da fare perché non era stato pagato; per non rimettere l'oggetto in vendita si spegne **«Rimetti in vendita»** nel dialogo e l'inserzione resta chiusa.
 
 📌 **Verificato in pratica sull'account personale di Cristiano (sapere `ebay.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali, non documentazione ufficiale; gli importi sono esempi di calcolo.
 - **Dispositivo Apple venduto, reset non verificato.** Un iPad segnato come resettato dal venditore è arrivato al compratore ancora collegato all'ID Apple del venditore. Si è sbloccato con l'intervento del venditore sul proprio account Apple (credenziali poi cambiate): tolto da «Dov'è» e dall'account. Per un altro iPad Apple aveva avvisato che «Dov'è» era stato disabilitato e il dispositivo non si può più localizzare né inizializzare da remoto (17/10 e 03/11/2026). Prima di spedire un dispositivo Apple si verifica il reset, non si prende per detto.
@@ -172,6 +172,10 @@ description: "Regole operative verificate per vendere su eBay.it da venditore pr
 
 📌 **Verificato in pratica sull'account personale di Cristiano (sapere `ebay.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali, non documentazione ufficiale; gli importi sono esempi di calcolo.
 - **Bozza da Chrome, la procedura che regge.** `sl/prelist/suggest`, condizione Usato, foto con `file_upload`, titolo entro 80 caratteri, specifiche coi chip «Selezionati spesso», descrizione, prezzo, proposta minima, «Salva per dopo», poi si riapre la bozza e si ricontrolla. La descrizione entra solo cliccando nel riquadro a coordinate (col `ref` non entra) e si verifica che l'iframe dell'editor contenga il testo (ottobre-novembre 2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 09-11/12/2026, ricevute il 12/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
+- **Fuori sede programmato e Inserzioni sponsorizzate** (10/12/2026, risponde in parte alla domanda sulla modalità ferie qui sopra). Il fuori sede si programma con **data e ora di inizio e di fine** e **sospende le vendite**; la risposta automatica si può lasciare spenta. Verificato da fuori dopo l'inizio: le Inserzioni sponsorizzate con strategia generale **restano attive**, ma costano solo a vendita avvenuta, quindi con le vendite sospese non costano nulla.
+
 
 ## 14. Cosa non fare mai
 
