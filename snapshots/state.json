@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-11",
+  "ultima_lettura": "2026-12-12",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -867,7 +867,8 @@
     "🟡 05/11: sez. 7: misure di grafo BigQuery come metriche ad aggregazione fissa",
     "24/11 🟡 sez. 14: limite di 1.500 principal, report regionali fuori dalla home senza Pro",
     "04/12 🟡 sez. 11: ordine di eredità dei filtri (report, pagina, gruppo, grafico) e filtri rapidi dei viewer",
-    "🟡 Sez. 3: quota errori server della GA4 Data API (500, 503, 504), esaurita blocca il progetto sulla proprietà per l'ora"
+    "🟡 Sez. 3: quota errori server della GA4 Data API (500, 503, 504), esaurita blocca il progetto sulla proprietà per l'ora",
+    "🟡 Sez. 3: i 504 della GA4 Data API tengono occupato lo slot di concorrenza"
    ]
   },
   "grafica-web-design": {
@@ -968,7 +969,8 @@
     "02/12 🟡 sez. 10: pagina tools-safety: agenti esterni su REST API fermi alle quote Standard dal 01/02/2027, eccezione per uso interno, iscrizione al livello prima della fatturazione",
     "🟡 Sez. 10: requisiti dell'eccezione per uso interno (stessa organizzazione, super amministratore, OAuth interno o account di servizio)",
     "🔴 Sez. 11: Essential Contacts (Contatti essenziali): categorie Technical e Security, alias di gruppo monitorato e ruolo Advisory Notifications Viewer; Google ha chiesto la revisione entro il 09/12/2026 (email di servizio dell'08/12)",
-    "🟡 Sez. 6: quota errori del server della GA4 Data API conta solo 500, 503 e 504 e, esaurita, blocca il progetto su quella proprietà"
+    "🟡 Sez. 6: quota errori del server della GA4 Data API conta solo 500, 503 e 504 e, esaurita, blocca il progetto su quella proprietà",
+    "🟡 Sez. 8: pagina Developer token riscritta (domande Basic in attesa chiuse al 09/09, livelli trasferiti ai progetti usati nei 90 giorni precedenti); Sez. 6: indicazioni contro i 429 della GA4 Data API"
    ]
   },
   "google-search-console": {
@@ -988,7 +990,8 @@
     "04/12 🟡 sez. 11: report Prezzi riscritto con la scheda «How prices affect clicks» per strategia (pagina 9626903)",
     "06/12 🟡 sez. 12: sapere via Mother: promozione con omaggio, cosa controlla la revisione (descrizione piena, regalo nell'HTML servito, conferma esplicita nel carrello)",
     "🟡 Sez. 7: tabella avanzata dei costi di spedizione, limiti 50 righe, 50 colonne, 2 dimensioni",
-    "🔴 Sez. 12: norme delle promozioni riscritte (11/12): titolo con lo sconto minimo e non con il solo tetto, sconto sul prossimo acquisto almeno 5% o 5 $, codice di riscatto per la spedizione gratuita da sola, abbreviazioni ammesse e vietate"
+    "🔴 Sez. 12: norme delle promozioni riscritte (11/12): titolo con lo sconto minimo e non con il solo tetto, sconto sul prossimo acquisto almeno 5% o 5 $, codice di riscatto per la spedizione gratuita da sola, abbreviazioni ammesse e vietate",
+    "🟡 Sez. 4: Google for WooCommerce non aggiornato non sincronizza più Merchant Center, l'aggiornamento passa alla Merchant API da solo"
    ]
   },
   "social-media-manager": {
@@ -1008,7 +1011,8 @@
     "🟡 Sez. 3: in Cowork la directory dell'organizzazione da «Customize» (o «Explore») e «+»; Sez. 4: Claude Code 2.1.339 (Haiku 5.5 su Bedrock, Vertex, Foundry; fine del controllo di sicurezza integrato della modalità auto)",
     "🟡 Sez. 4: pagina memory (CLAUDE.md: @ fra backtick, radice saltata, sottocartelle caricate al primo file toccato, claudeMdExcludes); Sez. 6: Claude Tag per tutti in Slack, plugin QuickBooks di Intuit [DA VERIFICARE]",
     "🟡 Sez. 5: sessioni cloud, copia dell'ID di sessione, archiviate, Auto-fix di una PR dal menu, da /autofix-pr o dall'app mobile",
-    "🔴 Sez. 2: pagina prezzi dell'11/12: Fable sul Pro a crediti di utilizzo (Max e Ultra 50% dei limiti settimanali), «Hand off and schedule tasks» sui piani a pagamento, Claude Duet in beta privata inclusa in Pro, Max, Ultra e Team"
+    "🔴 Sez. 2: pagina prezzi dell'11/12: Fable sul Pro a crediti di utilizzo (Max e Ultra 50% dei limiti settimanali), «Hand off and schedule tasks» sui piani a pagamento, Claude Duet in beta privata inclusa in Pro, Max, Ultra e Team",
+    "🟡 Sez. 3: nomi riservati anthropic-skills; Sez. 4: /config Project instructions, includeGitInstructions e attribution, avviso sopra 40.000 caratteri, /context all"
    ]
   },
   "trello": {
@@ -1016,7 +1020,8 @@
    "livello": "sostanziale",
    "voci": [
     "🔴 Sez. 5: dal 07/12/2026 la data su Trello solo sulle scadenze vere e sugli appuntamenti, ogni data vuol dire «entro quel giorno», gli altri task senza data (Cristiano, 07/12)",
-    "🔴 Sez. 1: dal rinnovo successivo al 01/02/2027 Standard da 5 a 6 $ annuale (da 6 a 7,50 $ mensile) e Premium da 10 a 12 $ annuale (da 12,50 a 15 $ mensile); Free e Power-Up invariati; chi paga mensile può passare all'annuale prima del rinnovo (email Trello dell'08/12 e pagina Trello pricing changes)"
+    "🔴 Sez. 1: dal rinnovo successivo al 01/02/2027 Standard da 5 a 6 $ annuale (da 6 a 7,50 $ mensile) e Premium da 10 a 12 $ annuale (da 12,50 a 15 $ mensile); Free e Power-Up invariati; chi paga mensile può passare all'annuale prima del rinnovo (email Trello dell'08/12 e pagina Trello pricing changes)",
+    "🟡 Sez. 1: pagina prezzi riletta il 12/12: Free con Planner in sola lettura e Quick Capture senza IA, dallo Standard Planner completo, Quick Capture con IA, board e riassunti IA, liste colorate e richiudibili"
    ]
   },
   "google-ads-performance": {
@@ -1036,7 +1041,8 @@
     "🟡 Sez. 11: Ads Manager Beta overview del 07/12: impostazioni account con membri, permessi, chiavi API, fatturazione, registro modifiche",
     "🟡 Sez. 2, 4, 7, 9: pagine del centro assistenza aggiornate l'08/12: profilo di fatturazione self-serve, fatturazione a impression o a clic scelta alla creazione (cambio solo clonando), hero image 16:9 1200 x 675 in distribuzione graduale, URL di destinazione troppo lungo blocca la consegna, definizioni di Reach e Frequency",
     "🔴 Sez. 4: Max Bid e Max CPC si ritirano nella settimana del 04/01/2027 (non il 01/01); target di partenza dal costo medio recente, oppure intelligent bidding (newsletter OpenAI del 10/12)",
-    "🟡 Sez. 1 e 2: link diretto al Business Agent da Business Hub senza campagna, formato «Ask [brand] a question» con Enable agent chats, feed di prodotti dal plugin Ads Manager in ChatGPT; bozze dei testi dell'agente dal plugin (newsletter e pagina del 10-11/12)"
+    "🟡 Sez. 1 e 2: link diretto al Business Agent da Business Hub senza campagna, formato «Ask [brand] a question» con Enable agent chats, feed di prodotti dal plugin Ads Manager in ChatGPT; bozze dei testi dell'agente dal plugin (newsletter e pagina del 10-11/12)",
+    "🟡 Sez. 3: procedura delle campagne da product feed riscritta (scheda Tools, import CSV/TXT, URL o SFTP, Upload History, filtri e conteggio, Maximize results)"
    ]
   },
   "trustpilot": {
@@ -1059,6 +1065,13 @@
    "livello": "minore",
    "voci": [
     "🟡 Sez. 14: eventi del viaggio creati dalla chat nel calendario principale, gli inviti Trenitalia spariscono (sapere via Mother, 10/12)"
+   ]
+  },
+  "wordpress-woocommerce": {
+   "dal": "2026-12-12",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 8: Google for WooCommerce non aggiornato non sincronizza più Merchant Center; l'aggiornamento passa alla Merchant API senza ricollegare"
    ]
   }
  },
@@ -1096,7 +1109,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-11",
+  "ultima_lettura": "2026-12-12",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1579,6 +1592,11 @@
     "data": "2026-12-11",
     "mittente": "altre 8 mail del filtro: Trustpilot, eBay, Facebook Business Manager, X-GO Trenitalia, Substack",
     "esito": "non newsletter di prodotto"
+   },
+   "giro-2026-12-12": {
+    "data": "2026-12-12",
+    "mittente": "4 mail del filtro: Meet, LinkedIn, Substack",
+    "esito": "nessuna newsletter di prodotto"
    }
   }
  },

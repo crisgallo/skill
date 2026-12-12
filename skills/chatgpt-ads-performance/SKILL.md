@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, misurare e diagnosticare 
 
 # ChatGPT Ads: regole operative
 
-**Ultima verifica delle fonti: 11 dicembre 2026.**
+**Ultima verifica delle fonti: 12 dicembre 2026.**
 
 🔴 **Questo canale è in BETA dichiarata, e cambia più in fretta di Meta e Google.** OpenAI scrive che durante la beta cambieranno consegna, inventario, formati e modi di comprare e ottimizzare. Ogni numero qui sotto va ricontrollato prima di applicarlo, e la verifica in pannello vince sempre sulla documentazione.
 
@@ -98,6 +98,8 @@ Limiti in caricamento massivo: 5.000 campagne, 5.000 gruppi, 5.000 inserzioni. �
 
 📌 **Verificato in pratica dalle chat di progetto (sapere `chatgpt_ads.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **«Pubblica» lascia tutto spento.** Crea campagna, gruppi e inserzioni spenti, che si accendono a mano (Blog, 21/09/2026).
+- 🟡 **Campagne da product feed, procedura della pagina [20001268](https://help.openai.com/en/articles/20001268-create-campaigns-from-product-feeds) riscritta (versione del 12/12/2026 letta dal confronto):** 1) in Ads Manager, scheda **Tools**, si crea il feed; 2) dal menu a tre punti della riga del feed si importano i prodotti con **CSV o TXT** (per partire o per aggiornamenti occasionali), **URL del feed ospitato** o **SFTP**, e si controllano stato ed errori in **Upload History** (con un errore generico si confrontano le righe con la specifica del feed); 3) le inserzioni di prodotto mostrano immagine, titolo, stelle, prezzo, prezzo scontato e marca; 4) nella scheda Campaigns si sceglie il tipo **Product feed**; 5) nel gruppo si seleziona il feed, si applicano i **filtri** sui prodotti e si legge il **conteggio dei prodotti che passano i filtri** prima di salvare; l'offerta proposta è **Maximize results**. Lo stesso feed si può configurare dal plugin Ads Manager in ChatGPT (sez. 2).
+
 
 ## 4. Obiettivi e offerte
 

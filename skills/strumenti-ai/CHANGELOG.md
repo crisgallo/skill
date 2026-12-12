@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 12/12/2026
+- 🟡 Sez. 3: nomi riservati anthropic-skills per le skill sincronizzate, sincronizzazione spegnibile dall'organizzazione; Sez. 4: /config Project instructions, includeGitInstructions e attribution, avviso sopra 40.000 caratteri per file, /context all.
+
 ## 11/12/2026
 - 🔴 Sez. 2: pagina prezzi dell'11/12: Fable sul Pro a crediti di utilizzo (Max e Ultra 50% dei limiti settimanali), «Hand off and schedule tasks» sui piani a pagamento, Claude Duet in beta privata inclusa in Pro, Max, Ultra e Team.
 

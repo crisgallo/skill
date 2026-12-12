@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 12/12/2026
+- 🟡 Sez. 3: procedura delle campagne da product feed riscritta (scheda Tools, import CSV/TXT, URL o SFTP, Upload History, filtri e conteggio prodotti, Maximize results).
+
 ## 11/12/2026
 - 🟡 Sez. 1: pagina Business Agent dell'11/12: bozze dei testi dal plugin Ads Manager, nessun plugin proprio dentro l'agente.
 - 🔴 Sez. 4: Max Bid e Max CPC si ritirano nella settimana del 04/01/2027 (non il 01/01); target di partenza dal costo medio recente, oppure intelligent bidding (newsletter OpenAI del 10/12).

@@ -1,5 +1,9 @@
 # Changelog google-cloud
 
+## 12/12/2026
+- 🟡 Sez. 8: pagina Developer token riscritta: domande Basic in attesa chiuse al 09/09, livelli trasferiti ai progetti usati nei 90 giorni precedenti, nuova domanda dalla pagina Overview.
+- 🟡 Sez. 6: GA4 Data API, indicazioni contro i 429: concorrenza con margine (i 504 tengono lo slot), jitter nei ritenti.
+
 ## 09/12/2026
 - 🔴 Sez. 11: Essential Contacts, categorie Technical e Security, alias di gruppo monitorato e ruolo Advisory Notifications Viewer; revisione chiesta da Google entro il 09/12/2026 (email di servizio dell'08/12, pagina Manage Essential Contacts).
 - 🟡 Sez. 6: quota errori del server della GA4 Data API conta solo 500, 503 e 504 e, esaurita, blocca il progetto su quella proprietà; ritenti con attesa esponenziale.

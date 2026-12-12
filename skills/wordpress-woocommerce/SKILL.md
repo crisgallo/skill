@@ -5,7 +5,7 @@ description: "Regole operative verificate su WordPress e WooCommerce per audit d
 
 # WordPress e WooCommerce: regole operative
 
-**Ultima verifica delle fonti: 11 dicembre 2026.**
+**Ultima verifica delle fonti: 12 dicembre 2026.**
 
 ---
 
@@ -162,6 +162,8 @@ Fonte principale: [hardening](https://developer.wordpress.org/advanced-administr
 - **Dati ordine che contano**: `transaction_id` (⚠️ **numero ordine ≠ ID ordine** quando c'è un plugin di numerazione sequenziale: si sceglie uno e lo stesso su GA4, Ads e Meta), `value`, `tax`, `shipping`, `currency`, `coupon`, `items`. GA4 raccomanda `value` = somma di prezzo × quantità e **tasse e spedizione in parametri separati** ([GA4 ecommerce](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce?client_type=gtm)). In Italia i prezzi sono IVA inclusa: **una sola definizione di valore** (con o senza IVA, con o senza spedizione) scritta nel documento di misurazione e identica su GA4, Google Ads e Meta; altrimenti il ROAS di tre pannelli non torna mai.
 - **Acquisti duplicati: le quattro cause** (ordine di frequenza osservato, non documento): 1) refresh o ritorno sulla pagina di ringraziamento (link "visualizza ordine" nell'email); 2) due sistemi che sparano lo stesso evento (plugin ufficiale + GTM, o tema + plugin); 3) pagina ordine-ricevuto in cache; 4) gateway che ricarica la pagina dopo il callback. Difese: **evento sparato una sola volta per ordine** con flag in order meta (i plugin ufficiali lo fanno, vedi bug sopra); esclusione dalla cache; un solo emettitore per piattaforma. **[DA VERIFICARE]** in che misura GA4 deduplica `purchase` con lo stesso `transaction_id` nella stessa sessione: non ci si affida a quello.
 - **Prova**: ordine di test con gateway reale e rimborso, GTM in Anteprima, GA4 DebugView, Meta Test events; poi si riapre la pagina di ringraziamento tre volte e si conta.
+- 🟡 **Google for WooCommerce va tenuto aggiornato: le versioni vecchie non sincronizzano più Merchant Center** ([guida ufficiale](https://woocommerce.com/document/google-for-woocommerce/), riletta il 12/12/2026): Google ha ritirato il sistema che le versioni precedenti usavano per mandare gli aggiornamenti (la Content API, spenta il 18/08/2026, `google-merchant-center` sez. 4); con l'estensione non aggiornata prezzi, disponibilità e dettagli delle schede restano vecchi. L'aggiornamento passa da solo al sistema nuovo senza ricollegare l'account Google: è il primo controllo su un negozio che fa Shopping o schede gratuite.
+
 
 ---
 

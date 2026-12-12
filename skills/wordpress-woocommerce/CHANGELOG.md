@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 12/12/2026
+- 🟡 Sez. 8: Google for WooCommerce non aggiornato non sincronizza più Merchant Center; l'aggiornamento passa alla Merchant API senza ricollegare.
+
 ## 11/12/2026
 - 🔴 Sez. 2: WooCommerce 11.3.2 (10/12/2026), patch di sicurezza senza aggiornamento del database: avvisi del negozio e Mini-Cart protetti, blocco Checkout con cambio sessione, compatibilità PHP 8.5; si aggiorna in giornata.
 - 🟡 Sez. 10: collegamento del sito WordPress.com a ChatGPT e Claude via MCP gratuito su tutti i piani (email del 10/12 e pagina wordpress.com/ai).

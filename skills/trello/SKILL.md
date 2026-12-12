@@ -5,7 +5,7 @@ description: "Regole operative verificate per usare Trello da project manager: p
 
 # Trello: regole operative
 
-**Ultima verifica delle fonti: 9 dicembre 2026.**
+**Ultima verifica delle fonti: 12 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -31,9 +31,12 @@ description: "Regole operative verificate per usare Trello da project manager: p
 | Viste Calendario, Timeline, Tabella, Dashboard, Mappa, viste di workspace | no | no | sì | sì |
 | Osservatori, collezioni, export CSV e in blocco, admin dashboard | no | no | sì | sì |
 | Funzioni AI (Atlassian Intelligence / Rovo) | no | sì | sì | sì |
-| Inbox, Planner, Power-Up illimitati, card illimitate | sì | sì | sì | sì |
+| Inbox, Quick Capture da email e Slack, Planner in sola lettura, Power-Up illimitati, card illimitate | sì | sì | sì | sì |
+| Planner completo (trascinare le card sul calendario), Quick Capture con IA, riassunti e board generati con l'IA, liste colorate e richiudibili | no | sì | sì | sì |
 
 Fonti: [pricing](https://trello.com/pricing), [confronto piani](https://support.atlassian.com/trello/docs/which-trello-plan-is-best-for-me/), [Standard](https://support.atlassian.com/trello/docs/trello-standard/), [Premium](https://support.atlassian.com/trello/docs/trello-premium-user-guide/), [quote automazioni](https://support.atlassian.com/trello/docs/butler-quotas-and-limits/), [allegati](https://support.atlassian.com/trello/docs/adding-attachments-to-cards/), [collaboratori Free](https://support.atlassian.com/trello/docs/workspace-user-limit/), [board Free](https://support.atlassian.com/trello/docs/why-cant-i-create-a-board/), [AI per piano](https://support.atlassian.com/organization-administration/docs/atlassian-intelligence-features-in-trello/).
+
+🟡 **Pagina prezzi riletta il 12/12/2026**: riscritta attorno alle funzioni IA («Upgrade to unlock our new AI features, starting at $5 a month»), prezzi di listino invariati fino al rinnovo (sopra). Nella tabella il **Free** ha Inbox, Quick Capture da email e Slack e il **Planner in sola lettura**; dal **Standard** il Planner completo (trascinare le card sul calendario e sincronizzare più strumenti), la Quick Capture con l'IA (le card catturate vengono riassunte da Atlassian Intelligence, [pagina per gli admin Enterprise](https://support.atlassian.com/trello/docs/manage-new-trello-features-as-an-enterprise-admin/)), i riassunti, l'organizzazione e le board generate con l'IA, il mirroring delle card, le liste colorate e richiudibili. Per il workspace di Cristiano (Standard) non cambia nulla; su un account Free il Planner non si usa per spostare le voci.
 
 🔴 **Aumento dei prezzi dal rinnovo successivo al 01/02/2027** (email di servizio «Upcoming price increase» di Trello dell'08/12/2026 al workspace di Cristiano; [Trello pricing changes](https://support.atlassian.com/trello/docs/trello-pricing-changes/), letta il 09/12/2026): **Standard da 5 a 6 $ per utente al mese con pagamento annuale (da 60 a 72 $ l'anno) e da 6 a 7,50 $ con pagamento mensile**; **Premium da 10 a 12 $ annuale (da 119,99 a 144 $ l'anno) e da 12,50 a 15 $ mensile**; Free e Power-Up non cambiano. Il prezzo nuovo parte dal **primo rinnovo uguale o successivo al 01/02/2027**: un annuale rinnovato il 01/11/2026 paga il vecchio prezzo fino al 01/11/2027. Chi paga mensile può passare all'annuale prima del rinnovo (Standard: 72 $ invece di 90 $ l'anno per utente) o cambiare piano dalla pagina di fatturazione del workspace; gli sconti accademici e Social Impact restano. La tabella qui sopra vale fino al rinnovo di ciascun workspace.
 

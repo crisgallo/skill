@@ -1,5 +1,8 @@
 # Changelog looker-studio
 
+## 12/12/2026
+- 🟡 Sez. 3: i 504 della GA4 Data API tengono occupato lo slot di concorrenza, meno grafici per pagina su proprietà lente.
+
 ## 09/12/2026
 - 🟡 Sez. 3: quota errori server della GA4 Data API (500, 503, 504), esaurita blocca il progetto sulla proprietà per l'ora.
 

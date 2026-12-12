@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 12/12/2026
+- 🟡 Sez. 4: guida Google for WooCommerce: con l'estensione non aggiornata la sincronizzazione verso Merchant Center si ferma, l'aggiornamento passa alla Merchant API da solo.
+
 ## 11/12/2026
 - 🔴 Sez. 12: norme delle promozioni riscritte (11/12): titolo con lo sconto minimo e non con il solo tetto, sconto sul prossimo acquisto almeno 5% o 5 $, codice di riscatto per la spedizione gratuita da sola, abbreviazioni ammesse e vietate.
 

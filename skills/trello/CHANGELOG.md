@@ -1,5 +1,8 @@
 # Changelog trello
 
+## 12/12/2026
+- 🟡 Sez. 1: pagina prezzi riletta il 12/12: Free con Planner in sola lettura e Quick Capture senza IA, dallo Standard Planner completo, Quick Capture con IA, board e riassunti IA, liste colorate e richiudibili; prezzi invariati fino al rinnovo.
+
 ## 09/12/2026
 - 🔴 Sez. 1: dal rinnovo successivo al 01/02/2027 Standard da 5 a 6 $ annuale (da 6 a 7,50 $ mensile) e Premium da 10 a 12 $ annuale (da 12,50 a 15 $ mensile); Free e Power-Up invariati (email Trello dell'08/12 e pagina ufficiale Trello pricing changes).
 
