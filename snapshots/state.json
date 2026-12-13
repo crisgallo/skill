@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-12",
+  "ultima_lettura": "2026-12-13",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -1120,7 +1120,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-12",
+  "ultima_lettura": "2026-12-13",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1607,6 +1607,11 @@
    "giro-2026-12-12": {
     "data": "2026-12-12",
     "mittente": "4 mail del filtro: Meet, LinkedIn, Substack",
+    "esito": "nessuna newsletter di prodotto"
+   },
+   "giro-2026-12-13": {
+    "data": "2026-12-13",
+    "mittente": "1 mail del filtro: biglietto Trenitalia",
     "esito": "nessuna newsletter di prodotto"
    }
   }
