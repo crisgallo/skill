@@ -896,30 +896,6 @@
     "26/11 🟡 sez. 13: versionamento API con header Api-Revision"
    ]
   },
-  "brevo": {
-   "dal": "2026-11-24",
-   "livello": "sostanziale",
-   "voci": [
-    "24/11 🟡 sez. 11: changelog del 23/11/2026, sezione Brevo MCP (connettore nel marketplace di Claude, connessione diretta con chiave MCP)",
-    "24/11 🟡 sez. 2: sapere via Mother: i rapporti DMARC con rua solo verso Brevo non si leggono nel pannello; prima di p=quarantine serve un secondo rua leggibile",
-    "25/11 🟡 sez. 5: quote dell'account e delle automazioni del nuovo editor (pagina del 25/11); trigger e regole aggiornati il 24/11 (Best channel, WhatsApp reply, ritardo minimo un minuto, web push e wallet)",
-    "27/11 🟡 sez. 3: import con EXT_ID nuovo su un'email già presente sostituisce il contatto (storico perso, blocklist che può azzerarsi); sez. 5b: priorità dei task None/Low/Medium/High",
-    "🟡 Sez. 11: changelog del 30/11/2026, API delle automazioni nel riferimento API (catalogo, validazione, stato e metriche dei flussi); SDK Rust dal 24/11.",
-    "01/12 🟡 sez. 1: articolo sui piani aggiornato il 30/11: Free 300 invii al giorno non cumulabili, funzioni Enterprise, da annuale a mensile solo cancellando",
-    "02/12 🟡 sez. 8: stati Action required e Resubmission required della registrazione del Sender ID SMS",
-    "03/12 🟡 sez. 11: il changelog del 02/12 riduce le API delle automazioni a tre endpoint di sola lettura, sostituendo la voce del 30/11",
-    "03/12 🟡 sez. 3 e 5: saperi via Mother: query dei contatti al massimo 100 per pagina; blocchi a data nei template delle automazioni",
-    "04/12 🟡 sez. 2: warm-up dell'IP dedicato da rifare dopo 30 giorni senza invii o al cambio di sottodominio, niente campagne sospese e rimesse in coda durante il warm-up",
-    "05/12 🟡 sez. 7: header List-Help al posto di List-Unsubscribe solo su Enterprise per transazionali avviate dal destinatario, richiesta via CSM, niente disiscrizione a un clic in Gmail",
-    "🔴 Sez. 1: sui primi tre scaglioni di Starter e Standard (500, 1.500, 2.500 contatti) superato il tetto Brevo passa da solo allo scaglione successivo e il costo sale; pausa del mensile fino a 3 mesi; annuale con sconto 10% (articolo riscritto il 07/12)",
-    "🟡 Sez. 1: tabella prezzi degli add-on (postazioni 12 $ e 156,60 $ per 5, logo rimosso 12 $ su Starter, IP dedicato 251 $/anno, SAML 324 $/mese, landing 250 $, multilingua 215 $, dati avanzati 429 $)",
-    "🟡 Sez. 11: changelog API del 07/12: brand kit in lettura e scrittura, HTML di una email convertito in design drag-and-drop",
-    "🟡 Sez. 5b: Brevo AI nell'articolo degli strumenti di vendita (assistenza sulla piattaforma, contenuti e segmenti suggeriti)",
-    "🟡 Sez. 7: retention degli eventi email: cancellazione solo con oltre 10 milioni di eventi e dati oltre 24 mesi, clic esclusi, avviso a 9 milioni, 7 giorni di preavviso, retention estesa Enterprise a 10 anni",
-    "🟡 Sez. 4: campagna pianificata si ferma con «Sospendi» e «Conferma», poi si modifica e si riprogramma (sapere via Mother, 10/12)",
-    "🟡 Sez. 9: articolo delle statistiche riscritto il 10/12: «Analyze campaign with AI», MPP incluse per default; Sez. 11: API delle wishlist e limiti in RPS, RPM e RPH"
-   ]
-  },
   "meta-ads-performance": {
    "dal": "2026-11-24",
    "livello": "minore",
@@ -952,29 +928,6 @@
     "🟡 Sez. 7 e 13: ordine non pagato annullato su richiesta del compratore senza difetto, «Rimetti in vendita» da spegnere; fuori sede programmato, Inserzioni sponsorizzate attive ma a costo zero (saperi via Mother, 12/12)"
    ]
   },
-  "ga4-performance": {
-   "dal": "2026-11-26",
-   "livello": "sostanziale",
-   "voci": [
-    "26/11 🟡 sez. 9: sapere via Mother: un'esplorazione aperta per leggere i dati resta nella proprietà del cliente, da eliminare a mano",
-    "02/12 🟡 sez. 7: dal 01/02/2027 il collegamento a Google Ads porta anche gli indirizzi IP del tag GA4 (email di servizio Google Analytics del 02/12/2026)",
-    "🔴 Sez. 7: suggerimenti di conversione (nota di rilascio del 18/11/2026): accettandoli GA4 crea conversioni secondarie nell'account Google Ads collegato; controllare i doppioni prima di accettare",
-    "🟡 Sez. 2: referral indesiderati nel tag Google pubblicati con «Invia», verifica nel gtag.js (sapere via Mother, 10/12)",
-    "🔴 Sez. 7: dal 10/12/2026 il collegamento Search Console porta il report «Pagine IA generativa» (impressioni, clic e CTR per pagina in AI Overviews e AI Mode); canale «unassigned imported» dal 07/12"
-   ]
-  },
-  "google-cloud": {
-   "dal": "2026-12-01",
-   "livello": "sostanziale",
-   "voci": [
-    "01/12 🟡 sez. 10: cruscotto Cloud Quotas integrato con Cloud Monitoring, avvisi a soglia o a rapporto sulle quote",
-    "02/12 🟡 sez. 10: pagina tools-safety: agenti esterni su REST API fermi alle quote Standard dal 01/02/2027, eccezione per uso interno, iscrizione al livello prima della fatturazione",
-    "🟡 Sez. 10: requisiti dell'eccezione per uso interno (stessa organizzazione, super amministratore, OAuth interno o account di servizio)",
-    "🔴 Sez. 11: Essential Contacts (Contatti essenziali): categorie Technical e Security, alias di gruppo monitorato e ruolo Advisory Notifications Viewer; Google ha chiesto la revisione entro il 09/12/2026 (email di servizio dell'08/12)",
-    "🟡 Sez. 6: quota errori del server della GA4 Data API conta solo 500, 503 e 504 e, esaurita, blocca il progetto su quella proprietà",
-    "🟡 Sez. 8: pagina Developer token riscritta (domande Basic in attesa chiuse al 09/09, livelli trasferiti ai progetti usati nei 90 giorni precedenti); Sez. 6: indicazioni contro i 429 della GA4 Data API"
-   ]
-  },
   "google-search-console": {
    "dal": "2026-12-02",
    "livello": "minore",
@@ -983,71 +936,6 @@
     "🟡 Sez. 4: dal 05/12/2026 classificazione più precisa delle query di brand, possibile calo di clic e impressioni filtrati per brand",
     "🟡 Sez. 9: API Search Analytics, parametro scope overall/generativeAi (dati dal 18/05/2026, senza posizione media), proprietà piattaforma sc-creator-profile",
     "🟡 Sez. 8: il collegamento GA4 sblocca anche il rapporto «Pagine IA generativa» (dal 10/12/2026)"
-   ]
-  },
-  "google-merchant-center": {
-   "dal": "2026-12-04",
-   "livello": "sostanziale",
-   "voci": [
-    "04/12 🟡 sez. 11: report Prezzi riscritto con la scheda «How prices affect clicks» per strategia (pagina 9626903)",
-    "06/12 🟡 sez. 12: sapere via Mother: promozione con omaggio, cosa controlla la revisione (descrizione piena, regalo nell'HTML servito, conferma esplicita nel carrello)",
-    "🟡 Sez. 7: tabella avanzata dei costi di spedizione, limiti 50 righe, 50 colonne, 2 dimensioni",
-    "🔴 Sez. 12: norme delle promozioni riscritte (11/12): titolo con lo sconto minimo e non con il solo tetto, sconto sul prossimo acquisto almeno 5% o 5 $, codice di riscatto per la spedizione gratuita da sola, abbreviazioni ammesse e vietate",
-    "🟡 Sez. 4: Google for WooCommerce non aggiornato non sincronizza più Merchant Center, l'aggiornamento passa alla Merchant API da solo"
-   ]
-  },
-  "social-media-manager": {
-   "dal": "2026-12-06",
-   "livello": "sostanziale",
-   "voci": [
-    "06/12 🟡 sez. 5: sapere via Mother: da Business Suite i caroselli Instagram programmati restano quadrati anche con ritaglio 4:5, storie portate a 1152×2048, anteprima reel 720×1280",
-    "🔴 Sez. 5: dal 09/12/2026 nei reel degli articoli niente commento da fissare, il rimando a Substack resta solo nella didascalia; prima di portare a Cristiano un passo suo si controlla che si sia già fatto nelle consegne uguali (Cristiano, 09/12)",
-    "🔴 Sez. 3: Instagram dal 02/12/2026: contenuti IA realistici senza etichetta (ora anche le immagini) fuori dai consigli, profilo compreso; etichetta «Profilo generato con l'IA» dal 31/08",
-    "🟡 Sez. 8 e 12: utm_content=link_in_bio e fbclid dal link in bio; profilo creato dal Centro gestione account, link in bio e categoria solo dall'app (saperi via Mother, 12/12)",
-    "🟡 Sez. 3: Edits Cloud (10 GB gratis, progetti dell'app Edits salvati fuori dal telefono) ed Edits Plus (4,99 $ al mese per 200 GB, compreso in Meta One), post del 10/12/2026 sul blog di Edits."
-   ]
-  },
-  "strumenti-ai": {
-   "dal": "2026-12-07",
-   "livello": "sostanziale",
-   "voci": [
-    "07/12 🔴 sez. 3: per caricare una skill su claude.ai si apre l'indirizzo diretto claude.ai/customize/skills («+», «Upload a skill», con l'esecuzione del codice accesa), la voce «Personalizza > Skill» nel menu non esiste (Cristiano, 07/12/2026, via Mother)",
-    "🟡 Sez. 3: in Cowork la directory dell'organizzazione da «Customize» (o «Explore») e «+»; Sez. 4: Claude Code 2.1.339 (Haiku 5.5 su Bedrock, Vertex, Foundry; fine del controllo di sicurezza integrato della modalità auto)",
-    "🟡 Sez. 4: pagina memory (CLAUDE.md: @ fra backtick, radice saltata, sottocartelle caricate al primo file toccato, claudeMdExcludes); Sez. 6: Claude Tag per tutti in Slack, plugin QuickBooks di Intuit [DA VERIFICARE]",
-    "🟡 Sez. 5: sessioni cloud, copia dell'ID di sessione, archiviate, Auto-fix di una PR dal menu, da /autofix-pr o dall'app mobile",
-    "🔴 Sez. 2: pagina prezzi dell'11/12: Fable sul Pro a crediti di utilizzo (Max e Ultra 50% dei limiti settimanali), «Hand off and schedule tasks» sui piani a pagamento, Claude Duet in beta privata inclusa in Pro, Max, Ultra e Team",
-    "🟡 Sez. 3: nomi riservati anthropic-skills; Sez. 4: /config Project instructions, includeGitInstructions e attribution, avviso sopra 40.000 caratteri, /context all"
-   ]
-  },
-  "trello": {
-   "dal": "2026-12-08",
-   "livello": "sostanziale",
-   "voci": [
-    "🔴 Sez. 5: dal 07/12/2026 la data su Trello solo sulle scadenze vere e sugli appuntamenti, ogni data vuol dire «entro quel giorno», gli altri task senza data (Cristiano, 07/12)",
-    "🔴 Sez. 1: dal rinnovo successivo al 01/02/2027 Standard da 5 a 6 $ annuale (da 6 a 7,50 $ mensile) e Premium da 10 a 12 $ annuale (da 12,50 a 15 $ mensile); Free e Power-Up invariati; chi paga mensile può passare all'annuale prima del rinnovo (email Trello dell'08/12 e pagina Trello pricing changes)",
-    "🟡 Sez. 1: pagina prezzi riletta il 12/12: Free con Planner in sola lettura e Quick Capture senza IA, dallo Standard Planner completo, Quick Capture con IA, board e riassunti IA, liste colorate e richiudibili",
-    "🔴 Sez. 10: dal 13/12/2026 diario della card (ogni decisione di Cristiano e ogni punto a metà lavoro come riga numerata nel commento del giorno «Diario», senza Fonti, riletto in automatico) e rotazione della chat non più a conteggio di compattazioni ma solo dopo un errore da riassunto (Cristiano, 13/12, versioni del 13/12 di feedback_card_apertura_e_rotazione.md e feedback_tabella_vicinanza_rotazione.md)."
-   ]
-  },
-  "google-ads-performance": {
-   "dal": "2026-12-08",
-   "livello": "sostanziale",
-   "voci": [
-    "🟡 Sez. 7: «Nuove ricerche di brand» (53 giorni, solo allowlist) distinte da «Tutte le ricerche di brand», colonne della tabella Campagne",
-    "🔴 Sez. 10: nessuna campagna si accende finché ogni annuncio non è «Eccellente» sul pannello, «In attesa» non basta, vale anche per i gruppi di asset PMax; leve: 6 sitelink di campagna e titoli con le parole chiave della scheda (Cristiano, 09/12)",
-    "🟡 Sez. 9 e 10: saperi via Mother (10/12): efficacia letta sul dettaglio e non sulla colonna, gruppi nascosti dal filtro di stato, sitelink già nell'account come prima leva",
-    "🟡 Sez. 4: pagina italiana delle conversioni avanzate per i lead riscritta: campo consenso, attributi della sessione, tutti gli identificatori, GCLID da importare comunque"
-   ]
-  },
-  "chatgpt-ads-performance": {
-   "dal": "2026-12-08",
-   "livello": "sostanziale",
-   "voci": [
-    "🟡 Sez. 11: Ads Manager Beta overview del 07/12: impostazioni account con membri, permessi, chiavi API, fatturazione, registro modifiche",
-    "🟡 Sez. 2, 4, 7, 9: pagine del centro assistenza aggiornate l'08/12: profilo di fatturazione self-serve, fatturazione a impression o a clic scelta alla creazione (cambio solo clonando), hero image 16:9 1200 x 675 in distribuzione graduale, URL di destinazione troppo lungo blocca la consegna, definizioni di Reach e Frequency",
-    "🔴 Sez. 4: Max Bid e Max CPC si ritirano nella settimana del 04/01/2027 (non il 01/01); target di partenza dal costo medio recente, oppure intelligent bidding (newsletter OpenAI del 10/12)",
-    "🟡 Sez. 1 e 2: link diretto al Business Agent da Business Hub senza campagna, formato «Ask [brand] a question» con Enable agent chats, feed di prodotti dal plugin Ads Manager in ChatGPT; bozze dei testi dell'agente dal plugin (newsletter e pagina del 10-11/12)",
-    "🟡 Sez. 3: procedura delle campagne da product feed riscritta (scheda Tools, import CSV/TXT, URL o SFTP, Upload History, filtri e conteggio, Maximize results)"
    ]
   },
   "trustpilot": {
@@ -1073,14 +961,6 @@
     "🟡 Sez. 14: eventi del viaggio creati dalla chat nel calendario principale, gli inviti Trenitalia spariscono (sapere via Mother, 10/12)"
    ]
   },
-  "wordpress-woocommerce": {
-   "dal": "2026-12-12",
-   "livello": "sostanziale",
-   "voci": [
-    "🟡 Sez. 8: Google for WooCommerce non aggiornato non sincronizza più Merchant Center; l'aggiornamento passa alla Merchant API senza ricollegare",
-    "🔴 Sez. 1: requisiti server WooCommerce riletti il 14/12 (pagina modificata il 13/12): WordPress richiesta da 6.9 a 7.0, PHP 8.3+ e MySQL 8.0+/MariaDB 10.6+ invariati; PHP 7.4 e MySQL 5.5.5 restano solo come ambiente legacy senza patch."
-   ]
-  },
   "consent-mode-privacy": {
    "dal": "2026-12-12",
    "livello": "minore",
@@ -1090,34 +970,34 @@
   }
  },
  "ultima_mail": {
-  "brevo": "2026-11-23",
+  "brevo": "2026-12-14",
   "google-search-console": "2026-11-23",
   "seo-tecnica": "2026-09-25",
-  "google-ads-performance": "2026-12-04",
+  "google-ads-performance": "2026-12-14",
   "looker-studio": "2026-09-29",
   "trustpilot": "2026-11-23",
-  "google-merchant-center": "2026-12-04",
+  "google-merchant-center": "2026-12-14",
   "sviluppo-web": "2026-10-22",
   "cristiano-gallinelli-persona": "2026-11-30",
-  "chatgpt-ads-performance": "2026-12-07",
-  "ga4-performance": "2026-11-23",
+  "chatgpt-ads-performance": "2026-12-14",
+  "ga4-performance": "2026-12-14",
   "linkedin-ads": "2026-11-30",
-  "wordpress-woocommerce": "2026-12-11",
+  "wordpress-woocommerce": "2026-12-14",
   "meta-ads-performance": "2026-11-23",
   "meta-pixel-capi": "2026-11-23",
-  "trello": "2026-11-30",
+  "trello": "2026-12-14",
   "grafica-web-design": "2026-09-30",
   "prestashop": "2026-11-23",
   "redmine-harvest": "2026-12-03",
   "microsoft-ads": "2026-11-16",
   "corsa-allenamento-salute": "2026-10-05",
   "ebay-venditore": "2026-11-23",
-  "social-media-manager": "2026-11-30",
-  "google-cloud": "2026-11-30",
+  "social-media-manager": "2026-12-14",
+  "google-cloud": "2026-12-14",
   "viaggi-treno-italia": "2026-11-30",
   "gtm": "2026-12-07",
   "substack-intelligence": "2026-11-30",
-  "strumenti-ai": "2026-12-07",
+  "strumenti-ai": "2026-12-14",
   "consent-mode-privacy": "2026-12-07",
   "statistico": "2026-12-11",
   "matematico": "2026-12-11"
