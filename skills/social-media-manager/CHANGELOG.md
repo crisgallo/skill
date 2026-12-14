@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 14/12/2026
+- 🟡 Sez. 3: Edits Cloud (10 GB gratis, progetti dell'app Edits salvati fuori dal telefono) ed Edits Plus (4,99 $ al mese per 200 GB, compreso in Meta One), post del 10/12/2026 sul blog di Edits.
+
 ## 12/12/2026
 - 🟡 Sez. 8 e 12: saperi via Mother (12/12): utm_content=link_in_bio e fbclid aggiunti da Instagram al link in bio; profilo creato dal Centro gestione account senza password, link in bio e categoria solo dall'app del titolare.
 

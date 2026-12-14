@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-13",
+  "ultima_lettura": "2026-12-14",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -44,8 +44,8 @@
     "esito": "regola Trello del progetto NEM, non integrata"
    },
    "feedback_card_apertura_e_rotazione.md": {
-    "modificato": "2026-11-10",
-    "esito": "11/11: versione del 10/11 (pagina di stato aggiornata a ogni lavoro chiuso, soglia 70% abolita): integrata in trello sez. 10"
+    "modificato": "2026-12-13",
+    "esito": "14/12: versione del 13/12 (task 1.191, diario della card con trello.py nota, senza Fonti, riletto in automatico): decisione di Cristiano del 13/12, integrata in trello sez. 10"
    },
    "feedback_mai_la_parola_agenzia.md": {
     "modificato": "2026-09-23",
@@ -184,8 +184,8 @@
     "esito": "17/11: dal 16/11 il Girami va a Mother via SendMessage: integrata in trello sez. 10"
    },
    "feedback_tabella_vicinanza_rotazione.md": {
-    "modificato": "2026-11-07",
-    "esito": "09/11: regola di processo globale (rotazione delle chat, pagina di stato), non per le skill del repo"
+    "modificato": "2026-12-13",
+    "esito": "14/12: versione del 13/12 (task 1.192, niente rotazione a conteggio di compattazioni, si gira solo dopo un errore da riassunto): regola di processo globale; la parte che tocca la card è entrata in trello sez. 10"
    },
    "feedback_kappa_no_trello.md": {
     "modificato": "2026-09-28",
@@ -1003,7 +1003,8 @@
     "06/12 🟡 sez. 5: sapere via Mother: da Business Suite i caroselli Instagram programmati restano quadrati anche con ritaglio 4:5, storie portate a 1152×2048, anteprima reel 720×1280",
     "🔴 Sez. 5: dal 09/12/2026 nei reel degli articoli niente commento da fissare, il rimando a Substack resta solo nella didascalia; prima di portare a Cristiano un passo suo si controlla che si sia già fatto nelle consegne uguali (Cristiano, 09/12)",
     "🔴 Sez. 3: Instagram dal 02/12/2026: contenuti IA realistici senza etichetta (ora anche le immagini) fuori dai consigli, profilo compreso; etichetta «Profilo generato con l'IA» dal 31/08",
-    "🟡 Sez. 8 e 12: utm_content=link_in_bio e fbclid dal link in bio; profilo creato dal Centro gestione account, link in bio e categoria solo dall'app (saperi via Mother, 12/12)"
+    "🟡 Sez. 8 e 12: utm_content=link_in_bio e fbclid dal link in bio; profilo creato dal Centro gestione account, link in bio e categoria solo dall'app (saperi via Mother, 12/12)",
+    "🟡 Sez. 3: Edits Cloud (10 GB gratis, progetti dell'app Edits salvati fuori dal telefono) ed Edits Plus (4,99 $ al mese per 200 GB, compreso in Meta One), post del 10/12/2026 sul blog di Edits."
    ]
   },
   "strumenti-ai": {
@@ -1024,7 +1025,8 @@
    "voci": [
     "🔴 Sez. 5: dal 07/12/2026 la data su Trello solo sulle scadenze vere e sugli appuntamenti, ogni data vuol dire «entro quel giorno», gli altri task senza data (Cristiano, 07/12)",
     "🔴 Sez. 1: dal rinnovo successivo al 01/02/2027 Standard da 5 a 6 $ annuale (da 6 a 7,50 $ mensile) e Premium da 10 a 12 $ annuale (da 12,50 a 15 $ mensile); Free e Power-Up invariati; chi paga mensile può passare all'annuale prima del rinnovo (email Trello dell'08/12 e pagina Trello pricing changes)",
-    "🟡 Sez. 1: pagina prezzi riletta il 12/12: Free con Planner in sola lettura e Quick Capture senza IA, dallo Standard Planner completo, Quick Capture con IA, board e riassunti IA, liste colorate e richiudibili"
+    "🟡 Sez. 1: pagina prezzi riletta il 12/12: Free con Planner in sola lettura e Quick Capture senza IA, dallo Standard Planner completo, Quick Capture con IA, board e riassunti IA, liste colorate e richiudibili",
+    "🔴 Sez. 10: dal 13/12/2026 diario della card (ogni decisione di Cristiano e ogni punto a metà lavoro come riga numerata nel commento del giorno «Diario», senza Fonti, riletto in automatico) e rotazione della chat non più a conteggio di compattazioni ma solo dopo un errore da riassunto (Cristiano, 13/12, versioni del 13/12 di feedback_card_apertura_e_rotazione.md e feedback_tabella_vicinanza_rotazione.md)."
    ]
   },
   "google-ads-performance": {
@@ -1073,9 +1075,10 @@
   },
   "wordpress-woocommerce": {
    "dal": "2026-12-12",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
-    "🟡 Sez. 8: Google for WooCommerce non aggiornato non sincronizza più Merchant Center; l'aggiornamento passa alla Merchant API senza ricollegare"
+    "🟡 Sez. 8: Google for WooCommerce non aggiornato non sincronizza più Merchant Center; l'aggiornamento passa alla Merchant API senza ricollegare",
+    "🔴 Sez. 1: requisiti server WooCommerce riletti il 14/12 (pagina modificata il 13/12): WordPress richiesta da 6.9 a 7.0, PHP 8.3+ e MySQL 8.0+/MariaDB 10.6+ invariati; PHP 7.4 e MySQL 5.5.5 restano solo come ambiente legacy senza patch."
    ]
   },
   "consent-mode-privacy": {
@@ -1120,7 +1123,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-13",
+  "ultima_lettura": "2026-12-14",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1613,6 +1616,26 @@
     "data": "2026-12-13",
     "mittente": "1 mail del filtro: biglietto Trenitalia",
     "esito": "nessuna newsletter di prodotto"
+   },
+   "1a2739344fe3c642": {
+    "data": "2026-12-14",
+    "mittente": "contact@t.brevo.com",
+    "esito": "notifica di invio di una campagna di un cliente, non una novità di piattaforma"
+   },
+   "1a27290ab908c1ac": {
+    "data": "2026-12-14",
+    "mittente": "sc-noreply@google.com",
+    "esito": "avviso Search Console su un sito cliente (nuovo motivo di non indicizzazione), non una novità di piattaforma"
+   },
+   "1a271058a138b989": {
+    "data": "2026-12-13",
+    "mittente": "selvaggialucarelli@substack.com",
+    "esito": "newsletter personale, fuori perimetro"
+   },
+   "1a26f58a2246c239": {
+    "data": "2026-12-13",
+    "mittente": "notifications@harvestapp.com",
+    "esito": "ricevuta di abbonamento Harvest, nessuna novità di prodotto"
    }
   }
  },

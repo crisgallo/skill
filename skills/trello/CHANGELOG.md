@@ -1,5 +1,8 @@
 # Changelog trello
 
+## 14/12/2026
+- 🔴 Sez. 10: dal 13/12/2026 diario della card (ogni decisione di Cristiano e ogni punto a metà lavoro come riga numerata nel commento del giorno «Diario», senza Fonti, riletto in automatico) e rotazione della chat non più a conteggio di compattazioni ma solo dopo un errore da riassunto (Cristiano, 13/12, versioni del 13/12 di feedback_card_apertura_e_rotazione.md e feedback_tabella_vicinanza_rotazione.md).
+
 ## 12/12/2026
 - 🟡 Sez. 1: pagina prezzi riletta il 12/12: Free con Planner in sola lettura e Quick Capture senza IA, dallo Standard Planner completo, Quick Capture con IA, board e riassunti IA, liste colorate e richiudibili; prezzi invariati fino al rinnovo.
 

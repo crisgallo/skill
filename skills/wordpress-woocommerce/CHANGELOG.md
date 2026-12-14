@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 14/12/2026
+- 🔴 Sez. 1: requisiti server WooCommerce riletti il 14/12 (pagina modificata il 13/12): WordPress richiesta da 6.9 a 7.0, PHP 8.3+ e MySQL 8.0+/MariaDB 10.6+ invariati; PHP 7.4 e MySQL 5.5.5 restano solo come ambiente legacy senza patch.
+
 ## 12/12/2026
 - 🟡 Sez. 8: Google for WooCommerce non aggiornato non sincronizza più Merchant Center; l'aggiornamento passa alla Merchant API senza ricollegare.
 
