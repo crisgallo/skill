@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 14/12/2026
+- 🔴 Sez. 7: dal 24/11/2026 un artefatto si installa come app per Mac e Windows dal menu Condividi («Install as app», beta su tutti i piani): account Claude senza chiave API, connettori, aggiornamento automatico, richieste contate nei limiti del piano, tre livelli di permesso richiesti di nuovo a ogni modifica, accesso completo solo ad app proprie o dell'organizzazione, Docs/Slides/Sheets esclusi, Team acceso di base, Enterprise dal proprietario (post Anthropic del 24/11, via Mother).
+
 ## 12/12/2026
 - 🟡 Sez. 3: nomi riservati anthropic-skills per le skill sincronizzate, sincronizzazione spegnibile dall'organizzazione; Sez. 4: /config Project instructions, includeGitInstructions e attribution, avviso sopra 40.000 caratteri per file, /context all.
 

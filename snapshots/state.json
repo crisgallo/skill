@@ -967,6 +967,13 @@
    "voci": [
     "🟡 Sez. 11: la lettura del gtm.js non basta per dichiarare una violazione, serve la prova sulle tre scelte (sapere via Mother, 12/12)"
    ]
+  },
+  "strumenti-ai": {
+   "dal": "2026-12-14",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Sez. 7: dal 24/11/2026 un artefatto si installa come app per Mac e Windows dal menu Condividi («Install as app», beta su tutti i piani): account Claude senza chiave API, connettori, aggiornamento automatico, richieste contate nei limiti del piano, tre livelli di permesso richiesti di nuovo a ogni modifica, accesso completo solo ad app proprie o dell'organizzazione, Docs/Slides/Sheets esclusi, Team acceso di base, Enterprise dal proprietario (post Anthropic del 24/11, via Mother)."
+   ]
   }
  },
  "ultima_mail": {
