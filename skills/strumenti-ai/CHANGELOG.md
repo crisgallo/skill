@@ -1,5 +1,10 @@
 # Changelog strumenti-ai
 
+## 15/12/2026
+- 🟡 Sez. 3: registrazione di una skill (Pro, Max, Ultra e Team, solo Cowork su Mac: «+» → «Record a skill» o elenco skill → «Add» → «Record your screen», permessi Accessibilità e Registrazione schermo, Claude propone la skill da rivedere) e download di una skill caricata («...» → Download; le skill personali non migrano in un'organizzazione Team o Enterprise); elenco in tre sezioni su Team ed Enterprise (pagine del centro assistenza lette il 15/12).
+- 🟡 Sez. 4: Claude Code 2.1.347: /eval-builder in beta sui piani a pagamento per provare /code-review sulle PR passate, in modalità auto il prompt per permettere un'azione bloccata (ctrl+x y sempre, ctrl+x o una volta), rifiuto di rm sulla home, le regole Bash allow non coprono più i comandi lanciati da xargs, attesa prima risposta 5 minuti su gateway e Bedrock/Vertex/Foundry.
+- 🟡 Sez. 7: dal 14/12/2026 widget personali per iPhone, iPad e Android dall'app Claude (beta su Pro, Max e Ultra: una sola app collegata per widget, aggiornamento ogni 15-60 minuti anche ad app chiusa, pausa dopo 7 giorni senza aprire l'app, richieste contate nei limiti) e model router «Auto» in beta per Enterprise (Haiku, Sonnet o Opus 5.5 scelti dal primo messaggio).
+
 ## 14/12/2026
 - 🔴 Sez. 7: dal 24/11/2026 un artefatto si installa come app per Mac e Windows dal menu Condividi («Install as app», beta su tutti i piani): account Claude senza chiave API, connettori, aggiornamento automatico, richieste contate nei limiti del piano, tre livelli di permesso richiesti di nuovo a ogni modifica, accesso completo solo ad app proprie o dell'organizzazione, Docs/Slides/Sheets esclusi, Team acceso di base, Enterprise dal proprietario (post Anthropic del 24/11, via Mother).
 

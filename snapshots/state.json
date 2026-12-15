@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-14",
+  "ultima_lettura": "2026-12-15",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -951,7 +951,8 @@
    "livello": "minore",
    "voci": [
     "🟡 Sez. 5: il tag Google è un container, ogni modifica passa da una versione pubblicata (sapere via Mother, 10/12)",
-    "🟡 Sez. 6 e 12: gtm.js contro prova sulle tre scelte (Clarity trattenuto dalla CMP); LiveChat via integrazione GTM e eventi della Chat Widget JS API (saperi via Mother, 12/12)"
+    "🟡 Sez. 6 e 12: gtm.js contro prova sulle tre scelte (Clarity trattenuto dalla CMP); LiveChat via integrazione GTM e eventi della Chat Widget JS API (saperi via Mother, 12/12)",
+    "🟡 Sez. 4: Tag Assistant chiede conferma prima di seguire il debug su un dominio o sottodominio diverso da quello di partenza, e la pagina può ricaricarsi (pagina 10039345 aggiornata, letta il 15/12)."
    ]
   },
   "viaggi-treno-italia": {
@@ -972,7 +973,55 @@
    "dal": "2026-12-14",
    "livello": "sostanziale",
    "voci": [
-    "🔴 Sez. 7: dal 24/11/2026 un artefatto si installa come app per Mac e Windows dal menu Condividi («Install as app», beta su tutti i piani): account Claude senza chiave API, connettori, aggiornamento automatico, richieste contate nei limiti del piano, tre livelli di permesso richiesti di nuovo a ogni modifica, accesso completo solo ad app proprie o dell'organizzazione, Docs/Slides/Sheets esclusi, Team acceso di base, Enterprise dal proprietario (post Anthropic del 24/11, via Mother)."
+    "🔴 Sez. 7: dal 24/11/2026 un artefatto si installa come app per Mac e Windows dal menu Condividi («Install as app», beta su tutti i piani): account Claude senza chiave API, connettori, aggiornamento automatico, richieste contate nei limiti del piano, tre livelli di permesso richiesti di nuovo a ogni modifica, accesso completo solo ad app proprie o dell'organizzazione, Docs/Slides/Sheets esclusi, Team acceso di base, Enterprise dal proprietario (post Anthropic del 24/11, via Mother).",
+    "🟡 Sez. 3: registrazione di una skill (Pro, Max, Ultra e Team, solo Cowork su Mac: «+» → «Record a skill» o elenco skill → «Add» → «Record your screen», permessi Accessibilità e Registrazione schermo, Claude propone la skill da rivedere) e download di una skill caricata («...» → Download; le skill personali non migrano in un'organizzazione Team o Enterprise); elenco in tre sezioni su Team ed Enterprise (pagine del centro assistenza lette il 15/12).",
+    "🟡 Sez. 4: Claude Code 2.1.347: /eval-builder in beta sui piani a pagamento per provare /code-review sulle PR passate, in modalità auto il prompt per permettere un'azione bloccata (ctrl+x y sempre, ctrl+x o una volta), rifiuto di rm sulla home, le regole Bash allow non coprono più i comandi lanciati da xargs, attesa prima risposta 5 minuti su gateway e Bedrock/Vertex/Foundry.",
+    "🟡 Sez. 7: dal 14/12/2026 widget personali per iPhone, iPad e Android dall'app Claude (beta su Pro, Max e Ultra: una sola app collegata per widget, aggiornamento ogni 15-60 minuti anche ad app chiusa, pausa dopo 7 giorni senza aprire l'app, richieste contate nei limiti) e model router «Auto» in beta per Enterprise (Haiku, Sonnet o Opus 5.5 scelti dal primo messaggio)."
+   ]
+  },
+  "google-merchant-center": {
+   "dal": "2026-12-15",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Sez. 5 e 15: dal 14/01/2027 Google accende da solo i miglioramenti automatici dell'immagine (email del 14/12 e pagina 9242973): interruttore in Prodotti → Automazioni, immagini non migliorabili da sostituire a mano entro il 31/01/2027, Product Studio come alternativa gratuita.",
+    "🔴 Sez. 5: pagina image_link aggiornata: gli utenti possono scaricare il file originale delle immagini prodotto con i metadati incorporati (EXIF, dispositivo, autore, provenienza IA C2PA/IPTC), anche delle immagini già caricate; i metadati di provenienza IA non si tolgono, gli altri si puliscono prima del caricamento.",
+    "🟡 Sez. 10: ricorso in blocco dalla scheda Richiede attenzione (Visualizza correzione → «non sono d'accordo per tutti i prodotti» → Richiedi revisione) o dal dettaglio prodotto; un ricorso in blocco bocciato può limitare i ricorsi successivi, non sempre disponibile con piattaforme terze (pagina 12077694)."
+   ]
+  },
+  "wordpress-woocommerce": {
+   "dal": "2026-12-15",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 10: WordPress Agent a crediti IA mensili (Personal 10.000, Premium 30.000, Business e Commerce 100.000; ricarica 100.000 a 10 $; a zero l'Agente si ferma), email del 14/12 e pagina AI credits dell'11/12."
+   ]
+  },
+  "brevo": {
+   "dal": "2026-12-15",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 11: changelog API del 14/12: record associati di fino a 50 record sorgente in una chiamata (identifier_type e identifier ripetuto, errori elencati per identificatore, limit 1-100); SDK Node 6.3.0, PHP 6.1.0, Python 5.2.0 e Rust 1.1.0 con brand kit, HTML in drag-and-drop e wishlist."
+   ]
+  },
+  "google-cloud": {
+   "dal": "2026-12-15",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Sez. 8: pagina Google Ads API access levels aggiornata il 14/12: per il livello Basic serve la verifica del brand OAuth (Google Auth Platform → Branding, Verification Center), il modulo tiene l'avviso anche a verifica fatta, l'upgrade può scattare da solo all'invio, il livello vale per progetto Cloud e l'esito arriva per email all'account che ha fatto domanda; ReachPlanService con allowlist a parte.",
+    "🟡 Sez. 3: pagina budget riscritta il 14/12: budget gestibili anche con i soli permessi di progetto (resourcemanager.projects.get, billing.resourceCosts.get, billing.resourcebudgets.read e write) un progetto alla volta, ruolo Project Billing Costs Manager in anteprima per più progetti, «Visualizza report» con i filtri del budget già applicati."
+   ]
+  },
+  "chatgpt-ads-performance": {
+   "dal": "2026-12-15",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Sez. pixel: comando di consenso del Measurement Pixel (oaiq(\"consent\", false) prima di init, true dopo il consenso; default true, eventi negati non recuperati) e sorgenti CSP, pagina del pixel aggiornata e letta il 15/12."
+   ]
+  },
+  "corsa-allenamento-salute": {
+   "dal": "2026-12-15",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 8: su iPhone con Apple Intelligence e iOS 27.3 il Cardio fitness si stima anche con lo Step Test dalla scheda Longevità (fotocamera più fascia o Apple Watch con watchOS 27.2), valori che possono differire da quelli degli allenamenti, solo maggiorenni (pagina Apple 108790 del 14/12/2026)."
    ]
   }
  },
@@ -1010,7 +1059,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-14",
+  "ultima_lettura": "2026-12-15",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1523,6 +1572,61 @@
     "data": "2026-12-13",
     "mittente": "notifications@harvestapp.com",
     "esito": "ricevuta di abbonamento Harvest, nessuna novità di prodotto"
+   },
+   "1a275dd4992ab69c": {
+    "data": "2026-12-14",
+    "mittente": "googlebase-noreply@google.com",
+    "esito": "email di servizio: miglioramenti automatici immagine accesi dal 14/01/2027, requisito 500×500 dal 31/01/2027; integrata in google-merchant-center sez. 5 e 15"
+   },
+   "1a2762a0be2cc116": {
+    "data": "2026-12-14",
+    "mittente": "hello@wordpress.com",
+    "esito": "WordPress Agent a crediti IA (Business 100.000 al mese); integrata in wordpress-woocommerce sez. 10"
+   },
+   "1a2774002e9e54a5": {
+    "data": "2026-12-15",
+    "mittente": "ads-account-noreply@google.com",
+    "esito": "avviso sull'account Google Ads personale di Cristiano messo in pausa per saldo o pagamento: da fare a mano, non una novità di piattaforma"
+   },
+   "1a276cb21349a4af": {
+    "data": "2026-12-14",
+    "mittente": "ads-account-noreply@google.com",
+    "esito": "promemoria trimestrale sui termini Google Ads, nessuna novità"
+   },
+   "1a2760c377a91730": {
+    "data": "2026-12-14",
+    "mittente": "maccount@microsoft.com",
+    "esito": "digest settimanale Clarity di un progetto cliente, fuori perimetro"
+   },
+   "1a2755c70fa2443d": {
+    "data": "2026-12-14",
+    "mittente": "notify-noreply@google.com",
+    "esito": "notifica di pubblicazione di una versione GTM del container di Cristiano, fuori perimetro"
+   },
+   "1a27539fb1a2a628": {
+    "data": "2026-12-14",
+    "mittente": "noreply@ads.google.com",
+    "esito": "suggerimenti promozionali Google Ads, nessuna novità"
+   },
+   "1a278b90c5f3f58d": {
+    "data": "2026-12-15",
+    "mittente": "cristianogallinelli@substack.com",
+    "esito": "newsletter di Cristiano, fuori perimetro"
+   },
+   "1a2747b0f2922741": {
+    "data": "2026-12-14",
+    "mittente": "futuripreferibili@substack.com",
+    "esito": "newsletter personale, fuori perimetro"
+   },
+   "1a2740804664cd70": {
+    "data": "2026-12-14",
+    "mittente": "koselig@substack.com",
+    "esito": "newsletter personale, fuori perimetro"
+   },
+   "giro-2026-12-15-linkedin": {
+    "data": "2026-12-14",
+    "mittente": "jobs-noreply@linkedin.com",
+    "esito": "tre notifiche di candidatura LinkedIn, fuori perimetro"
    }
   }
  },

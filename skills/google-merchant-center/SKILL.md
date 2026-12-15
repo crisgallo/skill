@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 12 dicembre 2026.**
+**Ultima verifica delle fonti: 15 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -99,6 +99,9 @@ Fonte: [specifica dati prodotto (7052112)](https://support.google.com/merchants/
 
 Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagionalità e best seller in PMax: si compilano nel feed, non si improvvisano nei gruppi di schede.
 
+- 🔴 **Dal 14/01/2027 Google accende da solo i «miglioramenti automatici dell'immagine» sugli account** (email di servizio Merchant Center del 14/12/2026 a Cristiano, confermata sulla pagina [About automatic image improvements](https://support.google.com/merchants/answer/9242973), letta il 15/12/2026). La funzione prova a portare le immagini sotto i 500×500 px alla dimensione richiesta e a togliere sovrapposizioni promozionali senza cambiare l'aspetto del prodotto, con un controllo di qualità prima di pubblicare; l'upscaling è in distribuzione graduale. L'interruttore sta in **Prodotti e negozio → Prodotti → scheda Automazioni → Miglioramenti automatici dell'immagine → Visualizza dettagli**; i sotto-account di un multi-account possono ereditare l'impostazione dell'account principale. Cosa fare: 1) decidere **prima del 14/01** se lasciarlo acceso, account per account se se ne gestiscono più d'uno; 2) non fidarsi che risolva tutto: le immagini che non si possono migliorare vanno **sostituite a mano entro il 31/01/2027**, altrimenti il prodotto si disapprova; 3) per avere il controllo sul risultato c'è Product Studio, gratuito, che alza la risoluzione e toglie gli sfondi.
+- 🔴 **Le immagini prodotto si possono scaricare in originale, metadati compresi** (pagina [image_link](https://support.google.com/merchants/answer/6324350?hl=en), sezione nuova «Original image downloads and embedded metadata», letta il 15/12/2026): per trasparenza dei contenuti gli utenti delle superfici Shopping di Google **possono scaricare il file originale** delle immagini prodotto, servito così com'è stato fornito (feed, caricamento in Merchant Center o crawl del sito), **con tutti i metadati incorporati**: EXIF, modello di fotocamera o dispositivo, autore e copyright, provenienza IA (C2PA, IPTC). Vale anche per le immagini **già caricate**. Due regole: **i metadati di provenienza o dichiarazione IA non si rimuovono** dalle immagini generate; tutto il resto che non si vuole esporre (dati del fotografo, del dispositivo, coordinate) **si toglie dai file prima di caricarli** o di renderli raggiungibili a Google. Da mettere nel brief al fotografo e nel controllo del feed.
+
 ---
 
 ## 6. Identificatori: il GTIN
@@ -153,6 +156,7 @@ Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagi
 📌 **Verificato in pratica dalle chat di progetto (sapere `merchant_center.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **«Pagina del prodotto non disponibile» per lentezza.** Due schede disapprovate per «caricamento troppo lungo» al campionamento di Google (una con l'URL della combinazione `#/confezioni-…`), mentre un curl con user agent di Googlebot le riceveva in meno di un secondo. Con «Richiedi il controllo del sito web» («fino a 12 ore») una è tornata «Approvato» il giorno dopo, l'altra dopo due giorni. Due casi in tre giorni sono un segnale per la cache del sito (e-commerce, 15-17/10/2026).
 - **Diagnostica incoerente.** La stessa diagnostica, letta alle 10:36 e alle 17:43 dello stesso giorno, attribuiva «crudeltà verso gli animali» e «integratori non approvati» a prodotti diversi; la lettura del giorno dopo ha confermato la prima. Un problema si ricontrolla sul dettaglio del prodotto prima di agire (e-commerce, 15-16/10/2026).
+- 🟡 **Ricorso in blocco su un problema di norme** (pagina [12077694](https://support.google.com/merchants/answer/12077694?hl=en), letta il 15/12/2026): per certi problemi che toccano molte offerte si manda **un solo ricorso**: Prodotti e negozio → Prodotti → scheda **Richiede attenzione** → **Visualizza correzione** → opzione **«non sono d'accordo con il problema per tutti i prodotti»** → **Richiedi revisione**; oppure dal dettaglio del prodotto, «Rivedi e correggi», con le due opzioni «non sono d'accordo» e «per tutti i prodotti». Non sempre disponibile, e spesso assente quando il feed passa da una piattaforma terza. ⚠️ Prima si sistemano i dati nell'origine: un ricorso in blocco su offerte che violano davvero **fallisce subito e può bloccare i ricorsi successivi** su quei prodotti. Se la revisione passa, il problema sparisce dal pannello.
 
 ---
 
@@ -198,7 +202,7 @@ Annunci di inventario locale e schede locali gratuite servono un negozio fisico:
 - **18/08/2026:** Content API spenta; **01/09/2026** errori progressivi (sez. 4). Nella Merchant API: sovrascrittura resi a livello offerta (`returns`), integrazione UCP, notifiche `ACCOUNT_SERVICE` ([latest updates](https://developers.google.com/merchant/api/latest-updates)).
 - **24/08/2026:** report rendimento riscritti, retroattivi al 01/07/2026 (sez. 11).
 - **Settembre 2026:** norme unificate nel Centro assistenza (sez. 12). **30/09/2026:** obbligo `pickup_cost` e `minimum_order_value` per il ritiro in negozio nel SEE (sez. 7).
-- Prossima scadenza: **31/01/2027** immagini sotto 500×500 px non più accettate (sez. 5). 🔴 **16/12/2026**: stop temporaneo degli annunci Shopping sulla Ricerca in Italia, schede gratuite invariate (sez. 9).
+- Prossima scadenza: **14/01/2027** i miglioramenti automatici dell'immagine si accendono da soli (sez. 5); **31/01/2027** immagini sotto 500×500 px non più accettate (sez. 5). 🔴 **16/12/2026**: stop temporaneo degli annunci Shopping sulla Ricerca in Italia, schede gratuite invariate (sez. 9).
 
 ---
 

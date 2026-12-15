@@ -5,7 +5,7 @@ description: "Regole operative verificate su WordPress e WooCommerce per audit d
 
 # WordPress e WooCommerce: regole operative
 
-**Ultima verifica delle fonti: 14 dicembre 2026.**
+**Ultima verifica delle fonti: 15 dicembre 2026.**
 
 ---
 
@@ -195,6 +195,7 @@ Fonte principale: [hardening](https://developer.wordpress.org/advanced-administr
 - **WordPress.com, cache di bordo e convalide.** Un parametro casuale (`?cg=`) dà MISS e verifica l'origine, non la consegna: Googlebot chiede l'URL nudo. L'08/09/2026 la prima lettura nuda serviva ancora la copia vecchia (`STALE`, `Batcache-Set`) e la convalida di Search Console è fallita; la prima lettura nuda rigenera la cache, quindi conta l'ordine delle letture. Una modifica che non tocca il contenuto di un post (description SEO) non invalida la home: allineata dopo circa mezz'ora (Blog, 08 e 14/09/2026).
 - **Parametri anti cache e Googlebot simulato.** `?m=` non si usa come parametro anti cache: è una query var riservata (archivio per anno e mese) e la pagina viene rediretta. Con lo user agent di Googlebot l'host risponde 403 «Checking search engine crawler...»: verifica il crawler vero, non si simula (Blog, 09/08 e 08/09/2026).
 - 🟡 **Collegamento del sito WordPress.com a ChatGPT e Claude via MCP: resta gratis, su tutti i piani** (email di WordPress.com del 10/12/2026 a Cristiano, «ChatGPT and Claude stay on your free plan»; pagina [wordpress.com/ai](https://wordpress.com/ai/) letta l'11/12/2026: «Included with all paid and free plans»): dal plugin ChatGPT o dal connettore Claude ufficiali, o da qualunque AI che parla MCP, si creano e modificano pagine, articoli e immagini e si leggono le statistiche da una chat; l'AI legge tema, colori e font del sito. Vale per i siti ospitati su WordPress.com: per i WordPress self-hosted il collegamento passa da Jetpack e dalle «remote abilities», da verificare sito per sito.
+- 🟡 **WordPress Agent a crediti IA mensili** (email di WordPress.com del 14/12/2026 a Cristiano e pagina [AI credits](https://wordpress.com/support/ai/ai-credits/), rivista l'11/12 e letta il 15/12/2026): ogni piano a pagamento include crediti al mese senza costo aggiuntivo, **Personal 10.000, Premium 30.000, Business e Commerce 100.000**; si rinnovano il giorno del rinnovo del piano e quelli non usati non si accumulano. I crediti sono del sito, non dell'account (tutti gli utenti del sito attingono allo stesso saldo; lo staging usa quelli del sito di produzione) e misurano il lavoro fatto dall'Agente nell'editor, da Telegram, Slack o email: una correzione di testo ne consuma pochi, generare immagini o rifare una pagina di più. Il saldo si legge dall'anello accanto a «Invia» nella chat dell'Agente o con `/credits`; avviso sotto il 25% dell'assegnazione; a zero **l'Agente si ferma e il sito continua a funzionare**, nessun addebito automatico; ricarica 100.000 crediti a 10 $, senza scadenza. Il sito Free non ha crediti né Agente. La prima costruzione del sito con l'AI builder e WordPress Studio non consumano crediti.
 
 
 ---

@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 15/12/2026
+- 🔴 Sez. pixel: comando di consenso del Measurement Pixel (oaiq("consent", false) prima di init, true dopo il consenso; default true, eventi negati non recuperati) e sorgenti CSP, pagina del pixel aggiornata e letta il 15/12.
+
 ## 12/12/2026
 - 🟡 Sez. 3: procedura delle campagne da product feed riscritta (scheda Tools, import CSV/TXT, URL o SFTP, Upload History, filtri e conteggio prodotti, Maximize results).
 

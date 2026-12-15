@@ -1,5 +1,10 @@
 # Changelog google-merchant-center
 
+## 15/12/2026
+- 🔴 Sez. 5 e 15: dal 14/01/2027 Google accende da solo i miglioramenti automatici dell'immagine (email del 14/12 e pagina 9242973): interruttore in Prodotti → Automazioni, immagini non migliorabili da sostituire a mano entro il 31/01/2027, Product Studio come alternativa gratuita.
+- 🔴 Sez. 5: pagina image_link aggiornata: gli utenti possono scaricare il file originale delle immagini prodotto con i metadati incorporati (EXIF, dispositivo, autore, provenienza IA C2PA/IPTC), anche delle immagini già caricate; i metadati di provenienza IA non si tolgono, gli altri si puliscono prima del caricamento.
+- 🟡 Sez. 10: ricorso in blocco dalla scheda Richiede attenzione (Visualizza correzione → «non sono d'accordo per tutti i prodotti» → Richiedi revisione) o dal dettaglio prodotto; un ricorso in blocco bocciato può limitare i ricorsi successivi, non sempre disponibile con piattaforme terze (pagina 12077694).
+
 ## 12/12/2026
 - 🟡 Sez. 4: guida Google for WooCommerce: con l'estensione non aggiornata la sincronizzazione verso Merchant Center si ferma, l'aggiornamento passa alla Merchant API da solo.
 

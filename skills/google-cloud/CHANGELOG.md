@@ -1,5 +1,9 @@
 # Changelog google-cloud
 
+## 15/12/2026
+- 🔴 Sez. 8: pagina Google Ads API access levels aggiornata il 14/12: per il livello Basic serve la verifica del brand OAuth (Google Auth Platform → Branding, Verification Center), il modulo tiene l'avviso anche a verifica fatta, l'upgrade può scattare da solo all'invio, il livello vale per progetto Cloud e l'esito arriva per email all'account che ha fatto domanda; ReachPlanService con allowlist a parte.
+- 🟡 Sez. 3: pagina budget riscritta il 14/12: budget gestibili anche con i soli permessi di progetto (resourcemanager.projects.get, billing.resourceCosts.get, billing.resourcebudgets.read e write) un progetto alla volta, ruolo Project Billing Costs Manager in anteprima per più progetti, «Visualizza report» con i filtri del budget già applicati.
+
 ## 12/12/2026
 - 🟡 Sez. 8: pagina Developer token riscritta: domande Basic in attesa chiuse al 09/09, livelli trasferiti ai progetti usati nei 90 giorni precedenti, nuova domanda dalla pagina Overview.
 - 🟡 Sez. 6: GA4 Data API, indicazioni contro i 429: concorrenza con margine (i 504 tengono lo slot), jitter nei ritenti.

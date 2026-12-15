@@ -5,7 +5,7 @@ description: "Regole operative verificate per gestire Brevo (ex Sendinblue) su u
 
 # Brevo: regole operative
 
-**Ultima verifica delle fonti: 11 dicembre 2026.**
+**Ultima verifica delle fonti: 15 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -225,6 +225,7 @@ Le chiavi si creano da **Settings > SMTP & API > API Keys & MCP** (pagina rinomi
 🟡 **Changelog del 02/12/2026, API delle automazioni in sola lettura** ([developers.brevo.com/changelog](https://developers.brevo.com/changelog), letto il 03/12/2026): nel riferimento API ci sono **tre endpoint di sola lettura**: elenco dei flussi (`GET /automation/workflows`), un flusso (`GET /automation/workflows/{workflowId}`) e le sue metriche (`GET /automation/workflows/{workflowId}/metrics`: contatti entrati e usciti, conversioni, metriche dei messaggi per canale). ⚠️ La voce del 30/11/2026, letta quel giorno, annunciava anche catalogo dei trigger, validazione, creazione, aggiornamento e attivazione dei flussi da API: **il 02/12 Brevo l'ha sostituita** con questa, più stretta, quindi i flussi **si costruiscono ancora solo dal pannello** (sez. 5) e da API si leggono e si misurano. Dal 24/11 c'è anche l'SDK ufficiale Rust (`brevo-rust` su crates.io).
 
 🟡 **Articolo sulle chiavi API aggiornato il 26/10/2026** ([209467485](https://help.brevo.com/hc/en-us/articles/209467485), letto il 27/10 via API Zendesk): le chiavi sono **Restricted** (None, Read, Read/write o All per risorsa) oppure **Full** (tutte le risorse, anche future); le chiavi nate prima dei permessi restano a pieno accesso finché non si modificano; validità da **7 giorni a 1 anno** o senza scadenza, promemoria 3 giorni prima e il giorno stesso; **una chiave senza chiamate riuscite per 90 giorni viene disattivata anche se non ha scadenza**, con email 7 giorni prima e il giorno stesso: un'integrazione che gira di rado (export trimestrale, script di chiusura) va richiamata o ricreata; togliere un permesso che un'integrazione usa produce «Access denied for resource»; l'opzione «Create MCP server API key» crea una chiave MCP al posto di quella standard. Non è scritto quando queste regole sono entrate in vigore. Rilettura del 31/10/2026 (articolo ritoccato il 30/10): a ogni chiave creata o cancellata il proprietario dell'account riceve un'email con IP e località; una chiave può risultare **read-only** quando Brevo l'ha bloccata dopo una compromissione.
+- 🟡 **Changelog API del 14/12/2026** ([changelog](https://developers.brevo.com/changelog), letto il 15/12/2026): la chiamata dei record associati di un oggetto (`GET /v3/objects/{object_type}/associated-records`) accetta **fino a 50 record sorgente dello stesso tipo in una volta**, con `identifier_type` e `identifier` ripetuto (per esempio due `ext_id` del CRM); ogni riga di risposta ha `source` che dice a quale identificatore appartiene, gli identificatori senza riscontro non fanno fallire la chiamata ma finiscono in `errors` con codice `not_found`, `invalid_identifier` o `duplicate_identifier`; `limit` da 1 a 100. Nuove versioni degli SDK ufficiali (Node `@getbrevo/brevo` 6.3.0, PHP 6.1.0, Python 5.2.0, Rust 1.1.0) con i metodi per brand kit, HTML in drag-and-drop, wishlist; Node, PHP e Python ora con licenza MIT nel pacchetto.
 
 ---
 

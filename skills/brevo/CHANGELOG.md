@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 15/12/2026
+- 🟡 Sez. 11: changelog API del 14/12: record associati di fino a 50 record sorgente in una chiamata (identifier_type e identifier ripetuto, errori elencati per identificatore, limit 1-100); SDK Node 6.3.0, PHP 6.1.0, Python 5.2.0 e Rust 1.1.0 con brand kit, HTML in drag-and-drop e wishlist.
+
 ## 11/12/2026
 - 🟡 Sez. 9: articolo delle statistiche riscritto il 10/12: «Analyze campaign with AI», MPP incluse per default; Sez. 11: API delle wishlist e limiti in RPS, RPM e RPH.
 

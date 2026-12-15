@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, misurare e diagnosticare 
 
 # ChatGPT Ads: regole operative
 
-**Ultima verifica delle fonti: 12 dicembre 2026.**
+**Ultima verifica delle fonti: 15 dicembre 2026.**
 
 🔴 **Questo canale è in BETA dichiarata, e cambia più in fretta di Meta e Google.** OpenAI scrive che durante la beta cambieranno consegna, inventario, formati e modi di comprare e ottimizzare. Ogni numero qui sotto va ricontrollato prima di applicarlo, e la verifica in pannello vince sempre sulla documentazione.
 
@@ -188,6 +188,8 @@ oaiq("measure", eventName, eventData, options)
 ```
 
 `eventData` vuole `type`; `options` accetta `event_id`, `custom_event_name`, `opt_out`.
+
+🔴 **Consenso: il Pixel parte a `true` e va fermato prima di `init`** ([Measurement Pixel](https://developers.openai.com/ads/measurement-pixel), pagina aggiornata e letta il 15/12/2026): su un sito italiano con banner si chiama `oaiq("consent", false)` **prima** di `oaiq("init", …)` e `oaiq("consent", true)` quando l'utente accetta la misurazione; il Pixel considera il consenso dato **per default** a meno che non trovi un rifiuto memorizzato, con `false` non manda ping di misurazione e, passando a `true`, **gli eventi bloccati prima non si recuperano**. Con una Content Security Policy sul sito vanno aggiunte le sorgenti indicate nella pagina (`script-src` e seguenti), altrimenti lo script non parte. Negli esempi ufficiali `init` accetta anche l'oggetto `user` con i campi hash SHA-256 (email, telefono, external_id, nome e cognome) per il matching.
 
 **Eventi standard:** `page_viewed`, `contents_viewed`, `items_added`, `checkout_started`, `order_created`, `lead_created`, `registration_completed`, `appointment_scheduled`, `subscription_created`, `trial_started`, `app_installed`, `app_opened`, `custom`. `plan_id` su `subscription_created` e `trial_started` è **opzionale**, non richiesto (20/09/2026). ⚠️ I due eventi app **solo via Conversions API** con `action_source` a `mobile_app`. https://developers.openai.com/ads/supported-events
 
