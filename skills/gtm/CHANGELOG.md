@@ -2,6 +2,7 @@
 
 ## 15/12/2026
 - 🟡 Sez. 4: Tag Assistant chiede conferma prima di seguire il debug su un dominio o sottodominio diverso da quello di partenza, e la pagina può ricaricarsi (pagina 10039345 aggiornata, letta il 15/12).
+- 🟡 Sez. 12: LiveChat (Text) senza ruolo di sola lettura (Owner, Admin, Member), listino per utente (Essential 19 $ annuale o 25 $ mensile, Growth 79 o 99 $), un admin è un posto pagato: per il tracciamento si lavora senza accesso (via Mother, fonti lette il 15/12).
 
 ## 12/12/2026
 - 🟡 Sez. 6 e 12: saperi via Mother (12/12): il gtm.js dice cosa è configurato, la prova sulle tre scelte dice cosa parte (Clarity trattenuto dal widget della CMP); LiveChat via integrazione GTM, eventi della Chat Widget JS API per un listener.

@@ -1,5 +1,10 @@
 # Changelog google-ads-performance
 
+## 15/12/2026
+- 🔴 Sez. 6: Demand Gen, caso del 14/12 via Mother: ottimizzazioni automatiche degli asset da spegnere al montaggio (Google pubblicherebbe materiali non approvati), pubblico di retargeting del sito che può risultare non idoneo, possibile verifica dell'identità di chi lavora.
+- 🟡 Sez. 4: Data Manager API dalle skill ufficiali di Google (destinazioni Google Ads, Analytics e Floodlight; fast fail sull'intera richiesta; validate_only; field_warnings; stato da 30 minuti a 24 ore; 429 giornaliero fino alla mezzanotte del Pacifico).
+- 🟡 Sez. 7: server MCP ufficiale di Google Ads (search GAQL, list_accessible_customers, get_resource_metadata, sola lettura; serve un progetto Cloud con livello Explorer, Basic o Standard per gli account veri).
+
 ## 11/12/2026
 - 🟡 Sez. 4: pagina italiana delle conversioni avanzate per i lead riscritta: campo consenso, attributi della sessione, tutti gli identificatori, GCLID da importare comunque.
 

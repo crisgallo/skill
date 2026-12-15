@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Google Ads: regole operative
 
-**Ultima verifica delle fonti: 11 dicembre 2026.**
+**Ultima verifica delle fonti: 15 dicembre 2026.**
 
 **Cosa è cambiato (revisione del 20/09/2026, precedente 11/08/2026):**
 
@@ -122,6 +122,7 @@ Google cambia soglie, nomi delle strategie di offerta e specifiche degli asset p
 - **Azione di conversione nuova, valore obbligatorio.** Il wizard non offre più «Non utilizzare alcun valore» e rifiuta il campo vuoto: si mette «stesso valore» 0 EUR. Le azioni vecchie risultano senza valore perché create con l'interfaccia precedente (cliente B2B, agosto 2026).
 - **Pagina Obiettivi, «Visualizza tutte le azioni di conversione».** Il clic cambia vista: la tabella delle azioni sostituisce le schede degli obiettivi, che non sono state tolte. Per tornarci si ricarica (cliente B2B, 2026).
 - **Un solo obiettivo personalizzato per campagna.** Con obiettivi dedicati, uno per modulo, una campagna che deve contare più moduli non può riceverne due: serve un obiettivo personalizzato in più che contenga insieme le azioni dei moduli. Si progetta prima, quando i moduli sono più d'uno (Blog, 02/10/2026).
+- 🟡 **Data Manager API: cosa dicono le skill ufficiali di Google** ([google/skills](https://github.com/google/skills), cartelle `skills/ads/data-manager-api-event-ingestion`, `-audience-ingestion` e `-troubleshooting`, commit del 14/12/2026, lette il 15/12/2026 su segnalazione della regia Mother). L'invio di eventi (`/v1/events:ingest`) ha come destinazioni **Google Ads** (conversioni offline e conversioni avanzate per i lead, vendite in negozio, conversioni da chiamata), una **proprietà Google Analytics** (eventi consigliati e personalizzati, eventi da più fonti con ID transazione) e **Floodlight**; i pubblici (Customer Match) vanno a Google Ads e Display & Video 360. Modello **«fast fail»**: se un record non passa la validazione immediata **l'intera richiesta è rifiutata** e si rimanda tutta corretta; `validate_only: true` prova senza caricare. Una richiesta accettata può tornare `field_warnings` (si corregge la fonte, **non si rimanda**) e i record possono ancora fallire nell'elaborazione asincrona: lo stato si legge con `retrieve_request_status` **da 30 minuti a 24 ore dopo**, e esiste solo per richieste riuscite senza `validate_only`. Con errore 429 su limite giornaliero non si rimanda prima della **mezzanotte del Pacifico**; su limite al minuto si ritenta con backoff. Limiti per richiesta (2.000 eventi, 10.000 membri) e invio a Analytics o Floodlight tramite partner dati [DA VERIFICARE: non nelle skill lette]. Per il consulente: chi carica conversioni offline passa da qui, e un file con una riga sbagliata non carica niente.
 
 ---
 
@@ -165,6 +166,9 @@ Google cambia soglie, nomi delle strategie di offerta e specifiche degli asset p
 - **YouTube, copertura incoerente.** Una campagna dava più utenti unici che impression, con frequenza dichiarata 1,3: dato del pannello incoerente, da non usare per la frequenza (cliente B2B, ottobre 2026).
 - **Numeri lusinghieri da incrociare.** Un report di 15 giorni dava un CTR delle immagini statiche di un ordine di grandezza sopra quello del video, contro poche decine di utenti GA4 sulla landing. Un numero grande di questi formati si incrocia con GA4 prima di metterlo in un documento (cliente B2B, aprile 2026).
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voce del 14/12/2026, ricevuta il 15/12/2026):** caso reale su un progetto del Collettivo, non documentazione ufficiale; vale finché una versione nuova del pannello non lo smentisce.
+- 🔴 **Montando una Demand Gen si spengono le ottimizzazioni automatiche degli asset.** Il pannello le propone accese (testi generati, layout, video creati da Google): così Google pubblica materiali che nessuno ha approvato, in contrasto con la regola «annunci solo Eccellente e approvati» della sez. 10. Si disattivano al montaggio, prima di salvare. Il **pubblico di retargeting del sito** può risultare **non idoneo**: si controlla subito e, se serve, si parte con un pubblico nuovo costruito sui temi del servizio. Durante il montaggio Google Ads può chiedere **la verifica dell'identità di chi sta lavorando** (visto una volta, non è una regola scritta di Google): si mette in conto tempo in più prima dell'attivazione.
+
 ---
 
 ## 7. Igiene di un account ereditato
@@ -195,6 +199,7 @@ Ordine di controllo che fa emergere i problemi:
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **«Sito compromesso» solo nella Raccolta di asset.** Dopo una compromissione del sito, quasi tutte le immagini dell'account risultavano limitate da «Sito compromesso» nella Raccolta di asset (filtro Restrizioni, finestrella di ogni immagine), senza «Presenta ricorso», mentre Gestione norme non elencava niente e Search Console e Navigazione sicura erano puliti. Il segno si cerca di persona nella Raccolta di asset; un controllo su Gestione norme non lo vede (e-commerce, 02/12/2026).
+- 🟡 **Server MCP ufficiale di Google Ads** ([googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) e skill `google-ads-api-mcp-setup` e `google-ads-api-account-diagnostics` in [google/skills](https://github.com/google/skills), letti il 15/12/2026 su segnalazione della regia Mother): open source, in locale (stdio) o su Cloud Run (streamable-http), **tre strumenti di sola lettura**: `search` (query GAQL sui dati dell'account), `list_accessible_customers`, `get_resource_metadata`. Richiede Python 3.10 o successivo secondo la skill (3.11 secondo il README), `pipx` e un progetto Google Cloud con la Google Ads API abilitata: **l'abilitazione da sola dà accesso di prova** (solo account di test); per gli account veri il progetto deve avere livello **Explorer, Basic o Standard**, altrimenti `AuthorizationError.CLOUD_PROJECT_NOT_APPROVED_FOR_PRODUCTION` (google-cloud sez. 8). Non si installa sugli account dei clienti: serve a sapere **cosa può leggere un assistente** collegato a un account, cioè tutto ciò che GAQL espone, e niente in scrittura.
 
 ---
 

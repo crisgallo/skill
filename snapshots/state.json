@@ -952,7 +952,8 @@
    "voci": [
     "🟡 Sez. 5: il tag Google è un container, ogni modifica passa da una versione pubblicata (sapere via Mother, 10/12)",
     "🟡 Sez. 6 e 12: gtm.js contro prova sulle tre scelte (Clarity trattenuto dalla CMP); LiveChat via integrazione GTM e eventi della Chat Widget JS API (saperi via Mother, 12/12)",
-    "🟡 Sez. 4: Tag Assistant chiede conferma prima di seguire il debug su un dominio o sottodominio diverso da quello di partenza, e la pagina può ricaricarsi (pagina 10039345 aggiornata, letta il 15/12)."
+    "🟡 Sez. 4: Tag Assistant chiede conferma prima di seguire il debug su un dominio o sottodominio diverso da quello di partenza, e la pagina può ricaricarsi (pagina 10039345 aggiornata, letta il 15/12).",
+    "🟡 Sez. 12: LiveChat (Text) senza ruolo di sola lettura (Owner, Admin, Member), listino per utente (Essential 19 $ annuale o 25 $ mensile, Growth 79 o 99 $), un admin è un posto pagato: per il tracciamento si lavora senza accesso (via Mother, fonti lette il 15/12)."
    ]
   },
   "viaggi-treno-italia": {
@@ -1022,6 +1023,15 @@
    "livello": "minore",
    "voci": [
     "🟡 Sez. 8: su iPhone con Apple Intelligence e iOS 27.3 il Cardio fitness si stima anche con lo Step Test dalla scheda Longevità (fotocamera più fascia o Apple Watch con watchOS 27.2), valori che possono differire da quelli degli allenamenti, solo maggiorenni (pagina Apple 108790 del 14/12/2026)."
+   ]
+  },
+  "google-ads-performance": {
+   "dal": "2026-12-15",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Sez. 6: Demand Gen, caso del 14/12 via Mother: ottimizzazioni automatiche degli asset da spegnere al montaggio (Google pubblicherebbe materiali non approvati), pubblico di retargeting del sito che può risultare non idoneo, possibile verifica dell'identità di chi lavora.",
+    "🟡 Sez. 4: Data Manager API dalle skill ufficiali di Google (destinazioni Google Ads, Analytics e Floodlight; fast fail sull'intera richiesta; validate_only; field_warnings; stato da 30 minuti a 24 ore; 429 giornaliero fino alla mezzanotte del Pacifico).",
+    "🟡 Sez. 7: server MCP ufficiale di Google Ads (search GAQL, list_accessible_customers, get_resource_metadata, sola lettura; serve un progetto Cloud con livello Explorer, Basic o Standard per gli account veri)."
    ]
   }
  },
