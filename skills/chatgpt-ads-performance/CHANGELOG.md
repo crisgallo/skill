@@ -1,5 +1,9 @@
 # Changelog chatgpt-ads-performance
 
+## 16/12/2026
+- 🔴 Sez. 2: i tre nomi dell'account (Account Name, Brand Name, Legal Name) in Settings > General: cambiare il Brand Name mette in pausa gli annunci fino alla nuova revisione del brand, cambiare il Legal Name riavvia la revisione aziendale; per rinominare solo l'account si spunta «Use a different brand name or legal business name» (pagine account setup e troubleshooting aggiornate il 15/12).
+- 🟡 Sez. 9: lista ufficiale dei controlli quando i numeri non tornano (impressioni basse o irregolari, budget non speso, clic senza lead, totali diversi fra report, pixel e CAPI con lo stesso event ID, più clic che sessioni) e assistenza a ads-support@openai.com che non garantisce spesa, impression, clic o lead.
+
 ## 15/12/2026
 - 🔴 Sez. pixel: comando di consenso del Measurement Pixel (oaiq("consent", false) prima di init, true dopo il consenso; default true, eventi negati non recuperati) e sorgenti CSP, pagina del pixel aggiornata e letta il 15/12.
 

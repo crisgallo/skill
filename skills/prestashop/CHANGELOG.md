@@ -1,5 +1,8 @@
 # Changelog prestashop
 
+## 16/12/2026
+- 🔴 Sez. 1: PrestaShop 9.2.2 esce giovedì 17/12/2026 con una correzione di sicurezza critica, annunciata il 15/12 senza dettagli: pianificare l'aggiornamento di ogni negozio 9.2 per il 17/12 (backup, Update Assistant aggiornato, prova su staging); le note di rilascio diranno chi è esposto e le protezioni alternative per chi non può aggiornare subito.
+
 ## 11/12/2026
 - 🟡 Sez. 11: PrestaShop Payments (su PayPal, un modulo per carte, PayPal, Apple Pay, Google Pay e metodi locali, inizio 2027) e DevDocs MCP server (01/12).
 

@@ -1,5 +1,11 @@
 # Changelog google-ads-performance
 
+## 16/12/2026
+- 🔴 Sez. 7: la Google Ads API non blocca più l'intero account per la dichiarazione annunci politici UE mancante (pagina EU PAR riscritta): validazione per campagna, campagne non dichiarate continuano a servire, quelle dichiarate non servono nell'UE.
+- 🟡 Sez. 6: pagina Demand Gen 13695777: credito pilota applicato in automatico agli account idonei (uno per inserzionista, solo spesa Demand Gen, scade 60 giorni dopo l'applicazione, saldo nella scheda Promozioni) e prefill assistito dall'IA da una Performance Max esistente.
+- 🟡 Sez. 9: negli annunci adattabili Google può usare un callout, il nome del sito o l'URL del dominio come titolo, o spostare un titolo all'inizio della descrizione; si evita fissando i titoli alle posizioni 1, 2 e 3 (pagina 7684791 aggiornata).
+- 🟡 Sez. 13: Google può mettere in pausa l'account per «saldo non corrisposto o dubbi sul pagamento» mentre verifica la fatturazione (attività di verifica del metodo di pagamento in Amministrazione > Norme > Account); ticket all'assistenza risolto in un giorno, l'avviso residuo si chiude con «Ignora» (caso del 15/12/2026).
+
 ## 15/12/2026
 - 🔴 Sez. 6: Demand Gen, caso del 14/12 via Mother: ottimizzazioni automatiche degli asset da spegnere al montaggio (Google pubblicherebbe materiali non approvati), pubblico di retargeting del sito che può risultare non idoneo, possibile verifica dell'identità di chi lavora.
 - 🟡 Sez. 4: Data Manager API dalle skill ufficiali di Google (destinazioni Google Ads, Analytics e Floodlight; fast fail sull'intera richiesta; validate_only; field_warnings; stato da 30 minuti a 24 ore; 429 giornaliero fino alla mezzanotte del Pacifico).

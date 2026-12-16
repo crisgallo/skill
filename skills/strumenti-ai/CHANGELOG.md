@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 16/12/2026
+- 🟡 Sez. 4: pagine memory, skills e costs di Claude Code rilette il 16/12: con CLAUDE_CONFIG_DIR i file in ~/.claude smettono di caricarsi dalla 2.1.347 (si aggiunge @~/.claude/CLAUDE.md e un symlink alle rules), percorsi import con barre dritte su Windows, skill sincronizzate omonime richiamate come /anthropic-skills:nome e approvate con Skill(anthropic-skills *), rimozione sincronizzata entro 10 minuti, /usage-credits e /rate-limit-options, «s» nel picker /model per la sola sessione.
+
 ## 15/12/2026
 - 🟡 Sez. 3: registrazione di una skill (Pro, Max, Ultra e Team, solo Cowork su Mac: «+» → «Record a skill» o elenco skill → «Add» → «Record your screen», permessi Accessibilità e Registrazione schermo, Claude propone la skill da rivedere) e download di una skill caricata («...» → Download; le skill personali non migrano in un'organizzazione Team o Enterprise); elenco in tre sezioni su Team ed Enterprise (pagine del centro assistenza lette il 15/12).
 - 🟡 Sez. 4: Claude Code 2.1.347: /eval-builder in beta sui piani a pagamento per provare /code-review sulle PR passate, in modalità auto il prompt per permettere un'azione bloccata (ctrl+x y sempre, ctrl+x o una volta), rifiuto di rm sulla home, le regole Bash allow non coprono più i comandi lanciati da xargs, attesa prima risposta 5 minuti su gateway e Bedrock/Vertex/Foundry.

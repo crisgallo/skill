@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-15",
+  "ultima_lettura": "2026-12-16",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -907,12 +907,13 @@
   },
   "prestashop": {
    "dal": "2026-11-25",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "25/11 🟡 sez. 10: checklist di igiene di sicurezza del progetto PrestaShop (post del 24/11/2026: WAF, cartella admin con IP o Basic Auth, 2FA via modulo e nativa prevista nella 9.3, niente rotazione password a 90 giorni, prefisso tabelle non ps_)",
     "03/12 🟡 sez. 10 e 15: saperi via Mother: sito compromesso riconosciuto da un iframe prima del doctype servito solo a iOS; widget Slides di AxonCreator; Creative Popup sopra il banner dei cookie; regole carrello disattivate ma ancora applicate",
     "🟡 Sez. 15: Smart Blog, la Published Date non nasconde l'articolo, il testo salvato su un articolo attivo va online subito (sapere via Mother, 08/12)",
-    "🟡 Sez. 11: PrestaShop Payments (su PayPal, un modulo per carte, PayPal, Apple Pay, Google Pay e metodi locali, inizio 2027) e DevDocs MCP server (01/12)"
+    "🟡 Sez. 11: PrestaShop Payments (su PayPal, un modulo per carte, PayPal, Apple Pay, Google Pay e metodi locali, inizio 2027) e DevDocs MCP server (01/12)",
+    "🔴 Sez. 1: PrestaShop 9.2.2 esce giovedì 17/12/2026 con una correzione di sicurezza critica, annunciata il 15/12 senza dettagli: pianificare l'aggiornamento di ogni negozio 9.2 per il 17/12 (backup, Update Assistant aggiornato, prova su staging); le note di rilascio diranno chi è esposto e le protezioni alternative per chi non può aggiornare subito."
    ]
   },
   "ebay-venditore": {
@@ -967,7 +968,8 @@
    "dal": "2026-12-12",
    "livello": "minore",
    "voci": [
-    "🟡 Sez. 11: la lettura del gtm.js non basta per dichiarare una violazione, serve la prova sulle tre scelte (sapere via Mother, 12/12)"
+    "🟡 Sez. 11: la lettura del gtm.js non basta per dichiarare una violazione, serve la prova sulle tre scelte (sapere via Mother, 12/12)",
+    "🟡 Sez. 12: pagina Google Ads 14218557 riscritta: tabella diagnostica di Tag Assistant (default troppo tardi, CMP che non manda l'update, tag bloccato dalla CMP), stato del consenso in Google Ads dopo 48 ore e fino a 2 settimane, badge in GA4 dopo 24-48 ore, banner di errore nella pagina Stream di dati."
    ]
   },
   "strumenti-ai": {
@@ -977,7 +979,8 @@
     "🔴 Sez. 7: dal 24/11/2026 un artefatto si installa come app per Mac e Windows dal menu Condividi («Install as app», beta su tutti i piani): account Claude senza chiave API, connettori, aggiornamento automatico, richieste contate nei limiti del piano, tre livelli di permesso richiesti di nuovo a ogni modifica, accesso completo solo ad app proprie o dell'organizzazione, Docs/Slides/Sheets esclusi, Team acceso di base, Enterprise dal proprietario (post Anthropic del 24/11, via Mother).",
     "🟡 Sez. 3: registrazione di una skill (Pro, Max, Ultra e Team, solo Cowork su Mac: «+» → «Record a skill» o elenco skill → «Add» → «Record your screen», permessi Accessibilità e Registrazione schermo, Claude propone la skill da rivedere) e download di una skill caricata («...» → Download; le skill personali non migrano in un'organizzazione Team o Enterprise); elenco in tre sezioni su Team ed Enterprise (pagine del centro assistenza lette il 15/12).",
     "🟡 Sez. 4: Claude Code 2.1.347: /eval-builder in beta sui piani a pagamento per provare /code-review sulle PR passate, in modalità auto il prompt per permettere un'azione bloccata (ctrl+x y sempre, ctrl+x o una volta), rifiuto di rm sulla home, le regole Bash allow non coprono più i comandi lanciati da xargs, attesa prima risposta 5 minuti su gateway e Bedrock/Vertex/Foundry.",
-    "🟡 Sez. 7: dal 14/12/2026 widget personali per iPhone, iPad e Android dall'app Claude (beta su Pro, Max e Ultra: una sola app collegata per widget, aggiornamento ogni 15-60 minuti anche ad app chiusa, pausa dopo 7 giorni senza aprire l'app, richieste contate nei limiti) e model router «Auto» in beta per Enterprise (Haiku, Sonnet o Opus 5.5 scelti dal primo messaggio)."
+    "🟡 Sez. 7: dal 14/12/2026 widget personali per iPhone, iPad e Android dall'app Claude (beta su Pro, Max e Ultra: una sola app collegata per widget, aggiornamento ogni 15-60 minuti anche ad app chiusa, pausa dopo 7 giorni senza aprire l'app, richieste contate nei limiti) e model router «Auto» in beta per Enterprise (Haiku, Sonnet o Opus 5.5 scelti dal primo messaggio).",
+    "🟡 Sez. 4: pagine memory, skills e costs di Claude Code rilette il 16/12: con CLAUDE_CONFIG_DIR i file in ~/.claude smettono di caricarsi dalla 2.1.347 (si aggiunge @~/.claude/CLAUDE.md e un symlink alle rules), percorsi import con barre dritte su Windows, skill sincronizzate omonime richiamate come /anthropic-skills:nome e approvate con Skill(anthropic-skills *), rimozione sincronizzata entro 10 minuti, /usage-credits e /rate-limit-options, «s» nel picker /model per la sola sessione."
    ]
   },
   "google-merchant-center": {
@@ -1015,7 +1018,9 @@
    "dal": "2026-12-15",
    "livello": "sostanziale",
    "voci": [
-    "🔴 Sez. pixel: comando di consenso del Measurement Pixel (oaiq(\"consent\", false) prima di init, true dopo il consenso; default true, eventi negati non recuperati) e sorgenti CSP, pagina del pixel aggiornata e letta il 15/12."
+    "🔴 Sez. pixel: comando di consenso del Measurement Pixel (oaiq(\"consent\", false) prima di init, true dopo il consenso; default true, eventi negati non recuperati) e sorgenti CSP, pagina del pixel aggiornata e letta il 15/12.",
+    "🔴 Sez. 2: i tre nomi dell'account (Account Name, Brand Name, Legal Name) in Settings > General: cambiare il Brand Name mette in pausa gli annunci fino alla nuova revisione del brand, cambiare il Legal Name riavvia la revisione aziendale; per rinominare solo l'account si spunta «Use a different brand name or legal business name» (pagine account setup e troubleshooting aggiornate il 15/12).",
+    "🟡 Sez. 9: lista ufficiale dei controlli quando i numeri non tornano (impressioni basse o irregolari, budget non speso, clic senza lead, totali diversi fra report, pixel e CAPI con lo stesso event ID, più clic che sessioni) e assistenza a ads-support@openai.com che non garantisce spesa, impression, clic o lead."
    ]
   },
   "corsa-allenamento-salute": {
@@ -1031,7 +1036,25 @@
    "voci": [
     "🔴 Sez. 6: Demand Gen, caso del 14/12 via Mother: ottimizzazioni automatiche degli asset da spegnere al montaggio (Google pubblicherebbe materiali non approvati), pubblico di retargeting del sito che può risultare non idoneo, possibile verifica dell'identità di chi lavora.",
     "🟡 Sez. 4: Data Manager API dalle skill ufficiali di Google (destinazioni Google Ads, Analytics e Floodlight; fast fail sull'intera richiesta; validate_only; field_warnings; stato da 30 minuti a 24 ore; 429 giornaliero fino alla mezzanotte del Pacifico).",
-    "🟡 Sez. 7: server MCP ufficiale di Google Ads (search GAQL, list_accessible_customers, get_resource_metadata, sola lettura; serve un progetto Cloud con livello Explorer, Basic o Standard per gli account veri)."
+    "🟡 Sez. 7: server MCP ufficiale di Google Ads (search GAQL, list_accessible_customers, get_resource_metadata, sola lettura; serve un progetto Cloud con livello Explorer, Basic o Standard per gli account veri).",
+    "🔴 Sez. 7: la Google Ads API non blocca più l'intero account per la dichiarazione annunci politici UE mancante (pagina EU PAR riscritta): validazione per campagna, campagne non dichiarate continuano a servire, quelle dichiarate non servono nell'UE.",
+    "🟡 Sez. 6: pagina Demand Gen 13695777: credito pilota applicato in automatico agli account idonei (uno per inserzionista, solo spesa Demand Gen, scade 60 giorni dopo l'applicazione, saldo nella scheda Promozioni) e prefill assistito dall'IA da una Performance Max esistente.",
+    "🟡 Sez. 9: negli annunci adattabili Google può usare un callout, il nome del sito o l'URL del dominio come titolo, o spostare un titolo all'inizio della descrizione; si evita fissando i titoli alle posizioni 1, 2 e 3 (pagina 7684791 aggiornata).",
+    "🟡 Sez. 13: Google può mettere in pausa l'account per «saldo non corrisposto o dubbi sul pagamento» mentre verifica la fatturazione (attività di verifica del metodo di pagamento in Amministrazione > Norme > Account); ticket all'assistenza risolto in un giorno, l'avviso residuo si chiude con «Ignora» (caso del 15/12/2026)."
+   ]
+  },
+  "linkedin-ads": {
+   "dal": "2026-12-16",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 6: pagina maximize-your-budget riscritta: budget giornaliero predefinito consigliato per ad set in base alla storia dell'account (solo USD ed EUR, non con Dynamic Group Budget); minimi invariati (10 USD al giorno, 30 con DGB, 100 a vita)."
+   ]
+  },
+  "trello": {
+   "dal": "2026-12-16",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 8: pagina Atlassian su Trello MCP aggiornata: l'assistente archivia ma non cancella per sempre, allegati solo come link (niente file locali), Custom Fields e assegnazione o data sulle voci di checklist solo da Standard, un solo assegnatario per voce, focus time in Planner da Premium; in arrivo upload di file, copia di card, membri ed eventi Planner."
    ]
   }
  },
@@ -1069,7 +1092,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-15",
+  "ultima_lettura": "2026-12-16",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1637,6 +1660,46 @@
     "data": "2026-12-14",
     "mittente": "jobs-noreply@linkedin.com",
     "esito": "tre notifiche di candidatura LinkedIn, fuori perimetro"
+   },
+   "1a27a47ea6c61c4b": {
+    "data": "2026-12-15",
+    "mittente": "ads-support@google.com",
+    "esito": "ticket di verifica del metodo di pagamento chiuso: account Google Ads di Cristiano riattivato, nessun pagamento dovuto, credito promozionale Demand Gen in scadenza il 25/12; caso generalizzato in google-ads-performance sez. 13"
+   },
+   "1a278e8b6936e26c": {
+    "data": "2026-12-15",
+    "mittente": "ads-support@google.com",
+    "esito": "apertura del ticket di assistenza Google Ads, nessuna novità"
+   },
+   "1a27dab62c15c998": {
+    "data": "2026-12-16",
+    "mittente": "noreply.notifications@trustpilot.com",
+    "esito": "notifica di recensione su un e-commerce cliente, fuori perimetro"
+   },
+   "1a27d30f4a696a07": {
+    "data": "2026-12-16",
+    "mittente": "noreply.notifications@trustpilot.com",
+    "esito": "notifica di recensione prodotto su un e-commerce cliente, fuori perimetro"
+   },
+   "1a27b0de748bc572": {
+    "data": "2026-12-15",
+    "mittente": "contact@t.brevo.com",
+    "esito": "otto notifiche Brevo di contatti aggiunti a una lista di un cliente, fuori perimetro"
+   },
+   "1a27935bc9466115": {
+    "data": "2026-12-15",
+    "mittente": "notifications-noreply@linkedin.com",
+    "esito": "rendimento settimanale dei post, fuori perimetro"
+   },
+   "1a278ee30e3449b9": {
+    "data": "2026-12-15",
+    "mittente": "noreply@ads.google.com",
+    "esito": "promozione Google Ads Rewards, nessuna novità"
+   },
+   "giro-2026-12-16-substack": {
+    "data": "2026-12-15",
+    "mittente": "substack.com",
+    "esito": "due newsletter personali e quattro notifiche di reazioni e commenti alla newsletter di Cristiano, fuori perimetro"
    }
   }
  },

@@ -1,5 +1,8 @@
 # Changelog trello
 
+## 16/12/2026
+- 🟡 Sez. 8: pagina Atlassian su Trello MCP aggiornata: l'assistente archivia ma non cancella per sempre, allegati solo come link (niente file locali), Custom Fields e assegnazione o data sulle voci di checklist solo da Standard, un solo assegnatario per voce, focus time in Planner da Premium; in arrivo upload di file, copia di card, membri ed eventi Planner.
+
 ## 14/12/2026
 - 🔴 Sez. 10: dal 13/12/2026 diario della card (ogni decisione di Cristiano e ogni punto a metà lavoro come riga numerata nel commento del giorno «Diario», senza Fonti, riletto in automatico) e rotazione della chat non più a conteggio di compattazioni ma solo dopo un errore da riassunto (Cristiano, 13/12, versioni del 13/12 di feedback_card_apertura_e_rotazione.md e feedback_tabella_vicinanza_rotazione.md).
 

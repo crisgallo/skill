@@ -5,7 +5,7 @@ description: "Regole operative verificate per Google Consent Mode v2, banner coo
 
 # Consent Mode e privacy cookie: regole operative
 
-**Ultima verifica delle fonti: 12 dicembre 2026.**
+**Ultima verifica delle fonti: 16 dicembre 2026.**
 
 **Cosa è cambiato nel 2026 (per chi arriva da una configurazione del 2024-2025):**
 
@@ -214,6 +214,7 @@ Finestra anonima, DevTools aperti (Rete + Applicazione → Cookie), Tag Assistan
 
 📌 **Verificato in pratica dalle chat di progetto (sapere `gtm_e_consenso.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Crollo degli Utenti attivi con Nuovi utenti invariati.** Un sito è passato da decine di migliaia a poche migliaia di Utenti attivi al giorno con i Nuovi utenti invariati (su due testate di sei). GTM e GA4 erano a posto: la causa era la configurazione Consent Mode della CMP (gestita da un fornitore del cliente), disattivata e poi ripristinata. Con «attivi giù, nuovi uguali» si controlla per prima la CMP (gruppo editoriale, maggio 2026).
+- 🟡 **Verifica in tre posti, con i tempi** (pagina Google Ads [14218557](https://support.google.com/google-ads/answer/14218557?hl=en), riscritta e letta il 16/12/2026). **Tag Assistant**: la tabella diagnostica ufficiale lega il sintomo alla causa: «Default content set too late» quando il blocco Consent (default) compare dopo la Page View (script della CMP sotto il tag Google nell'`head`: si sposta in cima); «Consent state doesn't update» quando l'ascoltatore della CMP non lancia `gtag('consent','update')` (si accende l'integrazione con la modalità consenso nel banner); «Could not connect / Tag blocked» quando la CMP blocca lo script di GTM prima che carichi (si mette in lista bianca). **Google Ads**: lo stato attivo compare dopo **48 ore, in certi casi fino a 2 settimane**; la scheda segnala anche le azioni di conversione SEE senza `ad_user_data` o `ad_personalization` e se la modellazione è attiva. **GA4**: Amministrazione → Raccolta e modifica dei dati → Impostazioni del consenso, badge Attivo, Azione necessaria o Nessun dato per i segnali pubblicitari e per `analytics_storage`, aggiornati in **24-48 ore**; nella pagina Stream di dati compaiono i banner di errore per stream («Default consent set too late», «Consent state doesn't update»).
 
 ---
 

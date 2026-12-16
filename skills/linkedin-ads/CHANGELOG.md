@@ -1,5 +1,8 @@
 # Changelog linkedin-ads
 
+## 16/12/2026
+- 🟡 Sez. 6: pagina maximize-your-budget riscritta: budget giornaliero predefinito consigliato per ad set in base alla storia dell'account (solo USD ed EUR, non con Dynamic Group Budget); minimi invariati (10 USD al giorno, 30 con DGB, 100 a vita).
+
 ## 24/11/2026
 - 🔴 Sez. 6: Dynamic Group Budget (budget unico di campagna distribuito fra gli ad set, minimo 30 USD al giorno, non disattivabile dopo l'avvio), budget giornaliero predefinito consigliato nel nuovo ad set (solo USD ed EUR), pacing a vita consigliato e niente cambi di data di inizio entro 24 ore (pagina maximize-your-budget riscritta, letta il 24/11/2026).
 

@@ -1,5 +1,8 @@
 # Changelog consent-mode-privacy
 
+## 16/12/2026
+- 🟡 Sez. 12: pagina Google Ads 14218557 riscritta: tabella diagnostica di Tag Assistant (default troppo tardi, CMP che non manda l'update, tag bloccato dalla CMP), stato del consenso in Google Ads dopo 48 ore e fino a 2 settimane, badge in GA4 dopo 24-48 ore, banner di errore nella pagina Stream di dati.
+
 ## 12/12/2026
 - 🟡 Sez. 11: sapere via Mother (12/12): la lettura del gtm.js non basta per dichiarare una violazione, serve la prova sulle tre scelte in browser pulito.
 
