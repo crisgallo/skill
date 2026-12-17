@@ -1,5 +1,8 @@
 # Changelog linkedin-ads
 
+## 17/12/2026
+- 🟡 Sez. 3: pagina Product updates di LinkedIn riletta il 17/12: Nurture Audience (segnali di engagement e impression fra formati, collegabile al CRM), bozze IA per le Sponsored Messaging, moduli di registrazione evento personalizzati con consenso, caricamento o sostituzione delle registrazioni degli eventi, Media Studio per i Live, Creator Discovery, BrandLink, CRM in un clic e report a livello azienda.
+
 ## 16/12/2026
 - 🟡 Sez. 6: pagina maximize-your-budget riscritta: budget giornaliero predefinito consigliato per ad set in base alla storia dell'account (solo USD ed EUR, non con Dynamic Group Budget); minimi invariati (10 USD al giorno, 30 con DGB, 100 a vita).
 

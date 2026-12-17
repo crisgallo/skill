@@ -1,5 +1,8 @@
 # Changelog google-cloud
 
+## 17/12/2026
+- 🟡 Sez. 3: pagina billing-access riscritta con la tabella dei ruoli predefiniti (Billing Account Creator, Administrator, User, Viewer, Costs Manager, Project Billing Costs Manager limitato ai progetti con accesso ai costi, Project Billing Manager) e gli scenari tipo, compreso quello dell'agenzia di sviluppo.
+
 ## 15/12/2026
 - 🔴 Sez. 8: pagina Google Ads API access levels aggiornata il 14/12: per il livello Basic serve la verifica del brand OAuth (Google Auth Platform → Branding, Verification Center), il modulo tiene l'avviso anche a verifica fatta, l'upgrade può scattare da solo all'invio, il livello vale per progetto Cloud e l'esito arriva per email all'account che ha fatto domanda; ReachPlanService con allowlist a parte.
 - 🟡 Sez. 3: pagina budget riscritta il 14/12: budget gestibili anche con i soli permessi di progetto (resourcemanager.projects.get, billing.resourceCosts.get, billing.resourcebudgets.read e write) un progetto alla volta, ruolo Project Billing Costs Manager in anteprima per più progetti, «Visualizza report» con i filtri del budget già applicati.

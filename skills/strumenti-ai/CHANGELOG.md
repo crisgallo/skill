@@ -1,5 +1,9 @@
 # Changelog strumenti-ai
 
+## 17/12/2026
+- 🟡 Sez. 5: pagina delle sessioni cloud riletta il 17/12: un computer si collega a una sessione cloud su Pro, Max, Ultra e Team fuori dai progetti (Claude Desktop 5.11492.5 su macOS e Linux, 19.28495.0 su Windows x64 in distribuzione graduale; su Team l'Owner accende Remote Control e Remote tool calling), interruttore «Let cloud sessions use this computer» in Impostazioni > Code > Remote Control, in modalità auto comandi e modifiche senza conferma (regole deny in ~/.claude/settings.json, sandbox su macOS e Linux, niente sandbox su Windows); sessione ripresa nella modalità di permesso in cui era.
+- 🟡 Sez. 6: connettori personalizzati: il server MCP deve essere raggiungibile da internet dagli IP di Anthropic (lista da mettere in allowlist sul firewall), altrimenti serve un MCP tunnel, solo Enterprise tramite l'account team e non per le organizzazioni HIPAA (pagina riletta il 17/12).
+
 ## 16/12/2026
 - 🟡 Sez. 4: pagine memory, skills e costs di Claude Code rilette il 16/12: con CLAUDE_CONFIG_DIR i file in ~/.claude smettono di caricarsi dalla 2.1.347 (si aggiunge @~/.claude/CLAUDE.md e un symlink alle rules), percorsi import con barre dritte su Windows, skill sincronizzate omonime richiamate come /anthropic-skills:nome e approvate con Skill(anthropic-skills *), rimozione sincronizzata entro 10 minuti, /usage-credits e /rate-limit-options, «s» nel picker /model per la sola sessione.
 

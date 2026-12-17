@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 17/12/2026
+- 🟡 Sez. 1: email OpenAI del 17/12 agli inserzionisti: in ChatGPT Business Hub la sezione Insights mostra quando ChatGPT linka il sito, mostra l'attività nei risultati shopping o cita una sede; Agent Builder per il Business Agent se idonei; collegamento dell'account Ads Manager al Business Hub per legare profilo e campagne.
+
 ## 16/12/2026
 - 🔴 Sez. 2: i tre nomi dell'account (Account Name, Brand Name, Legal Name) in Settings > General: cambiare il Brand Name mette in pausa gli annunci fino alla nuova revisione del brand, cambiare il Legal Name riavvia la revisione aziendale; per rinominare solo l'account si spunta «Use a different brand name or legal business name» (pagine account setup e troubleshooting aggiornate il 15/12).
 - 🟡 Sez. 9: lista ufficiale dei controlli quando i numeri non tornano (impressioni basse o irregolari, budget non speso, clic senza lead, totali diversi fra report, pixel e CAPI con lo stesso event ID, più clic che sessioni) e assistenza a ads-support@openai.com che non garantisce spesa, impression, clic o lead.

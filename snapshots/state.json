@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-16",
+  "ultima_lettura": "2026-12-17",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -722,6 +722,14 @@
    "feedback_annunci_solo_eccellenti.md": {
     "modificato": "2026-12-09",
     "esito": "10/12: marcata LOCALE di un e-commerce ma con la regola di Cristiano in forma generale (nessun annuncio parte se non è «Eccellente»): integrata anonimizzata in google-ads-performance sez. 10 📌 🔴, senza ID account né nomi di prodotti"
+   },
+   "feedback_una_mail_per_gruppo_a_fraternali.md": {
+    "modificato": "2026-12-16",
+    "esito": "17/12: regola LOCALE di un progetto e-commerce (una mail al fornitore per ogni gruppo di schede, la successiva solo dopo la sua risposta), non per le skill del repo"
+   },
+   "feedback_nome_prodotto_non_si_tocca.md": {
+    "modificato": "2026-12-16",
+    "esito": "17/12: regola LOCALE dello stesso progetto (i nomi dei prodotti non si cambiano né si propongono; via la frase con la promessa dal titolo della scheda), non per le skill del repo"
    }
   }
  },
@@ -969,7 +977,9 @@
     "🟡 Sez. 3: registrazione di una skill (Pro, Max, Ultra e Team, solo Cowork su Mac: «+» → «Record a skill» o elenco skill → «Add» → «Record your screen», permessi Accessibilità e Registrazione schermo, Claude propone la skill da rivedere) e download di una skill caricata («...» → Download; le skill personali non migrano in un'organizzazione Team o Enterprise); elenco in tre sezioni su Team ed Enterprise (pagine del centro assistenza lette il 15/12).",
     "🟡 Sez. 4: Claude Code 2.1.347: /eval-builder in beta sui piani a pagamento per provare /code-review sulle PR passate, in modalità auto il prompt per permettere un'azione bloccata (ctrl+x y sempre, ctrl+x o una volta), rifiuto di rm sulla home, le regole Bash allow non coprono più i comandi lanciati da xargs, attesa prima risposta 5 minuti su gateway e Bedrock/Vertex/Foundry.",
     "🟡 Sez. 7: dal 14/12/2026 widget personali per iPhone, iPad e Android dall'app Claude (beta su Pro, Max e Ultra: una sola app collegata per widget, aggiornamento ogni 15-60 minuti anche ad app chiusa, pausa dopo 7 giorni senza aprire l'app, richieste contate nei limiti) e model router «Auto» in beta per Enterprise (Haiku, Sonnet o Opus 5.5 scelti dal primo messaggio).",
-    "🟡 Sez. 4: pagine memory, skills e costs di Claude Code rilette il 16/12: con CLAUDE_CONFIG_DIR i file in ~/.claude smettono di caricarsi dalla 2.1.347 (si aggiunge @~/.claude/CLAUDE.md e un symlink alle rules), percorsi import con barre dritte su Windows, skill sincronizzate omonime richiamate come /anthropic-skills:nome e approvate con Skill(anthropic-skills *), rimozione sincronizzata entro 10 minuti, /usage-credits e /rate-limit-options, «s» nel picker /model per la sola sessione."
+    "🟡 Sez. 4: pagine memory, skills e costs di Claude Code rilette il 16/12: con CLAUDE_CONFIG_DIR i file in ~/.claude smettono di caricarsi dalla 2.1.347 (si aggiunge @~/.claude/CLAUDE.md e un symlink alle rules), percorsi import con barre dritte su Windows, skill sincronizzate omonime richiamate come /anthropic-skills:nome e approvate con Skill(anthropic-skills *), rimozione sincronizzata entro 10 minuti, /usage-credits e /rate-limit-options, «s» nel picker /model per la sola sessione.",
+    "🟡 Sez. 5: pagina delle sessioni cloud riletta il 17/12: un computer si collega a una sessione cloud su Pro, Max, Ultra e Team fuori dai progetti (Claude Desktop 5.11492.5 su macOS e Linux, 19.28495.0 su Windows x64 in distribuzione graduale; su Team l'Owner accende Remote Control e Remote tool calling), interruttore «Let cloud sessions use this computer» in Impostazioni > Code > Remote Control, in modalità auto comandi e modifiche senza conferma (regole deny in ~/.claude/settings.json, sandbox su macOS e Linux, niente sandbox su Windows); sessione ripresa nella modalità di permesso in cui era.",
+    "🟡 Sez. 6: connettori personalizzati: il server MCP deve essere raggiungibile da internet dagli IP di Anthropic (lista da mettere in allowlist sul firewall), altrimenti serve un MCP tunnel, solo Enterprise tramite l'account team e non per le organizzazioni HIPAA (pagina riletta il 17/12)."
    ]
   },
   "google-merchant-center": {
@@ -992,7 +1002,8 @@
    "dal": "2026-12-15",
    "livello": "minore",
    "voci": [
-    "🟡 Sez. 11: changelog API del 14/12: record associati di fino a 50 record sorgente in una chiamata (identifier_type e identifier ripetuto, errori elencati per identificatore, limit 1-100); SDK Node 6.3.0, PHP 6.1.0, Python 5.2.0 e Rust 1.1.0 con brand kit, HTML in drag-and-drop e wishlist."
+    "🟡 Sez. 11: changelog API del 14/12: record associati di fino a 50 record sorgente in una chiamata (identifier_type e identifier ripetuto, errori elencati per identificatore, limit 1-100); SDK Node 6.3.0, PHP 6.1.0, Python 5.2.0 e Rust 1.1.0 con brand kit, HTML in drag-and-drop e wishlist.",
+    "🟡 Sez. 11: changelog API del 16/12: chiavi API dei sotto-account gestite dal master (lista, creazione, lettura, modifica, cancellazione; il valore intero della chiave si legge solo alla creazione); ruoli personalizzati assegnabili via API ai sotto-account Enterprise con role_id."
    ]
   },
   "google-cloud": {
@@ -1000,7 +1011,8 @@
    "livello": "sostanziale",
    "voci": [
     "🔴 Sez. 8: pagina Google Ads API access levels aggiornata il 14/12: per il livello Basic serve la verifica del brand OAuth (Google Auth Platform → Branding, Verification Center), il modulo tiene l'avviso anche a verifica fatta, l'upgrade può scattare da solo all'invio, il livello vale per progetto Cloud e l'esito arriva per email all'account che ha fatto domanda; ReachPlanService con allowlist a parte.",
-    "🟡 Sez. 3: pagina budget riscritta il 14/12: budget gestibili anche con i soli permessi di progetto (resourcemanager.projects.get, billing.resourceCosts.get, billing.resourcebudgets.read e write) un progetto alla volta, ruolo Project Billing Costs Manager in anteprima per più progetti, «Visualizza report» con i filtri del budget già applicati."
+    "🟡 Sez. 3: pagina budget riscritta il 14/12: budget gestibili anche con i soli permessi di progetto (resourcemanager.projects.get, billing.resourceCosts.get, billing.resourcebudgets.read e write) un progetto alla volta, ruolo Project Billing Costs Manager in anteprima per più progetti, «Visualizza report» con i filtri del budget già applicati.",
+    "🟡 Sez. 3: pagina billing-access riscritta con la tabella dei ruoli predefiniti (Billing Account Creator, Administrator, User, Viewer, Costs Manager, Project Billing Costs Manager limitato ai progetti con accesso ai costi, Project Billing Manager) e gli scenari tipo, compreso quello dell'agenzia di sviluppo."
    ]
   },
   "chatgpt-ads-performance": {
@@ -1009,7 +1021,8 @@
    "voci": [
     "🔴 Sez. pixel: comando di consenso del Measurement Pixel (oaiq(\"consent\", false) prima di init, true dopo il consenso; default true, eventi negati non recuperati) e sorgenti CSP, pagina del pixel aggiornata e letta il 15/12.",
     "🔴 Sez. 2: i tre nomi dell'account (Account Name, Brand Name, Legal Name) in Settings > General: cambiare il Brand Name mette in pausa gli annunci fino alla nuova revisione del brand, cambiare il Legal Name riavvia la revisione aziendale; per rinominare solo l'account si spunta «Use a different brand name or legal business name» (pagine account setup e troubleshooting aggiornate il 15/12).",
-    "🟡 Sez. 9: lista ufficiale dei controlli quando i numeri non tornano (impressioni basse o irregolari, budget non speso, clic senza lead, totali diversi fra report, pixel e CAPI con lo stesso event ID, più clic che sessioni) e assistenza a ads-support@openai.com che non garantisce spesa, impression, clic o lead."
+    "🟡 Sez. 9: lista ufficiale dei controlli quando i numeri non tornano (impressioni basse o irregolari, budget non speso, clic senza lead, totali diversi fra report, pixel e CAPI con lo stesso event ID, più clic che sessioni) e assistenza a ads-support@openai.com che non garantisce spesa, impression, clic o lead.",
+    "🟡 Sez. 1: email OpenAI del 17/12 agli inserzionisti: in ChatGPT Business Hub la sezione Insights mostra quando ChatGPT linka il sito, mostra l'attività nei risultati shopping o cita una sede; Agent Builder per il Business Agent se idonei; collegamento dell'account Ads Manager al Business Hub per legare profilo e campagne."
    ]
   },
   "corsa-allenamento-salute": {
@@ -1036,7 +1049,8 @@
    "dal": "2026-12-16",
    "livello": "minore",
    "voci": [
-    "🟡 Sez. 6: pagina maximize-your-budget riscritta: budget giornaliero predefinito consigliato per ad set in base alla storia dell'account (solo USD ed EUR, non con Dynamic Group Budget); minimi invariati (10 USD al giorno, 30 con DGB, 100 a vita)."
+    "🟡 Sez. 6: pagina maximize-your-budget riscritta: budget giornaliero predefinito consigliato per ad set in base alla storia dell'account (solo USD ed EUR, non con Dynamic Group Budget); minimi invariati (10 USD al giorno, 30 con DGB, 100 a vita).",
+    "🟡 Sez. 3: pagina Product updates di LinkedIn riletta il 17/12: Nurture Audience (segnali di engagement e impression fra formati, collegabile al CRM), bozze IA per le Sponsored Messaging, moduli di registrazione evento personalizzati con consenso, caricamento o sostituzione delle registrazioni degli eventi, Media Studio per i Live, Creator Discovery, BrandLink, CRM in un clic e report a livello azienda."
    ]
   },
   "trello": {
@@ -1081,7 +1095,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-16",
+  "ultima_lettura": "2026-12-17",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1689,6 +1703,46 @@
     "data": "2026-12-15",
     "mittente": "substack.com",
     "esito": "due newsletter personali e quattro notifiche di reazioni e commenti alla newsletter di Cristiano, fuori perimetro"
+   },
+   "1a283044d04800c1": {
+    "data": "2026-12-17",
+    "mittente": "noreply@email.openai.com",
+    "esito": "Business Hub, Insights e collegamento Ads Manager; integrata in chatgpt-ads-performance sez. 1"
+   },
+   "1a2821aa7dea28c5": {
+    "data": "2026-12-17",
+    "mittente": "noreply@eu.stape.io",
+    "esito": "report promozionale Stape Score sul blog di Cristiano, nessuna novità di piattaforma"
+   },
+   "1a281dd2fc81e9cb": {
+    "data": "2026-12-17",
+    "mittente": "sc-noreply@google.com",
+    "esito": "avviso Search Console su un sito cliente, fuori perimetro"
+   },
+   "1a27fc4b7ba96665": {
+    "data": "2026-12-16",
+    "mittente": "hello@wordpress.com",
+    "esito": "promozione regalo di un piano WordPress.com, nessuna novità"
+   },
+   "1a27eff1b1ac5e08": {
+    "data": "2026-12-16",
+    "mittente": "googlecloud@google.com",
+    "esito": "conferma upgrade dell account Google Cloud di Cristiano a pagamento: da fare a mano budget e avvisi, non una novità di piattaforma"
+   },
+   "1a27e60daa106cb0": {
+    "data": "2026-12-16",
+    "mittente": "googlecloud@google.com",
+    "esito": "avviso 7 giorni alla fine della prova Google Cloud, superato dall upgrade dello stesso giorno"
+   },
+   "1a27ded3b6a1c27b": {
+    "data": "2026-12-16",
+    "mittente": "notifications@harvestapp.com",
+    "esito": "avviso di budget ore di un progetto cliente, fuori perimetro"
+   },
+   "1a28304fb90ef64c": {
+    "data": "2026-12-17",
+    "mittente": "cristianogallinelli@substack.com",
+    "esito": "newsletter di Cristiano, fuori perimetro"
    }
   }
  },

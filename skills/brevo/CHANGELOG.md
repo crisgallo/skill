@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 17/12/2026
+- 🟡 Sez. 11: changelog API del 16/12: chiavi API dei sotto-account gestite dal master (lista, creazione, lettura, modifica, cancellazione; il valore intero della chiave si legge solo alla creazione); ruoli personalizzati assegnabili via API ai sotto-account Enterprise con role_id.
+
 ## 15/12/2026
 - 🟡 Sez. 11: changelog API del 14/12: record associati di fino a 50 record sorgente in una chiamata (identifier_type e identifier ripetuto, errori elencati per identificatore, limit 1-100); SDK Node 6.3.0, PHP 6.1.0, Python 5.2.0 e Rust 1.1.0 con brand kit, HTML in drag-and-drop e wishlist.
 
