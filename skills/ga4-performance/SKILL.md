@@ -5,7 +5,7 @@ description: "Regole operative verificate per configurare, igienizzare e interro
 
 # GA4: regole operative
 
-**Ultima verifica delle fonti: 11 dicembre 2026.**
+**Ultima verifica delle fonti: 17 dicembre 2026.**
 
 ---
 
@@ -429,6 +429,9 @@ Ordine che fa emergere i problemi nell'ordine in cui contano. **Il primo punto v
 📌 **Verificato in pratica dalle chat di progetto (sapere `ga4.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Costruttore di pubblici, la metrica «Sessioni» non c'è.** C'è solo «Sessioni con basso livello di coinvolgimento»: si usa l'evento `session_start` con «Conteggio eventi» (sotto «Altro»); «almeno due sessioni» è `> 1`. Il radio «Imposta sul limite massimo» della durata si sposta quando sparisce il riquadro Errori: si clicca per ultimo e si rilegge (Blog, 12/08/2026).
 - **Archiviare una dimensione personalizzata non cancella i dati.** Il pannello avvisa che non si annulla e invalida le esplorazioni private che la usano; ri-registrandola con lo stesso parametro i dati storici sono tornati (Blog, 12/08/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voce del 15/12/2026, ricevuta il 17/12/2026):** caso reale su una proprietà di un gruppo editoriale, dimensione creata e riletta sul pannello; vale finché una versione nuova del pannello non lo smentisce.
+- **Lo stesso parametro in due ambiti, con due nomi.** Un parametro si può registrare due volte come dimensione personalizzata, una di **ambito Utente** e una di **ambito Evento**, con nomi diversi e **senza rinominarlo nel tag**: l'ambito Utente restituisce l'ultimo valore noto dell'utente, l'ambito Evento il valore di quel singolo evento. Prima di crearla si controlla **su quali eventi il parametro arriva davvero** (DebugView o esplorazione): un evento di login può portare solo `user_id`, e la dimensione di ambito Evento resterebbe vuota proprio dove ci si aspetta di leggerla.
 
 ---
 

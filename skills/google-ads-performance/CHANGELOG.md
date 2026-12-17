@@ -1,5 +1,9 @@
 # Changelog google-ads-performance
 
+## 17/12/2026
+- 🟡 Sez. 4: Customer Match nella Data Manager API anche con indirizzi IP (composite_data.ip_data), con il controllo di informativa e base giuridica prima del caricamento (skill ufficiale di Google, via Mother).
+- 🟡 Sez. 7: Developer Knowledge MCP (developerknowledge.googleapis.com/mcp, strumenti search_documents, get_documents, answer_query) consigliato da Google accanto al server MCP di Google Ads (via Mother).
+
 ## 16/12/2026
 - 🔴 Sez. 7: la Google Ads API non blocca più l'intero account per la dichiarazione annunci politici UE mancante (pagina EU PAR riscritta): validazione per campagna, campagne non dichiarate continuano a servire, quelle dichiarate non servono nell'UE.
 - 🟡 Sez. 6: pagina Demand Gen 13695777: credito pilota applicato in automatico agli account idonei (uno per inserzionista, solo spesa Demand Gen, scade 60 giorni dopo l'applicazione, saldo nella scheda Promozioni) e prefill assistito dall'IA da una Performance Max esistente.

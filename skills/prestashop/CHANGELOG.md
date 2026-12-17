@@ -1,5 +1,8 @@
 # Changelog prestashop
 
+## 17/12/2026
+- 🟡 Sez. 15: Creative Popup a fine campagna: la data di fine passata non lo toglie dai pubblicati, si spegne dall'elenco senza eliminarlo, si ricarica e si rilegge, poi si tolgono le immagini; controllare anche i popup stagionali degli anni prima (sapere via Mother, 16/12).
+
 ## 16/12/2026
 - 🔴 Sez. 1: PrestaShop 9.2.2 esce giovedì 17/12/2026 con una correzione di sicurezza critica, annunciata il 15/12 senza dettagli: pianificare l'aggiornamento di ogni negozio 9.2 per il 17/12 (backup, Update Assistant aggiornato, prova su staging); le note di rilascio diranno chi è esposto e le protezioni alternative per chi non può aggiornare subito.
 

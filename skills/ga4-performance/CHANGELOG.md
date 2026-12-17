@@ -1,5 +1,8 @@
 # Changelog ga4-performance
 
+## 17/12/2026
+- 🟡 Sez. 11: lo stesso parametro registrabile due volte come dimensione personalizzata, ambito Utente e ambito Evento con nomi diversi senza toccare il tag; prima si verifica su quali eventi il parametro arriva (sapere via Mother, 15/12).
+
 ## 11/12/2026
 - 🔴 Sez. 7: dal 10/12/2026 il collegamento Search Console porta il report «Pagine IA generativa» (impressioni, clic e CTR per pagina in AI Overviews e AI Mode); canale «unassigned imported» dal 07/12.
 
