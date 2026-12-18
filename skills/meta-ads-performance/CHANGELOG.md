@@ -1,5 +1,8 @@
 # Changelog meta-ads-performance
 
+## 18/12/2026
+- 🔴 Sez. 7: dal 18/12/2026 i numeri degli account Meta si leggono dal connettore Meta Ads di claude.ai e le campagne di gennaio 2027 si montano da lì, Chrome solo per il resto; il connettore scrive solo col sì di Cristiano su quella cosa; un account visibile può non essere lavorabile (Cristiano, 18/12).
+
 ## 12/12/2026
 - 🟡 Sez. 7: sapere via Mother (12/12): «Completato» con interruttore acceso non è spenta, si spegne l'interruttore e si rilegge lo stato.
 

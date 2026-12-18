@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Meta Ads: regole operative
 
-**Ultima verifica delle fonti: 12 dicembre 2026.**
+**Ultima verifica delle fonti: 18 dicembre 2026.**
 
 🔄 **Cosa è cambiato (verifica del 20/09/2026), con la data del cambio di Meta, non quella in cui ce ne siamo accorti:**
 
@@ -223,6 +223,7 @@ Ordine di lettura che fa emergere i problemi veri:
 8. **Interruttori Advantage+ e posizionamenti** nei gruppi: cosa è preselezionato e quali esclusioni sono ancora in piedi (sez. 2).
 9. **Suddivisioni per dispositivo, ora e frequenza (opt-in dal 06/08/2026):** se non attivate in Colonne > Suddivisioni aggiuntive (API `POST /act_<ID>/insights/feature-settings`) le righe escono **vuote o a zero senza alcun errore**. Uno zero lì può essere un opt-in mancante, non un dato. Fonti: [goodmorningco](https://goodmorningco.com/blog/meta-ads-update-august-2026) · [admakeai agosto 2026](https://admakeai.com/blog/meta-ads-updates-august-2026).
 10. **Impostazioni business > Integrazioni > Ads MCP Server:** il server MCP ufficiale Meta Ads (16/07/2026) ha un pannello permessi (11/08/2026) che nasce con **tutte e 7 le azioni di scrittura attive**. Su un account ereditato si controlla chi può scrivere da lì ([admakeai settembre 2026](https://admakeai.com/blog/meta-ads-updates-september-2026)).
+    - 📌 **Dal 18/12/2026 i numeri degli account pubblicitari Meta si leggono dal connettore Meta Ads di claude.ai (`mcp.facebook.com`); Chrome solo per quello che il connettore non fa, e le campagne di gennaio 2027 si montano dal connettore (Cristiano, 18/12/2026, prova dello stesso giorno via Mother).** Il connettore **legge e scrive**: ogni scrittura parte solo col sì esplicito di Cristiano su quella cosa, mai in blocco. **Un account visibile nell'elenco può non essere lavorabile** (non ancora abilitato da Meta o con pagamenti da saldare): si prova a leggerlo prima di promettere un dato o una campagna.
 11. **Commerce Manager > Impostazioni > Catalogo > «Aggiornamenti automatici per i video dei prodotti»** (28/10/2026): se è acceso, gli articoli possono portare in onda video ricavati da inserzioni vecchie; si guardano gli articoli con video ricavato automaticamente e il campo Video di ciascuno, si rifiutano quelli fuori luogo e si spegne l'opzione (sez. 6).
 
 📌 **Verificato in pratica dalle chat di progetto (sapere `meta_ads.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
