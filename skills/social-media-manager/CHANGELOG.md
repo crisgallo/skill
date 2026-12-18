@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 18/12/2026
+- 🔴 Sez. 7: dal 17/12/2026 commenti e risposte su LinkedIn, Substack e altri canali: tutti i testi insieme a Cristiano in chat, col suo via libera li pubblica la chat (prima, dal 29/11, scriveva nelle caselle e pubblicava lui) (Cristiano, 17/12, feedback_commenti_li_pubblica_cris.md).
+
 ## 14/12/2026
 - 🟡 Sez. 3: Edits Cloud (10 GB gratis, progetti dell'app Edits salvati fuori dal telefono) ed Edits Plus (4,99 $ al mese per 200 GB, compreso in Meta One), post del 10/12/2026 sul blog di Edits.
 

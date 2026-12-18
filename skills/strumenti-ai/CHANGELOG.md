@@ -1,5 +1,9 @@
 # Changelog strumenti-ai
 
+## 18/12/2026
+- 🟡 Sez. 2: pacchetti di utilizzo scontati fino a 2.000 $ al mese su Pro, Max e Ultra e 3.000 $ sui Team, oltre senza sconto; saldo valido su Claude, Code, Cowork e prodotti di terzi (pagina del 18/12).
+- 🟡 Sez. 7: pagina Cowork: sul Team Cowork e plugin Slack inclusi nei posti Standard e Premium; ordine di lavoro plugin, browser, schermo.
+
 ## 17/12/2026
 - 🟡 Sez. 5: pagina delle sessioni cloud riletta il 17/12: un computer si collega a una sessione cloud su Pro, Max, Ultra e Team fuori dai progetti (Claude Desktop 5.11492.5 su macOS e Linux, 19.28495.0 su Windows x64 in distribuzione graduale; su Team l'Owner accende Remote Control e Remote tool calling), interruttore «Let cloud sessions use this computer» in Impostazioni > Code > Remote Control, in modalità auto comandi e modifiche senza conferma (regole deny in ~/.claude/settings.json, sandbox su macOS e Linux, niente sandbox su Windows); sessione ripresa nella modalità di permesso in cui era.
 - 🟡 Sez. 6: connettori personalizzati: il server MCP deve essere raggiungibile da internet dagli IP di Anthropic (lista da mettere in allowlist sul firewall), altrimenti serve un MCP tunnel, solo Enterprise tramite l'account team e non per le organizzazioni HIPAA (pagina riletta il 17/12).

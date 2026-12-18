@@ -1,5 +1,11 @@
 # Changelog wordpress-woocommerce
 
+## 18/12/2026
+- 🔴 Sez. 1: requisiti server WooCommerce cambiati di nuovo il 18/12: WordPress richiesta 7.1 (era 7.0 dal 13/12, 6.9 prima); PHP e database invariati.
+- 🔴 Sez. 2: WooCommerce 11.4 uscita il 17/12/2026, si installa direttamente la 11.4.1 (regressione nella modifica ordini corretta); aggiornamento del database dalla 11.3.x; copertura MCP allargata e AI tools, agentic commerce via UCP con interruttore acceso sui negozi nuovi e checklist di prontezza, filtri a tendina, MPN nativo, checkout senza pagamento preselezionato; non è una patch di sicurezza.
+- 🟡 Sez. 8: documentazione Google for WooCommerce riscritta: WooCommerce 11.1+, CSS obbligatorio nel SEE (default quello di Google), un solo feed, account Google Ads da rivendicare entro 20 giorni, tre opzioni se l'URL è già rivendicato, sincronizzazione spedizioni che sostituisce quelle di Merchant Center.
+- 🟡 Sez. 9: con HPOS Salute del sito controlla la dimensione della tabella dei metadati ordini (passata, insolitamente grande, non verificabile): stime nel brief, niente cancellazioni.
+
 ## 15/12/2026
 - 🟡 Sez. 10: WordPress Agent a crediti IA mensili (Personal 10.000, Premium 30.000, Business e Commerce 100.000; ricarica 100.000 a 10 $; a zero l'Agente si ferma), email del 14/12 e pagina AI credits dell'11/12.
 

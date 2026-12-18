@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 15 dicembre 2026.**
+**Ultima verifica delle fonti: 18 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -69,6 +69,7 @@ Merchant Center cambia nomi di menu, attributi obbligatori e date di enforcement
 
 📌 **Verificato in pratica dalle chat di progetto (sapere `merchant_center.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Origine automatica «Trovati da Google», effetti osservati.** Ogni 24 ore prende anche pagine non prodotto (archivi e articoli del blog, disapprovati per prezzo mancante) e rimette i prodotti che il venditore tiene fuori dal feed: una linea esclusa per regola compariva e spariva a giorni alterni e il totale oscillava di decine di righe senza che il feed cambiasse. Con una PMax su «Tutti i prodotti da tutti i feed» la protezione era solo nei gruppi di schede per ID con «Tutto il resto» escluso (e-commerce, 15/10 e 11/11/2026).
+- 🟡 **Google for WooCommerce, documentazione riscritta il 18/12/2026**: nel SEE l'estensione iscrive l'account al CSS di Google se non se ne indica un altro, un secondo feed attivo sullo stesso negozio crea doppioni, la sincronizzazione delle spedizioni **sostituisce** i servizi di spedizione già configurati in Merchant Center (dettagli in wordpress-woocommerce sez. 8).
 
 ---
 
@@ -157,6 +158,7 @@ Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagi
 - **«Pagina del prodotto non disponibile» per lentezza.** Due schede disapprovate per «caricamento troppo lungo» al campionamento di Google (una con l'URL della combinazione `#/confezioni-…`), mentre un curl con user agent di Googlebot le riceveva in meno di un secondo. Con «Richiedi il controllo del sito web» («fino a 12 ore») una è tornata «Approvato» il giorno dopo, l'altra dopo due giorni. Due casi in tre giorni sono un segnale per la cache del sito (e-commerce, 15-17/10/2026).
 - **Diagnostica incoerente.** La stessa diagnostica, letta alle 10:36 e alle 17:43 dello stesso giorno, attribuiva «crudeltà verso gli animali» e «integratori non approvati» a prodotti diversi; la lettura del giorno dopo ha confermato la prima. Un problema si ricontrolla sul dettaglio del prodotto prima di agire (e-commerce, 15-16/10/2026).
 - 🟡 **Ricorso in blocco su un problema di norme** (pagina [12077694](https://support.google.com/merchants/answer/12077694?hl=en), letta il 15/12/2026): per certi problemi che toccano molte offerte si manda **un solo ricorso**: Prodotti e negozio → Prodotti → scheda **Richiede attenzione** → **Visualizza correzione** → opzione **«non sono d'accordo con il problema per tutti i prodotti»** → **Richiedi revisione**; oppure dal dettaglio del prodotto, «Rivedi e correggi», con le due opzioni «non sono d'accordo» e «per tutti i prodotti». Non sempre disponibile, e spesso assente quando il feed passa da una piattaforma terza. ⚠️ Prima si sistemano i dati nell'origine: un ricorso in blocco su offerte che violano davvero **fallisce subito e può bloccare i ricorsi successivi** su quei prodotti. Se la revisione passa, il problema sparisce dal pannello.
+- 🟡 **Pagina di destinazione non raggiungibile: il ricontrollo del sito** (pagina [12158123](https://support.google.com/merchants/answer/12158123?hl=en), riscritta e letta il 18/12/2026): Google scansiona di continuo le landing dei prodotti; i motivi elencati sono **«Couldn't connect / HTTP 5xx»** (il server non ha risposto) e **«Hostname not resolvable»** (il dominio non si risolve), e si scarica la lista dei prodotti colpiti per confrontare `link` e `mobile_link` con le pagine vere. Dopo la correzione si chiede il ricontrollo del sito dal dettaglio del prodotto, scheda **Richiede attenzione**: **Google impiega fino a 6 ore**, il problema sparisce dalla scheda se passa, altrimenti torna con l'invito a correggere e rimandare; ogni prodotto nuovo deve avere una landing accessibile a chiunque, senza login né blocchi geografici.
 
 ---
 

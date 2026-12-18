@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 18/12/2026
+- 🟡 Sez. 4: promemoria OpenAI del 17/12: nella settimana del 04/01/2027 i gruppi ancora su Max Bid passano da soli a Target CPA e quelli su Max CPC a Target CPC con l'offerta massima attuale come target; per cambiarlo prima, menu a tre punti del gruppo → Edit, scegliendo Target o Intelligent bidding (ex Maximize results/Autobid); articolo 20001634 aggiornato.
+
 ## 17/12/2026
 - 🟡 Sez. 1: email OpenAI del 17/12 agli inserzionisti: in ChatGPT Business Hub la sezione Insights mostra quando ChatGPT linka il sito, mostra l'attività nei risultati shopping o cita una sede; Agent Builder per il Business Agent se idonei; collegamento dell'account Ads Manager al Business Hub per legare profilo e campagne.
 

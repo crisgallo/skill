@@ -1,5 +1,8 @@
 # Changelog prestashop
 
+## 18/12/2026
+- 🔴 Sez. 1 e 3: PrestaShop 9.2.2 uscita il 17/12/2026: falla critica 9.8/10 (GHSA-cw6r-fp2q-93mx) nel profiler Symfony raggiungibile senza login con la modalità debug accesa, su ogni PrestaShop 9 prima della 9.2.2; si aggiorna subito, se il negozio è mai stato in debug esposto si ruotano i segreti di parameters.php e le chiavi API; in attesa dell'aggiornamento debug a No, blocco di /_profiler e /_wdt su Apache, Nginx o Cloudflare; aggiornate anche Smarty, Twig e Symfony con avvisi di sicurezza.
+
 ## 17/12/2026
 - 🟡 Sez. 15: Creative Popup a fine campagna: la data di fine passata non lo toglie dai pubblicati, si spegne dall'elenco senza eliminarlo, si ricarica e si rilegge, poi si tolgono le immagini; controllare anche i popup stagionali degli anni prima (sapere via Mother, 16/12).
 

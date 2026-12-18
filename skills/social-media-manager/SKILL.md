@@ -5,7 +5,7 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 
 # Social media manager (Facebook, Instagram, LinkedIn): regole operative
 
-**Ultima verifica delle fonti: 14 dicembre 2026.**
+**Ultima verifica delle fonti: 18 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -133,6 +133,7 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 📌 **Verificato in pratica dalle chat di progetto (sapere `linkedin_profilo_e_articoli.md e meta_social_organico.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Commenti e Instagram dal web.** Un commento sotto un'inserzione a catalogo non ha il pulsante per nasconderlo né in Business Suite né in Gestione inserzioni: si nasconde dall'app. Da instagram.com il link in bio («disponibile solo su mobile») e i post fissati non si cambiano, i pulsanti di contatto si accendono ma si vedono solo nell'app, la categoria si salva solo con «Invia» (e-commerce, 19 e 23/10/2026).
 - 📌 **Instagram dal web, limiti misurati il 18/11/2026 (`feedback_reel_rimando_substack.md`, `feedback_instagram_link_bio_dal_web.md`).** Il profilo pubblico visto da web mostra **solo il primo link della bio**: prima di dire che un link manca si cerca la dicitura «e altri» accanto al primo link, oppure si chiede a Cristiano che la bio la vede nell'app; da web i link della bio **non si modificano** («La modifica dei link è disponibile solo su mobile»). Il proprio commento da web **non si fissa** (il menu «…» offre solo «Elimina») e **non si vede se è fissato** (nessuna etichetta né campo nei dati): fissa e controlla Cristiano dall'app. In un commento di Instagram **il link non è cliccabile**. La didascalia di un reel già uscito si corregge da web («…», «Modifica», «Fine») e si rilegge dall'API (`/api/v1/media/<id>/info/`, campo `caption.text`), perché la pagina può mostrare per qualche secondo il testo vecchio; il testo dentro il video non si cambia dopo la pubblicazione.
+- 📌 **Dal 17/12/2026 le risposte ai commenti le pubblica la chat, col via libera di Cristiano (Cristiano, 17/12/2026 alle 09:39, versione del 17/12 di `feedback_commenti_li_pubblica_cris.md`: «Le devi pubblicare te quando ti do il via libera»).** Per i commenti e le risposte sotto i post di Cristiano, su LinkedIn, Substack e ogni altro canale: prima **tutti i testi insieme** a Cristiano in chat, una sola domanda per il permesso; col suo via libera **la chat li scrive e li pubblica**, senza fermarsi prima del tasto. Resta vietato pubblicare senza il via libera esplicito: una domanda di Cristiano non è un ordine, e un «vanno bene» detto sui testi vale come via libera a pubblicare. Supera la regola del 29/11/2026 (testi nelle caselle, schede aperte, pubblicava lui). Per le Pagine dei clienti non cambia nulla: lì decide il mandato del cliente.
 
 ## 8. Metriche e report
 

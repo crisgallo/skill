@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 18/12/2026
+- 🟡 Sez. 2: pagina CPA target riscritta: target consigliato dal CPA degli ultimi 30 giorni corretto per i ritardi di conversione, target per gruppo sconsigliati tranne Demand Gen dove il gruppo vince sulla campagna, budget che regge il doppio della spesa media.
+
 ## 17/12/2026
 - 🟡 Sez. 4: Customer Match nella Data Manager API anche con indirizzi IP (composite_data.ip_data), con il controllo di informativa e base giuridica prima del caricamento (skill ufficiale di Google, via Mother).
 - 🟡 Sez. 7: Developer Knowledge MCP (developerknowledge.googleapis.com/mcp, strumenti search_documents, get_documents, answer_query) consigliato da Google accanto al server MCP di Google Ads (via Mother).
