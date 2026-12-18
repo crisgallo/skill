@@ -4,7 +4,7 @@
 - 🟡 Sez. 2: pagina CPA target riscritta: target consigliato dal CPA degli ultimi 30 giorni corretto per i ritardi di conversione, target per gruppo sconsigliati tranne Demand Gen dove il gruppo vince sulla campagna, budget che regge il doppio della spesa media.
 - 🔴 Sez. 7: dal 18/12/2026 i numeri degli account Google Ads si leggono dal server MCP ufficiale in sola lettura (gruppi customers, search e metadata accesi, labels, assets e criteria spenti), pannello su Chrome solo per il resto; campi *_micros da dividere per un milione, installer Python che sostituisce il python3 di sistema (Cristiano, 18/12).
 - 🟡 Sez. 7: developer token ignorato dal 09/09/2026, quattro livelli sul progetto Cloud (Test 15.000, Explorer 2.880 sugli account veri con approvazione automatica, Basic 15.000, Standard illimitato), eccezione App Conversion Tracking API (pagine ufficiali lette il 18/12).
-- 🟡 Sez. 4: Firebase 13 per iOS solo con Swift Package Manager o binari (CocoaPods fino alla 12), iOS 15 e Xcode 26.2 [DA VERIFICARE]: prima di chiedere l'aggiornamento si guarda come l'app gestisce le dipendenze (skill di Google, via Mother).
+- 🟡 Sez. 4: Firebase 13 per iOS solo con Swift Package Manager o binari, CocoaPods fino alla 12, iOS 15 e Xcode 26.2, tutto [DA VERIFICARE] sulle note di rilascio Firebase: prima di chiedere l'aggiornamento si guarda come l'app gestisce le dipendenze (via Mother).
 
 ## 17/12/2026
 - 🟡 Sez. 4: Customer Match nella Data Manager API anche con indirizzi IP (composite_data.ip_data), con il controllo di informativa e base giuridica prima del caricamento (skill ufficiale di Google, via Mother).
