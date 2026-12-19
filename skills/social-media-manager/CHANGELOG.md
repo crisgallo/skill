@@ -1,5 +1,9 @@
 # Changelog social-media-manager
 
+## 19/12/2026
+- 🔴 Sez. 5: nei testi di Cristiano un fatto di piattaforma si cita con la pagina ufficiale e non col post LinkedIn di chi ne ha parlato, che si linka solo se il testo parla di quel post; proposte un post alla volta con contesto, un sì non vale per il testo dopo (Cristiano, 18/12, feedback_commenti_un_post_alla_volta.md).
+- 🟡 Sez. 2: Premium Company Page, pagina del 18/12: aggiunta la fatturazione trimestrale a 257,97 euro (14 % di sconto), mensile e annuale invariati.
+
 ## 18/12/2026
 - 🔴 Sez. 7: dal 17/12/2026 commenti e risposte su LinkedIn, Substack e altri canali: tutti i testi insieme a Cristiano in chat, col suo via libera li pubblica la chat (prima, dal 29/11, scriveva nelle caselle e pubblicava lui) (Cristiano, 17/12, feedback_commenti_li_pubblica_cris.md).
 

@@ -1,5 +1,9 @@
 # Changelog google-ads-performance
 
+## 19/12/2026
+- 🔴 Sez. 4: pagina dei moduli per i lead riscritta: privacy policy obbligatoria, settori sensibili esclusi, formato creatività solo con spesa oltre 1.000 $ sull'account (o 15.000 $ su tutti), verifica dell'inserzionista e obiettivo «Invia modulo per i lead» (unico primario = creatività il 100 %); fino a 18 domande, 5 personalizzate, revisione fino a 2 giorni che ferma il modulo, 7 o meno consigliate; OTP via SMS solo su Search.
+- 🟡 Sez. 12: etichette IA (17140115): dicitura nel Centro annunci, overlay visibile per UE, India, Corea del Sud, Türkiye, Vietnam, California, New York e Pennsylvania, asset etichettati che possono non uscire sui dispositivi audio, etichette di Google non rimovibili, divieto di volti o voci generati di persone vere.
+
 ## 18/12/2026
 - 🟡 Sez. 2: pagina CPA target riscritta: target consigliato dal CPA degli ultimi 30 giorni corretto per i ritardi di conversione, target per gruppo sconsigliati tranne Demand Gen dove il gruppo vince sulla campagna, budget che regge il doppio della spesa media.
 - 🔴 Sez. 7: dal 18/12/2026 i numeri degli account Google Ads si leggono dal server MCP ufficiale in sola lettura (gruppi customers, search e metadata accesi, labels, assets e criteria spenti), pannello su Chrome solo per il resto; campi *_micros da dividere per un milione, installer Python che sostituisce il python3 di sistema (Cristiano, 18/12).

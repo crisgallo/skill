@@ -1,5 +1,9 @@
 # Changelog chatgpt-ads-performance
 
+## 19/12/2026
+- 🟡 Sez. 5: tabella dei minimi riletta: EUR 15, GBP 15, CHF 20, USD 25 al giorno confermati, minimo che può salire con offerte e target, minimo a parte per il budget totale di campagna, nessun impegno di spesa anticipato.
+- 🟡 Sez. 11: Bulk API: ad_group.create può scegliere target_cpc con max_bid_micros come CPC medio obiettivo, ad_group.update cambia l'importo senza cambiare la strategia, controllo in bidding_config prima dell'attivazione.
+
 ## 18/12/2026
 - 🟡 Sez. 4: promemoria OpenAI del 17/12: nella settimana del 04/01/2027 i gruppi ancora su Max Bid passano da soli a Target CPA e quelli su Max CPC a Target CPC con l'offerta massima attuale come target; per cambiarlo prima, menu a tre punti del gruppo → Edit, scegliendo Target o Intelligent bidding (ex Maximize results/Autobid); articolo 20001634 aggiornato.
 

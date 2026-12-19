@@ -5,7 +5,7 @@ description: "Regole operative verificate per lavorare da subappaltatore dentro 
 
 # Redmine e Harvest: regole operative
 
-**Ultima verifica delle fonti: 3 dicembre 2026.**
+**Ultima verifica delle fonti: 19 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -123,6 +123,7 @@ description: "Regole operative verificate per lavorare da subappaltatore dentro 
 📌 **Verificato in pratica dalle chat di progetto (sapere `harvest.md e webgriffe.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Nota senza il tempo del tecnico.** Nella nota si copia solo la descrizione del lavoro, mai le durate scritte dal tecnico («-> 1h», «2 ore», «30 min»): con le ore raddoppiate o arrotondate smentiscono la voce davanti al cliente. I refusi si correggono e la nota si rilegge prima di salvare (regola di Cristiano, 28/10/2026).
 - **Start e vista Settimana.** Sulla pagina del giorno «Start» accanto a una voce già scritta ne riavvia il timer e non crea una voce nuova. La vista Settimana funziona solo con il timer mode «Track time via duration» (non inizio e fine) e con note non obbligatorie. Il formato HH:MM (2:15) si vede solo sui timesheet; nei report e nelle fatture il tempo è decimale (gruppo editoriale, 30/06/2026).
+- 📌 **Il testo della riga di ore si fa leggere a Cristiano prima di salvarla, e dice prima cosa si è fatto (Cristiano, 18/12/2026 alle 13:31, versione del 18/12 di `feedback_ore_e_testo_project.md`: «Scrivimela qui la descrizione prima di metterla su Harvest, la voglio vedere»; «nella descrizione non ci devi mettere solo i controlli, anche che abbiamo aggiunto i parametri»).** Il sì alle ore **non vale per il testo**: la descrizione di una riga Harvest, del project dell'agenzia o del registro si mostra in chat e si salva solo dopo il suo sì sul testo. L'ordine è **prima cosa abbiamo fatto o aggiunto, poi i controlli**, nella sua voce, con i numeri. Restano le regole precedenti: quando si registrano ore sul project di un'agenzia si prepara nello stesso giro il testo da mettere nel task (16/11/2026), e il testo **si propone ogni volta**, anche se l'aggiornamento è già andato per email, perché il sì o il no lo dà lui caso per caso (25/11/2026); sul project pubblica lui (sez. 3).
 
 ---
 

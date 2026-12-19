@@ -1,5 +1,8 @@
 # Changelog redmine-harvest
 
+## 19/12/2026
+- 🔴 Sez. 8: dal 18/12/2026 il testo di una riga di ore (Harvest, project, registro) si mostra a Cristiano in chat prima di salvarla, il sì alle ore non vale per il testo; prima cosa si è fatto o aggiunto, poi i controlli (Cristiano, 18/12, feedback_ore_e_testo_project.md).
+
 ## 03/12/2026
 - 🔴 Sez. 13: patch di sicurezza Redmine 7.0.4, 6.1.7 e 6.0.13 del 02/12/2026 (quattordici falle, due critiche: lettura di file via anteprima Office e validazione immagini nell'export PDF; ore spostabili su progetti non abilitati), aggiornare subito.
 

@@ -5,7 +5,7 @@ description: "Regole operative verificate per usare Google Cloud da consulente m
 
 # Google Cloud per il consulente marketing: regole operative
 
-**Ultima verifica delle fonti: 18 dicembre 2026.**
+**Ultima verifica delle fonti: 19 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -62,6 +62,7 @@ Regola di fondo, la stessa di Google Ads e Meta: **il progetto e la fatturazione
 Fonte: [free cloud features](https://docs.cloud.google.com/free/docs/free-cloud-features), letta il 27/10/2026.
 
 - **Prova gratuita**: **300 $ di credito per 90 giorni**; **non passa da sola a pagamento**: finisce quando si fa l'upgrade a mano o quando il credito o i 90 giorni si esauriscono; a quel punto la fatturazione si disattiva, le risorse si fermano e c'è una **finestra di 30 giorni** per fare l'upgrade e recuperarle, poi vengono cancellate. Durante la prova niente GPU, Marketplace, aumenti di quota, VM Windows. Per un cliente la prova si usa per i test e si fa l'upgrade **prima** di accendere l'export GA4 in produzione.
+- 🟡 **Pagina della prova gratuita riscritta, riletta il 19/12/2026** ([free-cloud-features](https://docs.cloud.google.com/free/docs/free-cloud-features)): il credito di benvenuto è **uno per cliente**; all'iscrizione serve un metodo di pagamento valido e compare una **pre-autorizzazione fra 0 e 1 $** che non è un addebito; con l'upgrade a pagamento il credito residuo **resta spendibile ma entro i 90 giorni originali**; se invece l'account di prova si chiude, la fatturazione si disattiva e i dati sono **marcati per la cancellazione** nei 30 giorni di grazia; i crediti usati, Free Tier compreso, compaiono nel report di fatturazione nella colonna **«Altri risparmi»**: è lì che si verifica che una prova stia davvero costando zero. Il credito non vale per i modelli IA di partner offerti come servizio gestito.
 - **Free Tier (sempre gratis, per account di fatturazione, ogni mese, non si accumula)**: **BigQuery 1 TiB di query e 10 GiB di archiviazione**; **Cloud Run** 2 milioni di richieste, 360.000 GiB-secondo di memoria e 180.000 vCPU-secondo (fatturazione a richiesta), 240.000 vCPU-secondo e 450.000 GiB-secondo con fatturazione a istanza (pagina prezzi), 1 GiB di uscita dal Nord America; **Cloud Logging 50 GiB per progetto**; Cloud Storage 5 GB regionali (solo us-east1, us-west1, us-central1); Pub/Sub 10 GiB; Cloud Run functions 2 milioni di invocazioni; una VM e2-micro in tre regioni USA. **Serve comunque un account di fatturazione attivo.** Chi ha un contratto a prezzi negoziati di norma non ne ha diritto. Google può cambiare il Free Tier con **30 giorni di preavviso**.
 - **BigQuery sandbox** ([sandbox](https://docs.cloud.google.com/bigquery/docs/sandbox)): senza fatturazione, **10 GiB di archiviazione a vita** (la quota non torna cancellando), 1 TiB di query al mese, **tabelle, viste e partizioni scadono dopo 60 giorni**, niente streaming, DML e Data Transfer Service: va bene per provare, **non per l'export GA4** (l'export quotidiano non arriva nell'intraday e le tabelle sparirebbero dopo 60 giorni). Uscendo dalla sandbox si accende la fatturazione e si tolgono le scadenze di default.
 

@@ -1,5 +1,8 @@
 # Changelog google-cloud
 
+## 19/12/2026
+- 🟡 Sez. 4: pagina della prova gratuita riscritta: un credito per cliente, pre-autorizzazione fra 0 e 1 $, credito residuo spendibile dopo l'upgrade entro i 90 giorni originali, dati marcati per la cancellazione nei 30 giorni di grazia, crediti nella colonna «Altri risparmi» del report.
+
 ## 18/12/2026
 - 🔴 Sez. 11: dal 18/12/2026 gli avvisi di sicurezza che richiedono un'azione (prefisso [Act Now]) arrivano solo ai Security Essential Contacts, non in documentazione né release notes, con 21 giorni di preavviso di norma e meno in emergenza, e le esclusioni di manutenzione possono essere scavalcate: filtro e inoltro sulle mail di CloudPlatform-noreply@google.com con [Act Now], contatto di sicurezza su un gruppo monitorato con roles/advisorynotifications.viewer (email di servizio Google Cloud del 18/12).
 - 🟡 Sez. 8 e 12: approvazione Explorer per la Google Ads API arrivata in giornata su un progetto del Collettivo (17/12): gratuita, 2.880 operazioni al giorno più 15.000 verso account di test, funzioni limitate, oltre serve Basic.

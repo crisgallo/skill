@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, misurare e diagnosticare 
 
 # ChatGPT Ads: regole operative
 
-**Ultima verifica delle fonti: 18 dicembre 2026.**
+**Ultima verifica delle fonti: 19 dicembre 2026.**
 
 🔴 **Questo canale è in BETA dichiarata, e cambia più in fretta di Meta e Google.** OpenAI scrive che durante la beta cambieranno consegna, inventario, formati e modi di comprare e ottimizzare. Ogni numero qui sotto va ricontrollato prima di applicarlo, e la verifica in pannello vince sempre sulla documentazione.
 
@@ -136,6 +136,8 @@ Nell'API le offerte sono in **micros** (1 unità = `1000000`); per il CPM si div
 ## 5. Budget
 
 🔴 **Minimo giornaliero documentato per valuta** (tabella «Minimum Campaign Spend», pagina Campaigns, 20/09/2026): **EUR 15 €/giorno**, GBP 15, CHF 20, **USD 25**, PLN 65, SEK 175 (23 valute). Il developers doc dice solo «Daily minimums depend on the account currency». ⚠️ Si conferma comunque sul pannello: l'API risponde con l'importo richiesto nell'errore. https://help.openai.com/en/articles/20001210-create-campaigns-for-chatgpt-ads · https://developers.openai.com/ads/bidding-and-budgets
+
+- 🟡 **Tabella dei minimi riletta il 19/12/2026** ([Create campaigns](https://help.openai.com/en/articles/20001210-create-campaigns-for-chatgpt-ads), pagina aggiornata): **EUR 15, GBP 15, CHF 20, USD 25 al giorno** confermati, con decine di altre valute; **il minimo può salire** in base alle offerte o ai target di costo e con il **budget totale di campagna vale un minimo a parte**: se si inserisce meno del minimo dell'account il pannello mostra l'importo richiesto. Aprire un account self-serve **non richiede impegni di spesa anticipati**, si paga la consegna effettiva; l'assistenza **non dice** quanta spesa locale serve per sbloccare altri paesi (sez. 2).
 
 Due tipi di budget: **giornaliero** e **totale di campagna**. ⛔ Il passaggio da totale a giornaliero **non è reversibile**. https://help.openai.com/en/articles/20001515-budget-pacing
 
@@ -278,6 +280,7 @@ Impression, clic, spesa, CTR, CPC medio, CPM medio, conversioni, per campagna, g
 
 https://developers.openai.com/ads · https://developers.openai.com/ads/bulk-api · https://developers.openai.com/ads/conversion-optimized-campaigns · https://developers.openai.com/ads/location-targeting · https://developers.openai.com/ads/platform-targeting · https://developers.openai.com/ads/custom-audiences · https://developers.openai.com/ads/api-reference/insights
 - 🟡 **Sponsored Business Agent Insights** ([api-reference/insights](https://developers.openai.com/ads/api-reference/insights), pagina riletta il 25/11/2026): `GET /v1/ad_account/agent_insights` restituisce l'ultimo report dell'agente sponsorizzato pubblicato sull'account (basta una chiave Advertiser in sola lettura), con `window_days` 1, 7, 14 o 30, date UTC, un solo report senza paginazione, niente date personalizzate né filtri per campagna. Campi: conversazioni osservate, turni utente e media per conversazione, **visite di ritorno** (un messaggio dopo più di 30 minuti dal precedente nella stessa conversazione), copertura delle ore di ingestione (`complete` o `incomplete`); `capture_coverage` è sempre `partial_observed_conversations`, cioè anche con copertura completa si vedono solo le conversazioni catturate. Niente testi dei messaggi. Per le performance attribuite alle inserzioni si usano gli endpoint di reporting delle campagne, non questo. Errori: 400 parametro, 403 permessi, **404 nessun agente pubblicato**, 503 report temporaneamente non disponibile. In Italia gli Sponsored Agents restano in alpha (sez. 1): l'endpoint serve solo a chi ce l'ha. 🟡 La pagina [Insights queries](https://developers.openai.com/ads/api-reference/insights) è stata riscritta (riletta il 05/12/2026): l'endpoint fissa l'ambito (account, campagna, gruppo, inserzione, conversioni, agente), `aggregation_level` decide cosa rappresenta ogni riga dentro quell'ambito e `time_granularity` il secchio temporale, con `none` per i totali della finestra; gli schemi di richiesta e risposta stanno nel riferimento generato, non più nella guida.
+- 🟡 **Bulk API e Target CPC** ([bulk-api](https://developers.openai.com/ads/bulk-api), aggiornata e letta il 19/12/2026): sugli account self-serve idonei `ad_group.create` può scegliere `target_cpc` usando `max_bid_micros` come **obiettivo di CPC medio**; prima dell'attivazione si rilegge il gruppo con il `resource_id` del risultato e si controlla strategia e importo in `bidding_config`; `ad_group.update` con `max_bid_micros` **cambia l'importo di Max CPC o Target CPC senza cambiare la strategia**. Lo stesso campo vale due cose diverse a seconda della strategia: nei fogli di caricamento in blocco si scrive a quale delle due si riferisce.
 
 ## 12. Quello che NON c'è
 

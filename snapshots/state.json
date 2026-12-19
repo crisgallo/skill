@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-18",
+  "ultima_lettura": "2026-12-19",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -730,6 +730,22 @@
    "feedback_nome_prodotto_non_si_tocca.md": {
     "modificato": "2026-12-16",
     "esito": "17/12: regola LOCALE dello stesso progetto (i nomi dei prodotti non si cambiano né si propongono; via la frase con la promessa dal titolo della scheda), non per le skill del repo"
+   },
+   "feedback_ore_e_testo_project.md": {
+    "modificato": "2026-12-18",
+    "esito": "19/12: regola di Cristiano del 18/12 (testo della riga di ore mostrato prima di salvarla, prima cosa fatto poi controlli): integrata in redmine-harvest sez. 8"
+   },
+   "feedback_commenti_un_post_alla_volta.md": {
+    "modificato": "2026-12-18",
+    "esito": "19/12: regola di Cristiano del 18/12 sulle fonti ufficiali nei suoi testi e sul portare i commenti un post alla volta: integrata in social-media-manager sez. 5"
+   },
+   "feedback_voce_tono_mother.md": {
+    "modificato": "2026-12-18",
+    "esito": "19/12: tono di Mother in chiamata vocale, regola di processo della regia, non per le skill del repo"
+   },
+   "feedback_coda_a_voce.md": {
+    "modificato": "2026-12-18",
+    "esito": "19/12: coda detta a voce in chiamata, regola di processo della regia, non per le skill del repo"
    }
   }
  },
@@ -982,7 +998,8 @@
     "🟡 Sez. 5: pagina delle sessioni cloud riletta il 17/12: un computer si collega a una sessione cloud su Pro, Max, Ultra e Team fuori dai progetti (Claude Desktop 5.11492.5 su macOS e Linux, 19.28495.0 su Windows x64 in distribuzione graduale; su Team l'Owner accende Remote Control e Remote tool calling), interruttore «Let cloud sessions use this computer» in Impostazioni > Code > Remote Control, in modalità auto comandi e modifiche senza conferma (regole deny in ~/.claude/settings.json, sandbox su macOS e Linux, niente sandbox su Windows); sessione ripresa nella modalità di permesso in cui era.",
     "🟡 Sez. 6: connettori personalizzati: il server MCP deve essere raggiungibile da internet dagli IP di Anthropic (lista da mettere in allowlist sul firewall), altrimenti serve un MCP tunnel, solo Enterprise tramite l'account team e non per le organizzazioni HIPAA (pagina riletta il 17/12).",
     "🟡 Sez. 2: pacchetti di utilizzo scontati fino a 2.000 $ al mese su Pro, Max e Ultra e 3.000 $ sui Team, oltre senza sconto; saldo valido su Claude, Code, Cowork e prodotti di terzi (pagina del 18/12).",
-    "🟡 Sez. 7: pagina Cowork: sul Team Cowork e plugin Slack inclusi nei posti Standard e Premium; ordine di lavoro plugin, browser, schermo."
+    "🟡 Sez. 7: pagina Cowork: sul Team Cowork e plugin Slack inclusi nei posti Standard e Premium; ordine di lavoro plugin, browser, schermo.",
+    "🟡 Sez. 1: pagina prezzi API riorganizzata: colonne della cache (scrittura 5 minuti 1,25×, 1 ora 2×, lettura 0,025-0,1×), residenza dei dati 1,1× con inference_geo, Fable 5.1 e Mythos 5.1 a 10/50; prezzi base invariati."
    ]
   },
   "google-merchant-center": {
@@ -1012,7 +1029,10 @@
    "livello": "minore",
    "voci": [
     "🟡 Sez. 11: changelog API del 14/12: record associati di fino a 50 record sorgente in una chiamata (identifier_type e identifier ripetuto, errori elencati per identificatore, limit 1-100); SDK Node 6.3.0, PHP 6.1.0, Python 5.2.0 e Rust 1.1.0 con brand kit, HTML in drag-and-drop e wishlist.",
-    "🟡 Sez. 11: changelog API del 16/12: chiavi API dei sotto-account gestite dal master (lista, creazione, lettura, modifica, cancellazione; il valore intero della chiave si legge solo alla creazione); ruoli personalizzati assegnabili via API ai sotto-account Enterprise con role_id."
+    "🟡 Sez. 11: changelog API del 16/12: chiavi API dei sotto-account gestite dal master (lista, creazione, lettura, modifica, cancellazione; il valore intero della chiave si legge solo alla creazione); ruoli personalizzati assegnabili via API ai sotto-account Enterprise con role_id.",
+    "🟡 Sez. 1: articolo degli add-on riscritto: crediti email prepagati da 5.000 a 1 milione senza scadenza e anche senza piano (persi tornando al Free), crediti SMS su tutti i piani e WhatsApp solo Professional ed Enterprise, iscritti push aggiuntivi su Professional, add-on non rimborsabili.",
+    "🟡 Sez. 5: plugin WooCommerce documentato alla 4.0.64, testato fino a WordPress 6.8.3, opzione «Import contacts as subscribed» (articolo riletto il 19/12).",
+    "🟡 Sez. 11: changelog del 17/12: nessuna quota di archiviazione per la libreria dei contenuti (i 2 e 5 GB non erano applicati), endpoint degli avvisi di prodotto, API dei segmenti con definizione tipizzata; ruoli personalizzati via API datati 09/12."
    ]
   },
   "google-cloud": {
@@ -1023,7 +1043,8 @@
     "🟡 Sez. 3: pagina budget riscritta il 14/12: budget gestibili anche con i soli permessi di progetto (resourcemanager.projects.get, billing.resourceCosts.get, billing.resourcebudgets.read e write) un progetto alla volta, ruolo Project Billing Costs Manager in anteprima per più progetti, «Visualizza report» con i filtri del budget già applicati.",
     "🟡 Sez. 3: pagina billing-access riscritta con la tabella dei ruoli predefiniti (Billing Account Creator, Administrator, User, Viewer, Costs Manager, Project Billing Costs Manager limitato ai progetti con accesso ai costi, Project Billing Manager) e gli scenari tipo, compreso quello dell'agenzia di sviluppo.",
     "🔴 Sez. 11: dal 18/12/2026 gli avvisi di sicurezza che richiedono un'azione (prefisso [Act Now]) arrivano solo ai Security Essential Contacts, non in documentazione né release notes, con 21 giorni di preavviso di norma e meno in emergenza, e le esclusioni di manutenzione possono essere scavalcate: filtro e inoltro sulle mail di CloudPlatform-noreply@google.com con [Act Now], contatto di sicurezza su un gruppo monitorato con roles/advisorynotifications.viewer (email di servizio Google Cloud del 18/12).",
-    "🟡 Sez. 8 e 12: approvazione Explorer per la Google Ads API arrivata in giornata su un progetto del Collettivo (17/12): gratuita, 2.880 operazioni al giorno più 15.000 verso account di test, funzioni limitate, oltre serve Basic."
+    "🟡 Sez. 8 e 12: approvazione Explorer per la Google Ads API arrivata in giornata su un progetto del Collettivo (17/12): gratuita, 2.880 operazioni al giorno più 15.000 verso account di test, funzioni limitate, oltre serve Basic.",
+    "🟡 Sez. 4: pagina della prova gratuita riscritta: un credito per cliente, pre-autorizzazione fra 0 e 1 $, credito residuo spendibile dopo l'upgrade entro i 90 giorni originali, dati marcati per la cancellazione nei 30 giorni di grazia, crediti nella colonna «Altri risparmi» del report."
    ]
   },
   "chatgpt-ads-performance": {
@@ -1034,7 +1055,9 @@
     "🔴 Sez. 2: i tre nomi dell'account (Account Name, Brand Name, Legal Name) in Settings > General: cambiare il Brand Name mette in pausa gli annunci fino alla nuova revisione del brand, cambiare il Legal Name riavvia la revisione aziendale; per rinominare solo l'account si spunta «Use a different brand name or legal business name» (pagine account setup e troubleshooting aggiornate il 15/12).",
     "🟡 Sez. 9: lista ufficiale dei controlli quando i numeri non tornano (impressioni basse o irregolari, budget non speso, clic senza lead, totali diversi fra report, pixel e CAPI con lo stesso event ID, più clic che sessioni) e assistenza a ads-support@openai.com che non garantisce spesa, impression, clic o lead.",
     "🟡 Sez. 1: email OpenAI del 17/12 agli inserzionisti: in ChatGPT Business Hub la sezione Insights mostra quando ChatGPT linka il sito, mostra l'attività nei risultati shopping o cita una sede; Agent Builder per il Business Agent se idonei; collegamento dell'account Ads Manager al Business Hub per legare profilo e campagne.",
-    "🟡 Sez. 4: promemoria OpenAI del 17/12: nella settimana del 04/01/2027 i gruppi ancora su Max Bid passano da soli a Target CPA e quelli su Max CPC a Target CPC con l'offerta massima attuale come target; per cambiarlo prima, menu a tre punti del gruppo → Edit, scegliendo Target o Intelligent bidding (ex Maximize results/Autobid); articolo 20001634 aggiornato."
+    "🟡 Sez. 4: promemoria OpenAI del 17/12: nella settimana del 04/01/2027 i gruppi ancora su Max Bid passano da soli a Target CPA e quelli su Max CPC a Target CPC con l'offerta massima attuale come target; per cambiarlo prima, menu a tre punti del gruppo → Edit, scegliendo Target o Intelligent bidding (ex Maximize results/Autobid); articolo 20001634 aggiornato.",
+    "🟡 Sez. 5: tabella dei minimi riletta: EUR 15, GBP 15, CHF 20, USD 25 al giorno confermati, minimo che può salire con offerte e target, minimo a parte per il budget totale di campagna, nessun impegno di spesa anticipato.",
+    "🟡 Sez. 11: Bulk API: ad_group.create può scegliere target_cpc con max_bid_micros come CPC medio obiettivo, ad_group.update cambia l'importo senza cambiare la strategia, controllo in bidding_config prima dell'attivazione."
    ]
   },
   "corsa-allenamento-salute": {
@@ -1060,7 +1083,9 @@
     "🟡 Sez. 2: pagina CPA target riscritta: target consigliato dal CPA degli ultimi 30 giorni corretto per i ritardi di conversione, target per gruppo sconsigliati tranne Demand Gen dove il gruppo vince sulla campagna, budget che regge il doppio della spesa media.",
     "🔴 Sez. 7: dal 18/12/2026 i numeri degli account Google Ads si leggono dal server MCP ufficiale in sola lettura (gruppi customers, search e metadata accesi, labels, assets e criteria spenti), pannello su Chrome solo per il resto; campi *_micros da dividere per un milione, installer Python che sostituisce il python3 di sistema (Cristiano, 18/12).",
     "🟡 Sez. 7: developer token ignorato dal 09/09/2026, quattro livelli sul progetto Cloud (Test 15.000, Explorer 2.880 sugli account veri con approvazione automatica, Basic 15.000, Standard illimitato), eccezione App Conversion Tracking API (pagine ufficiali lette il 18/12).",
-    "🟡 Sez. 4: Firebase 13 per iOS solo con Swift Package Manager o binari, CocoaPods fino alla 12, iOS 15 e Xcode 26.2, tutto [DA VERIFICARE] sulle note di rilascio Firebase: prima di chiedere l'aggiornamento si guarda come l'app gestisce le dipendenze (via Mother)."
+    "🟡 Sez. 4: Firebase 13 per iOS solo con Swift Package Manager o binari, CocoaPods fino alla 12, iOS 15 e Xcode 26.2, tutto [DA VERIFICARE] sulle note di rilascio Firebase: prima di chiedere l'aggiornamento si guarda come l'app gestisce le dipendenze (via Mother).",
+    "🔴 Sez. 4: pagina dei moduli per i lead riscritta: privacy policy obbligatoria, settori sensibili esclusi, formato creatività solo con spesa oltre 1.000 $ sull'account (o 15.000 $ su tutti), verifica dell'inserzionista e obiettivo «Invia modulo per i lead» (unico primario = creatività il 100 %); fino a 18 domande, 5 personalizzate, revisione fino a 2 giorni che ferma il modulo, 7 o meno consigliate; OTP via SMS solo su Search.",
+    "🟡 Sez. 12: etichette IA (17140115): dicitura nel Centro annunci, overlay visibile per UE, India, Corea del Sud, Türkiye, Vietnam, California, New York e Pennsylvania, asset etichettati che possono non uscire sui dispositivi audio, etichette di Google non rimovibili, divieto di volti o voci generati di persone vere."
    ]
   },
   "linkedin-ads": {
@@ -1089,7 +1114,16 @@
    "dal": "2026-12-18",
    "livello": "sostanziale",
    "voci": [
-    "🔴 Sez. 7: dal 17/12/2026 commenti e risposte su LinkedIn, Substack e altri canali: tutti i testi insieme a Cristiano in chat, col suo via libera li pubblica la chat (prima, dal 29/11, scriveva nelle caselle e pubblicava lui) (Cristiano, 17/12, feedback_commenti_li_pubblica_cris.md)."
+    "🔴 Sez. 7: dal 17/12/2026 commenti e risposte su LinkedIn, Substack e altri canali: tutti i testi insieme a Cristiano in chat, col suo via libera li pubblica la chat (prima, dal 29/11, scriveva nelle caselle e pubblicava lui) (Cristiano, 17/12, feedback_commenti_li_pubblica_cris.md).",
+    "🔴 Sez. 5: nei testi di Cristiano un fatto di piattaforma si cita con la pagina ufficiale e non col post LinkedIn di chi ne ha parlato, che si linka solo se il testo parla di quel post; proposte un post alla volta con contesto, un sì non vale per il testo dopo (Cristiano, 18/12, feedback_commenti_un_post_alla_volta.md).",
+    "🟡 Sez. 2: Premium Company Page, pagina del 18/12: aggiunta la fatturazione trimestrale a 257,97 euro (14 % di sconto), mensile e annuale invariati."
+   ]
+  },
+  "redmine-harvest": {
+   "dal": "2026-12-19",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Sez. 8: dal 18/12/2026 il testo di una riga di ore (Harvest, project, registro) si mostra a Cristiano in chat prima di salvarla, il sì alle ore non vale per il testo; prima cosa si è fatto o aggiunto, poi i controlli (Cristiano, 18/12, feedback_ore_e_testo_project.md)."
    ]
   }
  },
@@ -1127,7 +1161,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-18",
+  "ultima_lettura": "2026-12-19",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1797,6 +1831,26 @@
     "esito": "avviso di sicurezza per un accesso concesso a un app di Cristiano, fuori perimetro"
    },
    "giro-2026-12-18-substack": {
+    "data": "2026-12-18",
+    "mittente": "substack.com",
+    "esito": "due newsletter personali, fuori perimetro"
+   },
+   "giro-2026-12-19-ebay": {
+    "data": "2026-12-18",
+    "mittente": "ebay@ebay.com",
+    "esito": "quattro notifiche sulle vendite personali di Cristiano su eBay (proposte e inserzione), fuori perimetro"
+   },
+   "1a288325d951db61": {
+    "data": "2026-12-18",
+    "mittente": "drive-shares-dm-noreply@google.com",
+    "esito": "cartella Drive condivisa da un agenzia, fuori perimetro"
+   },
+   "1a28859afa2db8a2": {
+    "data": "2026-12-18",
+    "mittente": "CloudPlatform-noreply@google.com",
+    "esito": "copia dell avviso [Act Now] del 18/12 ricevuta anche sull indirizzo personale, già integrata"
+   },
+   "giro-2026-12-19-substack": {
     "data": "2026-12-18",
     "mittente": "substack.com",
     "esito": "due newsletter personali, fuori perimetro"

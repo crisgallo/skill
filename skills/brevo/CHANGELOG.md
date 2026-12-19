@@ -1,5 +1,10 @@
 # Changelog brevo
 
+## 19/12/2026
+- 🟡 Sez. 1: articolo degli add-on riscritto: crediti email prepagati da 5.000 a 1 milione senza scadenza e anche senza piano (persi tornando al Free), crediti SMS su tutti i piani e WhatsApp solo Professional ed Enterprise, iscritti push aggiuntivi su Professional, add-on non rimborsabili.
+- 🟡 Sez. 5: plugin WooCommerce documentato alla 4.0.64, testato fino a WordPress 6.8.3, opzione «Import contacts as subscribed» (articolo riletto il 19/12).
+- 🟡 Sez. 11: changelog del 17/12: nessuna quota di archiviazione per la libreria dei contenuti (i 2 e 5 GB non erano applicati), endpoint degli avvisi di prodotto, API dei segmenti con definizione tipizzata; ruoli personalizzati via API datati 09/12.
+
 ## 17/12/2026
 - 🟡 Sez. 11: changelog API del 16/12: chiavi API dei sotto-account gestite dal master (lista, creazione, lettura, modifica, cancellazione; il valore intero della chiave si legge solo alla creazione); ruoli personalizzati assegnabili via API ai sotto-account Enterprise con role_id.
 

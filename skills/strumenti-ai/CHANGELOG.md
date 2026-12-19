@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 19/12/2026
+- 🟡 Sez. 1: pagina prezzi API riorganizzata: colonne della cache (scrittura 5 minuti 1,25×, 1 ora 2×, lettura 0,025-0,1×), residenza dei dati 1,1× con inference_geo, Fable 5.1 e Mythos 5.1 a 10/50; prezzi base invariati.
+
 ## 18/12/2026
 - 🟡 Sez. 2: pacchetti di utilizzo scontati fino a 2.000 $ al mese su Pro, Max e Ultra e 3.000 $ sui Team, oltre senza sconto; saldo valido su Claude, Code, Cowork e prodotti di terzi (pagina del 18/12).
 - 🟡 Sez. 7: pagina Cowork: sul Team Cowork e plugin Slack inclusi nei posti Standard e Premium; ordine di lavoro plugin, browser, schermo.
