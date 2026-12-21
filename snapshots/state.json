@@ -928,17 +928,6 @@
     "26/11 🟡 sez. 13: versionamento API con header Api-Revision"
    ]
   },
-  "meta-ads-performance": {
-   "dal": "2026-11-24",
-   "livello": "sostanziale",
-   "voci": [
-    "24/11 🟡 sez. 3: attribuzione incrementale come campo is_incremental_attribution_enabled del gruppo di inserzioni nella Marketing API; è un modello, non un test con controllo",
-    "03/12 🟡 sez. 6, 7 e 10: saperi via Mother: campagna follower verso il profilo Instagram solo con obiettivo Traffico, un solo formato per inserzione con destinazione profilo, cambiare obiettivo a una bozza azzera tutto, Ritocchi di video spenti al cambio del video",
-    "🟡 Sez. 7: «Completato» con interruttore acceso non è spenta, si spegne l'interruttore e si rilegge lo stato (sapere via Mother, 12/12)",
-    "🔴 Sez. 7: dal 18/12/2026 i numeri degli account Meta si leggono dal connettore Meta Ads di claude.ai e le campagne di gennaio 2027 si montano da lì, Chrome solo per il resto; il connettore scrive solo col sì di Cristiano su quella cosa; un account visibile può non essere lavorabile (Cristiano, 18/12).",
-    "🔴 Sez. 5: l'età «Sconosciuta» non si esclude mai dal pubblico, su nessuna piattaforma; si lavora sulle fasce estreme (Cristiano, 19/12, feedback_eta_sconosciuta_sempre_inclusa.md)."
-   ]
-  },
   "ebay-venditore": {
    "dal": "2026-11-25",
    "livello": "minore",
@@ -995,44 +984,6 @@
     "🟡 Sez. 12: pagina Google Ads 14218557 riscritta: tabella diagnostica di Tag Assistant (default troppo tardi, CMP che non manda l'update, tag bloccato dalla CMP), stato del consenso in Google Ads dopo 48 ore e fino a 2 settimane, badge in GA4 dopo 24-48 ore, banner di errore nella pagina Stream di dati."
    ]
   },
-  "strumenti-ai": {
-   "dal": "2026-12-14",
-   "livello": "sostanziale",
-   "voci": [
-    "🔴 Sez. 7: dal 24/11/2026 un artefatto si installa come app per Mac e Windows dal menu Condividi («Install as app», beta su tutti i piani): account Claude senza chiave API, connettori, aggiornamento automatico, richieste contate nei limiti del piano, tre livelli di permesso richiesti di nuovo a ogni modifica, accesso completo solo ad app proprie o dell'organizzazione, Docs/Slides/Sheets esclusi, Team acceso di base, Enterprise dal proprietario (post Anthropic del 24/11, via Mother).",
-    "🟡 Sez. 3: registrazione di una skill (Pro, Max, Ultra e Team, solo Cowork su Mac: «+» → «Record a skill» o elenco skill → «Add» → «Record your screen», permessi Accessibilità e Registrazione schermo, Claude propone la skill da rivedere) e download di una skill caricata («...» → Download; le skill personali non migrano in un'organizzazione Team o Enterprise); elenco in tre sezioni su Team ed Enterprise (pagine del centro assistenza lette il 15/12).",
-    "🟡 Sez. 4: Claude Code 2.1.347: /eval-builder in beta sui piani a pagamento per provare /code-review sulle PR passate, in modalità auto il prompt per permettere un'azione bloccata (ctrl+x y sempre, ctrl+x o una volta), rifiuto di rm sulla home, le regole Bash allow non coprono più i comandi lanciati da xargs, attesa prima risposta 5 minuti su gateway e Bedrock/Vertex/Foundry.",
-    "🟡 Sez. 7: dal 14/12/2026 widget personali per iPhone, iPad e Android dall'app Claude (beta su Pro, Max e Ultra: una sola app collegata per widget, aggiornamento ogni 15-60 minuti anche ad app chiusa, pausa dopo 7 giorni senza aprire l'app, richieste contate nei limiti) e model router «Auto» in beta per Enterprise (Haiku, Sonnet o Opus 5.5 scelti dal primo messaggio).",
-    "🟡 Sez. 4: pagine memory, skills e costs di Claude Code rilette il 16/12: con CLAUDE_CONFIG_DIR i file in ~/.claude smettono di caricarsi dalla 2.1.347 (si aggiunge @~/.claude/CLAUDE.md e un symlink alle rules), percorsi import con barre dritte su Windows, skill sincronizzate omonime richiamate come /anthropic-skills:nome e approvate con Skill(anthropic-skills *), rimozione sincronizzata entro 10 minuti, /usage-credits e /rate-limit-options, «s» nel picker /model per la sola sessione.",
-    "🟡 Sez. 5: pagina delle sessioni cloud riletta il 17/12: un computer si collega a una sessione cloud su Pro, Max, Ultra e Team fuori dai progetti (Claude Desktop 5.11492.5 su macOS e Linux, 19.28495.0 su Windows x64 in distribuzione graduale; su Team l'Owner accende Remote Control e Remote tool calling), interruttore «Let cloud sessions use this computer» in Impostazioni > Code > Remote Control, in modalità auto comandi e modifiche senza conferma (regole deny in ~/.claude/settings.json, sandbox su macOS e Linux, niente sandbox su Windows); sessione ripresa nella modalità di permesso in cui era.",
-    "🟡 Sez. 6: connettori personalizzati: il server MCP deve essere raggiungibile da internet dagli IP di Anthropic (lista da mettere in allowlist sul firewall), altrimenti serve un MCP tunnel, solo Enterprise tramite l'account team e non per le organizzazioni HIPAA (pagina riletta il 17/12).",
-    "🟡 Sez. 2: pacchetti di utilizzo scontati fino a 2.000 $ al mese su Pro, Max e Ultra e 3.000 $ sui Team, oltre senza sconto; saldo valido su Claude, Code, Cowork e prodotti di terzi (pagina del 18/12).",
-    "🟡 Sez. 7: pagina Cowork: sul Team Cowork e plugin Slack inclusi nei posti Standard e Premium; ordine di lavoro plugin, browser, schermo.",
-    "🟡 Sez. 1: pagina prezzi API riorganizzata: colonne della cache (scrittura 5 minuti 1,25×, 1 ora 2×, lettura 0,025-0,1×), residenza dei dati 1,1× con inference_geo, Fable 5.1 e Mythos 5.1 a 10/50; prezzi base invariati."
-   ]
-  },
-  "google-merchant-center": {
-   "dal": "2026-12-15",
-   "livello": "sostanziale",
-   "voci": [
-    "🔴 Sez. 5 e 15: dal 14/01/2027 Google accende da solo i miglioramenti automatici dell'immagine (email del 14/12 e pagina 9242973): interruttore in Prodotti → Automazioni, immagini non migliorabili da sostituire a mano entro il 31/01/2027, Product Studio come alternativa gratuita.",
-    "🔴 Sez. 5: pagina image_link aggiornata: gli utenti possono scaricare il file originale delle immagini prodotto con i metadati incorporati (EXIF, dispositivo, autore, provenienza IA C2PA/IPTC), anche delle immagini già caricate; i metadati di provenienza IA non si tolgono, gli altri si puliscono prima del caricamento.",
-    "🟡 Sez. 10: ricorso in blocco dalla scheda Richiede attenzione (Visualizza correzione → «non sono d'accordo per tutti i prodotti» → Richiedi revisione) o dal dettaglio prodotto; un ricorso in blocco bocciato può limitare i ricorsi successivi, non sempre disponibile con piattaforme terze (pagina 12077694).",
-    "🟡 Sez. 4: Google for WooCommerce iscrive al CSS di Google nel SEE, un secondo feed crea doppioni, la sincronizzazione spedizioni sostituisce quelle di Merchant Center (documentazione del 18/12).",
-    "🟡 Sez. 10: landing non raggiungibile (Couldn't connect / HTTP 5xx, hostname non risolvibile): lista dei prodotti colpiti, ricontrollo dal dettaglio prodotto in Richiede attenzione, fino a 6 ore (pagina 12158123)."
-   ]
-  },
-  "wordpress-woocommerce": {
-   "dal": "2026-12-15",
-   "livello": "sostanziale",
-   "voci": [
-    "🟡 Sez. 10: WordPress Agent a crediti IA mensili (Personal 10.000, Premium 30.000, Business e Commerce 100.000; ricarica 100.000 a 10 $; a zero l'Agente si ferma), email del 14/12 e pagina AI credits dell'11/12.",
-    "🔴 Sez. 1: requisiti server WooCommerce cambiati di nuovo il 18/12: WordPress richiesta 7.1 (era 7.0 dal 13/12, 6.9 prima); PHP e database invariati.",
-    "🔴 Sez. 2: WooCommerce 11.4 uscita il 17/12/2026, si installa direttamente la 11.4.1 (regressione nella modifica ordini corretta); aggiornamento del database dalla 11.3.x; copertura MCP allargata e AI tools, agentic commerce via UCP con interruttore acceso sui negozi nuovi e checklist di prontezza, filtri a tendina, MPN nativo, checkout senza pagamento preselezionato; non è una patch di sicurezza.",
-    "🟡 Sez. 8: documentazione Google for WooCommerce riscritta: WooCommerce 11.1+, CSS obbligatorio nel SEE (default quello di Google), un solo feed, account Google Ads da rivendicare entro 20 giorni, tre opzioni se l'URL è già rivendicato, sincronizzazione spedizioni che sostituisce quelle di Merchant Center.",
-    "🟡 Sez. 9: con HPOS Salute del sito controlla la dimensione della tabella dei metadati ordini (passata, insolitamente grande, non verificabile): stime nel brief, niente cancellazioni."
-   ]
-  },
   "brevo": {
    "dal": "2026-12-15",
    "livello": "minore",
@@ -1044,58 +995,11 @@
     "🟡 Sez. 11: changelog del 17/12: nessuna quota di archiviazione per la libreria dei contenuti (i 2 e 5 GB non erano applicati), endpoint degli avvisi di prodotto, API dei segmenti con definizione tipizzata; ruoli personalizzati via API datati 09/12."
    ]
   },
-  "google-cloud": {
-   "dal": "2026-12-15",
-   "livello": "sostanziale",
-   "voci": [
-    "🔴 Sez. 8: pagina Google Ads API access levels aggiornata il 14/12: per il livello Basic serve la verifica del brand OAuth (Google Auth Platform → Branding, Verification Center), il modulo tiene l'avviso anche a verifica fatta, l'upgrade può scattare da solo all'invio, il livello vale per progetto Cloud e l'esito arriva per email all'account che ha fatto domanda; ReachPlanService con allowlist a parte.",
-    "🟡 Sez. 3: pagina budget riscritta il 14/12: budget gestibili anche con i soli permessi di progetto (resourcemanager.projects.get, billing.resourceCosts.get, billing.resourcebudgets.read e write) un progetto alla volta, ruolo Project Billing Costs Manager in anteprima per più progetti, «Visualizza report» con i filtri del budget già applicati.",
-    "🟡 Sez. 3: pagina billing-access riscritta con la tabella dei ruoli predefiniti (Billing Account Creator, Administrator, User, Viewer, Costs Manager, Project Billing Costs Manager limitato ai progetti con accesso ai costi, Project Billing Manager) e gli scenari tipo, compreso quello dell'agenzia di sviluppo.",
-    "🔴 Sez. 11: dal 18/12/2026 gli avvisi di sicurezza che richiedono un'azione (prefisso [Act Now]) arrivano solo ai Security Essential Contacts, non in documentazione né release notes, con 21 giorni di preavviso di norma e meno in emergenza, e le esclusioni di manutenzione possono essere scavalcate: filtro e inoltro sulle mail di CloudPlatform-noreply@google.com con [Act Now], contatto di sicurezza su un gruppo monitorato con roles/advisorynotifications.viewer (email di servizio Google Cloud del 18/12).",
-    "🟡 Sez. 8 e 12: approvazione Explorer per la Google Ads API arrivata in giornata su un progetto del Collettivo (17/12): gratuita, 2.880 operazioni al giorno più 15.000 verso account di test, funzioni limitate, oltre serve Basic.",
-    "🟡 Sez. 4: pagina della prova gratuita riscritta: un credito per cliente, pre-autorizzazione fra 0 e 1 $, credito residuo spendibile dopo l'upgrade entro i 90 giorni originali, dati marcati per la cancellazione nei 30 giorni di grazia, crediti nella colonna «Altri risparmi» del report."
-   ]
-  },
-  "chatgpt-ads-performance": {
-   "dal": "2026-12-15",
-   "livello": "sostanziale",
-   "voci": [
-    "🔴 Sez. pixel: comando di consenso del Measurement Pixel (oaiq(\"consent\", false) prima di init, true dopo il consenso; default true, eventi negati non recuperati) e sorgenti CSP, pagina del pixel aggiornata e letta il 15/12.",
-    "🔴 Sez. 2: i tre nomi dell'account (Account Name, Brand Name, Legal Name) in Settings > General: cambiare il Brand Name mette in pausa gli annunci fino alla nuova revisione del brand, cambiare il Legal Name riavvia la revisione aziendale; per rinominare solo l'account si spunta «Use a different brand name or legal business name» (pagine account setup e troubleshooting aggiornate il 15/12).",
-    "🟡 Sez. 9: lista ufficiale dei controlli quando i numeri non tornano (impressioni basse o irregolari, budget non speso, clic senza lead, totali diversi fra report, pixel e CAPI con lo stesso event ID, più clic che sessioni) e assistenza a ads-support@openai.com che non garantisce spesa, impression, clic o lead.",
-    "🟡 Sez. 1: email OpenAI del 17/12 agli inserzionisti: in ChatGPT Business Hub la sezione Insights mostra quando ChatGPT linka il sito, mostra l'attività nei risultati shopping o cita una sede; Agent Builder per il Business Agent se idonei; collegamento dell'account Ads Manager al Business Hub per legare profilo e campagne.",
-    "🟡 Sez. 4: promemoria OpenAI del 17/12: nella settimana del 04/01/2027 i gruppi ancora su Max Bid passano da soli a Target CPA e quelli su Max CPC a Target CPC con l'offerta massima attuale come target; per cambiarlo prima, menu a tre punti del gruppo → Edit, scegliendo Target o Intelligent bidding (ex Maximize results/Autobid); articolo 20001634 aggiornato.",
-    "🟡 Sez. 5: tabella dei minimi riletta: EUR 15, GBP 15, CHF 20, USD 25 al giorno confermati, minimo che può salire con offerte e target, minimo a parte per il budget totale di campagna, nessun impegno di spesa anticipato.",
-    "🟡 Sez. 11: Bulk API: ad_group.create può scegliere target_cpc con max_bid_micros come CPC medio obiettivo, ad_group.update cambia l'importo senza cambiare la strategia, controllo in bidding_config prima dell'attivazione."
-   ]
-  },
   "corsa-allenamento-salute": {
    "dal": "2026-12-15",
    "livello": "minore",
    "voci": [
     "🟡 Sez. 8: su iPhone con Apple Intelligence e iOS 27.3 il Cardio fitness si stima anche con lo Step Test dalla scheda Longevità (fotocamera più fascia o Apple Watch con watchOS 27.2), valori che possono differire da quelli degli allenamenti, solo maggiorenni (pagina Apple 108790 del 14/12/2026)."
-   ]
-  },
-  "google-ads-performance": {
-   "dal": "2026-12-15",
-   "livello": "sostanziale",
-   "voci": [
-    "🔴 Sez. 6: Demand Gen, caso del 14/12 via Mother: ottimizzazioni automatiche degli asset da spegnere al montaggio (Google pubblicherebbe materiali non approvati), pubblico di retargeting del sito che può risultare non idoneo, possibile verifica dell'identità di chi lavora.",
-    "🟡 Sez. 4: Data Manager API dalle skill ufficiali di Google (destinazioni Google Ads, Analytics e Floodlight; fast fail sull'intera richiesta; validate_only; field_warnings; stato da 30 minuti a 24 ore; 429 giornaliero fino alla mezzanotte del Pacifico).",
-    "🟡 Sez. 7: server MCP ufficiale di Google Ads (search GAQL, list_accessible_customers, get_resource_metadata, sola lettura; serve un progetto Cloud con livello Explorer, Basic o Standard per gli account veri).",
-    "🔴 Sez. 7: la Google Ads API non blocca più l'intero account per la dichiarazione annunci politici UE mancante (pagina EU PAR riscritta): validazione per campagna, campagne non dichiarate continuano a servire, quelle dichiarate non servono nell'UE.",
-    "🟡 Sez. 6: pagina Demand Gen 13695777: credito pilota applicato in automatico agli account idonei (uno per inserzionista, solo spesa Demand Gen, scade 60 giorni dopo l'applicazione, saldo nella scheda Promozioni) e prefill assistito dall'IA da una Performance Max esistente.",
-    "🟡 Sez. 9: negli annunci adattabili Google può usare un callout, il nome del sito o l'URL del dominio come titolo, o spostare un titolo all'inizio della descrizione; si evita fissando i titoli alle posizioni 1, 2 e 3 (pagina 7684791 aggiornata).",
-    "🟡 Sez. 13: Google può mettere in pausa l'account per «saldo non corrisposto o dubbi sul pagamento» mentre verifica la fatturazione (attività di verifica del metodo di pagamento in Amministrazione > Norme > Account); ticket all'assistenza risolto in un giorno, l'avviso residuo si chiude con «Ignora» (caso del 15/12/2026).",
-    "🟡 Sez. 4: Customer Match nella Data Manager API anche con indirizzi IP (composite_data.ip_data), con il controllo di informativa e base giuridica prima del caricamento (skill ufficiale di Google, via Mother).",
-    "🟡 Sez. 7: Developer Knowledge MCP (developerknowledge.googleapis.com/mcp, strumenti search_documents, get_documents, answer_query) consigliato da Google accanto al server MCP di Google Ads (via Mother).",
-    "🟡 Sez. 2: pagina CPA target riscritta: target consigliato dal CPA degli ultimi 30 giorni corretto per i ritardi di conversione, target per gruppo sconsigliati tranne Demand Gen dove il gruppo vince sulla campagna, budget che regge il doppio della spesa media.",
-    "🔴 Sez. 7: dal 18/12/2026 i numeri degli account Google Ads si leggono dal server MCP ufficiale in sola lettura (gruppi customers, search e metadata accesi, labels, assets e criteria spenti), pannello su Chrome solo per il resto; campi *_micros da dividere per un milione, installer Python che sostituisce il python3 di sistema (Cristiano, 18/12).",
-    "🟡 Sez. 7: developer token ignorato dal 09/09/2026, quattro livelli sul progetto Cloud (Test 15.000, Explorer 2.880 sugli account veri con approvazione automatica, Basic 15.000, Standard illimitato), eccezione App Conversion Tracking API (pagine ufficiali lette il 18/12).",
-    "🟡 Sez. 4: Firebase 13 per iOS solo con Swift Package Manager o binari, CocoaPods fino alla 12, iOS 15 e Xcode 26.2, tutto [DA VERIFICARE] sulle note di rilascio Firebase: prima di chiedere l'aggiornamento si guarda come l'app gestisce le dipendenze (via Mother).",
-    "🔴 Sez. 4: pagina dei moduli per i lead riscritta: privacy policy obbligatoria, settori sensibili esclusi, formato creatività solo con spesa oltre 1.000 $ sull'account (o 15.000 $ su tutti), verifica dell'inserzionista e obiettivo «Invia modulo per i lead» (unico primario = creatività il 100 %); fino a 18 domande, 5 personalizzate, revisione fino a 2 giorni che ferma il modulo, 7 o meno consigliate; OTP via SMS solo su Search.",
-    "🟡 Sez. 12: etichette IA (17140115): dicitura nel Centro annunci, overlay visibile per UE, India, Corea del Sud, Türkiye, Vietnam, California, New York e Pennsylvania, asset etichettati che possono non uscire sui dispositivi audio, etichette di Google non rimovibili, divieto di volti o voci generati di persone vere.",
-    "🔴 Sez. 6: l'età «Sconosciuta» resta sempre inclusa nel pubblico di ogni campagna e non si propone di escluderla, nemmeno con una quota alta della spesa; si restringono solo le fasce (Cristiano, 19/12, feedback_eta_sconosciuta_sempre_inclusa.md)."
    ]
   },
   "linkedin-ads": {
@@ -1119,61 +1023,37 @@
    "voci": [
     "🟡 Sez. 11: lo stesso parametro registrabile due volte come dimensione personalizzata, ambito Utente e ambito Evento con nomi diversi senza toccare il tag; prima si verifica su quali eventi il parametro arriva (sapere via Mother, 15/12)."
    ]
-  },
-  "social-media-manager": {
-   "dal": "2026-12-18",
-   "livello": "sostanziale",
-   "voci": [
-    "🔴 Sez. 7: dal 17/12/2026 commenti e risposte su LinkedIn, Substack e altri canali: tutti i testi insieme a Cristiano in chat, col suo via libera li pubblica la chat (prima, dal 29/11, scriveva nelle caselle e pubblicava lui) (Cristiano, 17/12, feedback_commenti_li_pubblica_cris.md).",
-    "🔴 Sez. 5: nei testi di Cristiano un fatto di piattaforma si cita con la pagina ufficiale e non col post LinkedIn di chi ne ha parlato, che si linka solo se il testo parla di quel post; proposte un post alla volta con contesto, un sì non vale per il testo dopo (Cristiano, 18/12, feedback_commenti_un_post_alla_volta.md).",
-    "🟡 Sez. 2: Premium Company Page, pagina del 18/12: aggiunta la fatturazione trimestrale a 257,97 euro (14 % di sconto), mensile e annuale invariati.",
-    "🔴 Sez. 7: prima di proporre un commento a nome di Cristiano si guardano immagini, grafici, caroselli, video e documenti del post, non solo il testo, e si dice in una riga a cosa risponde il commento (Cristiano, 29/11 e 19/12, feedback_commenti_guardare_immagini.md)."
-   ]
-  },
-  "redmine-harvest": {
-   "dal": "2026-12-19",
-   "livello": "sostanziale",
-   "voci": [
-    "🔴 Sez. 8: dal 18/12/2026 il testo di una riga di ore (Harvest, project, registro) si mostra a Cristiano in chat prima di salvarla, il sì alle ore non vale per il testo; prima cosa si è fatto o aggiunto, poi i controlli (Cristiano, 18/12, feedback_ore_e_testo_project.md)."
-   ]
-  },
-  "meta-pixel-capi": {
-   "dal": "2026-12-21",
-   "livello": "sostanziale",
-   "voci": [
-    "🔴 Sez. 9: Shopify dall'11/11/2026 senza più i livelli Standard, Avanzato e Massimo: le installazioni nuove del canale Facebook & Instagram mandano Pixel e CAPI con i dati personali di default, chi aveva Standard o la condivisione spenta resta senza CAPI finché non rimuove e reinstalla il canale; verifica in Gestione eventi (pagina Shopify riscritta, letta il 21/12)."
-   ]
   }
  },
  "ultima_mail": {
   "brevo": "2026-12-14",
   "google-search-console": "2026-11-23",
   "seo-tecnica": "2026-09-25",
-  "google-ads-performance": "2026-12-14",
+  "google-ads-performance": "2026-12-21",
   "looker-studio": "2026-09-29",
   "trustpilot": "2026-11-23",
-  "google-merchant-center": "2026-12-14",
+  "google-merchant-center": "2026-12-21",
   "sviluppo-web": "2026-10-22",
   "cristiano-gallinelli-persona": "2026-11-30",
-  "chatgpt-ads-performance": "2026-12-14",
+  "chatgpt-ads-performance": "2026-12-21",
   "ga4-performance": "2026-12-14",
   "linkedin-ads": "2026-11-30",
-  "wordpress-woocommerce": "2026-12-14",
-  "meta-ads-performance": "2026-11-23",
-  "meta-pixel-capi": "2026-11-23",
+  "wordpress-woocommerce": "2026-12-21",
+  "meta-ads-performance": "2026-12-21",
+  "meta-pixel-capi": "2026-12-21",
   "trello": "2026-12-14",
   "grafica-web-design": "2026-09-30",
   "prestashop": "2026-12-18",
-  "redmine-harvest": "2026-12-03",
+  "redmine-harvest": "2026-12-21",
   "microsoft-ads": "2026-11-16",
   "corsa-allenamento-salute": "2026-10-05",
   "ebay-venditore": "2026-11-23",
-  "social-media-manager": "2026-12-14",
-  "google-cloud": "2026-12-14",
+  "social-media-manager": "2026-12-21",
+  "google-cloud": "2026-12-21",
   "viaggi-treno-italia": "2026-11-30",
   "gtm": "2026-12-07",
   "substack-intelligence": "2026-11-30",
-  "strumenti-ai": "2026-12-14",
+  "strumenti-ai": "2026-12-21",
   "consent-mode-privacy": "2026-12-07",
   "statistico": "2026-12-11",
   "matematico": "2026-12-11"
