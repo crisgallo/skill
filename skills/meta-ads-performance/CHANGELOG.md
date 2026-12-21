@@ -1,5 +1,8 @@
 # Changelog meta-ads-performance
 
+## 21/12/2026
+- 🔴 Sez. 5: l'età «Sconosciuta» non si esclude mai dal pubblico, su nessuna piattaforma; si lavora sulle fasce estreme (Cristiano, 19/12, feedback_eta_sconosciuta_sempre_inclusa.md).
+
 ## 18/12/2026
 - 🔴 Sez. 7: dal 18/12/2026 i numeri degli account Meta si leggono dal connettore Meta Ads di claude.ai e le campagne di gennaio 2027 si montano da lì, Chrome solo per il resto; il connettore scrive solo col sì di Cristiano su quella cosa; un account visibile può non essere lavorabile (Cristiano, 18/12).
 

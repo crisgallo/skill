@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 21/12/2026
+- 🔴 Sez. 6: l'età «Sconosciuta» resta sempre inclusa nel pubblico di ogni campagna e non si propone di escluderla, nemmeno con una quota alta della spesa; si restringono solo le fasce (Cristiano, 19/12, feedback_eta_sconosciuta_sempre_inclusa.md).
+
 ## 19/12/2026
 - 🔴 Sez. 4: pagina dei moduli per i lead riscritta: privacy policy obbligatoria, settori sensibili esclusi, formato creatività solo con spesa oltre 1.000 $ sull'account (o 15.000 $ su tutti), verifica dell'inserzionista e obiettivo «Invia modulo per i lead» (unico primario = creatività il 100 %); fino a 18 domande, 5 personalizzate, revisione fino a 2 giorni che ferma il modulo, 7 o meno consigliate; OTP via SMS solo su Search.
 - 🟡 Sez. 12: etichette IA (17140115): dicitura nel Centro annunci, overlay visibile per UE, India, Corea del Sud, Türkiye, Vietnam, California, New York e Pennsylvania, asset etichettati che possono non uscire sui dispositivi audio, etichette di Google non rimovibili, divieto di volti o voci generati di persone vere.

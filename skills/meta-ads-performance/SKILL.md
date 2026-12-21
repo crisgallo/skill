@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Meta Ads: regole operative
 
-**Ultima verifica delle fonti: 18 dicembre 2026.**
+**Ultima verifica delle fonti: 21 dicembre 2026.**
 
 🔄 **Cosa è cambiato (verifica del 20/09/2026), con la data del cambio di Meta, non quella in cui ce ne siamo accorti:**
 
@@ -166,6 +166,7 @@ Sulle inserzioni viste in Europa Meta addebita un sovrapprezzo per Paese **fuori
 📌 **Verificato in pratica dalle chat di progetto (sapere `meta_ads.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Obiettivo Traffico, targetizzazione sempre Advantage+.** La targetizzazione dettagliata è «Advantage+, sempre suggerimenti», senza interruttore: un gruppo freddo a interessi è di fatto il pubblico largo, e col budget di campagna Meta sposta la spesa sul gruppo caldo. Fra gli interessi non c'è «PrestaShop» (ci sono Shopify e WooCommerce) (Blog, 07/10/2026).
 - **Insiemi di prodotti del catalogo.** Un insieme a elenco fisso di ID non segue il catalogo e non dà garanzie sui prodotti nuovi: meglio un insieme a regola (marchio diverso da X). Quelli filtrati per titolo esatto si rompono al cambio nome (12 su 16 nel caso). Col filtro «Numero personalizzato 1 è maggiore di 0» le celle vuote restavano dentro (causa non verificata); con «0» nelle celle vuote e feed riletto il conteggio è tornato giusto (e-commerce, 26/10-13/11/2026).
+- 📌 **L'età «Sconosciuta» non si esclude mai dal pubblico (Cristiano, 19/12/2026, regola per tutte le campagne di ogni piattaforma, `feedback_eta_sconosciuta_sempre_inclusa.md`).** Dove il pannello permette di togliere gli utenti senza età dichiarata o stimata, la casella resta attiva e non si propone di cambiarla, anche se quel segmento pesa molto sulla spesa; si lavora sulle fasce estreme, non sugli sconosciuti (google-ads-performance sez. 6).
 
 ---
 

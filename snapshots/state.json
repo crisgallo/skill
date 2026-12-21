@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-19",
+  "ultima_lettura": "2026-12-21",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -608,8 +608,8 @@
     "esito": "21/11: numeri delle voci per card ripetuti fra card: nota in trello sez. 3"
    },
    "feedback_chat_aperte_sganciate.md": {
-    "modificato": "2026-11-20",
-    "esito": "21/11: regola di processo di Mother (sganciare le chat aperte), non integrata"
+    "modificato": "2026-12-20",
+    "esito": "21/12: regola di processo della regia (chat agganciate a Mother fino alla fine del lavoro chiesto da Cristiano), non per le skill del repo"
    },
    "feedback_azione_esterna_solo_se_chiara.md": {
     "modificato": "2026-11-23",
@@ -660,8 +660,8 @@
     "esito": "27/11: regola di Cristiano, integrata in trello sez. 5 (--sovrapponi senza chiedere, permesso solo sopra appuntamenti fisici e call)"
    },
    "feedback_commenti_guardare_immagini.md": {
-    "modificato": "2026-11-29",
-    "esito": "30/11: regola di Cristiano del 29/11: integrata in social-media-manager sez. 7"
+    "modificato": "2026-12-19",
+    "esito": "21/12: regola di Cristiano del 29/11 aggiornata il 19/12 (guardare immagini e grafici del post prima di commentare): integrata in social-media-manager sez. 7"
    },
    "feedback_commenti_li_pubblica_cris.md": {
     "modificato": "2026-12-17",
@@ -736,16 +736,24 @@
     "esito": "19/12: regola di Cristiano del 18/12 (testo della riga di ore mostrato prima di salvarla, prima cosa fatto poi controlli): integrata in redmine-harvest sez. 8"
    },
    "feedback_commenti_un_post_alla_volta.md": {
-    "modificato": "2026-12-18",
-    "esito": "19/12: regola di Cristiano del 18/12 sulle fonti ufficiali nei suoi testi e sul portare i commenti un post alla volta: integrata in social-media-manager sez. 5"
+    "modificato": "2026-12-19",
+    "esito": "21/12: versione del 19/12 (routine dei commenti in pausa, un elemento alla volta): processo della regia; la regola sulle fonti ufficiali era già in social-media-manager sez. 5"
    },
    "feedback_voce_tono_mother.md": {
-    "modificato": "2026-12-18",
-    "esito": "19/12: tono di Mother in chiamata vocale, regola di processo della regia, non per le skill del repo"
+    "modificato": "2026-12-19",
+    "esito": "21/12: versione del 19/12 (registro a specchio, modalità Mother in chiamata): processo della regia, non per le skill del repo"
    },
    "feedback_coda_a_voce.md": {
     "modificato": "2026-12-18",
     "esito": "19/12: coda detta a voce in chiamata, regola di processo della regia, non per le skill del repo"
+   },
+   "feedback_eta_sconosciuta_sempre_inclusa.md": {
+    "modificato": "2026-12-19",
+    "esito": "21/12: regola di Cristiano del 19/12 per tutte le campagne: integrata in google-ads-performance sez. 6 e meta-ads-performance sez. 5"
+   },
+   "feedback_tachimetro_budget.md": {
+    "modificato": "2026-12-19",
+    "esito": "21/12: tachimetro della quota di utilizzo di Claude, regola di processo della regia, non per le skill del repo"
    }
   }
  },
@@ -927,7 +935,8 @@
     "24/11 🟡 sez. 3: attribuzione incrementale come campo is_incremental_attribution_enabled del gruppo di inserzioni nella Marketing API; è un modello, non un test con controllo",
     "03/12 🟡 sez. 6, 7 e 10: saperi via Mother: campagna follower verso il profilo Instagram solo con obiettivo Traffico, un solo formato per inserzione con destinazione profilo, cambiare obiettivo a una bozza azzera tutto, Ritocchi di video spenti al cambio del video",
     "🟡 Sez. 7: «Completato» con interruttore acceso non è spenta, si spegne l'interruttore e si rilegge lo stato (sapere via Mother, 12/12)",
-    "🔴 Sez. 7: dal 18/12/2026 i numeri degli account Meta si leggono dal connettore Meta Ads di claude.ai e le campagne di gennaio 2027 si montano da lì, Chrome solo per il resto; il connettore scrive solo col sì di Cristiano su quella cosa; un account visibile può non essere lavorabile (Cristiano, 18/12)."
+    "🔴 Sez. 7: dal 18/12/2026 i numeri degli account Meta si leggono dal connettore Meta Ads di claude.ai e le campagne di gennaio 2027 si montano da lì, Chrome solo per il resto; il connettore scrive solo col sì di Cristiano su quella cosa; un account visibile può non essere lavorabile (Cristiano, 18/12).",
+    "🔴 Sez. 5: l'età «Sconosciuta» non si esclude mai dal pubblico, su nessuna piattaforma; si lavora sulle fasce estreme (Cristiano, 19/12, feedback_eta_sconosciuta_sempre_inclusa.md)."
    ]
   },
   "ebay-venditore": {
@@ -1085,7 +1094,8 @@
     "🟡 Sez. 7: developer token ignorato dal 09/09/2026, quattro livelli sul progetto Cloud (Test 15.000, Explorer 2.880 sugli account veri con approvazione automatica, Basic 15.000, Standard illimitato), eccezione App Conversion Tracking API (pagine ufficiali lette il 18/12).",
     "🟡 Sez. 4: Firebase 13 per iOS solo con Swift Package Manager o binari, CocoaPods fino alla 12, iOS 15 e Xcode 26.2, tutto [DA VERIFICARE] sulle note di rilascio Firebase: prima di chiedere l'aggiornamento si guarda come l'app gestisce le dipendenze (via Mother).",
     "🔴 Sez. 4: pagina dei moduli per i lead riscritta: privacy policy obbligatoria, settori sensibili esclusi, formato creatività solo con spesa oltre 1.000 $ sull'account (o 15.000 $ su tutti), verifica dell'inserzionista e obiettivo «Invia modulo per i lead» (unico primario = creatività il 100 %); fino a 18 domande, 5 personalizzate, revisione fino a 2 giorni che ferma il modulo, 7 o meno consigliate; OTP via SMS solo su Search.",
-    "🟡 Sez. 12: etichette IA (17140115): dicitura nel Centro annunci, overlay visibile per UE, India, Corea del Sud, Türkiye, Vietnam, California, New York e Pennsylvania, asset etichettati che possono non uscire sui dispositivi audio, etichette di Google non rimovibili, divieto di volti o voci generati di persone vere."
+    "🟡 Sez. 12: etichette IA (17140115): dicitura nel Centro annunci, overlay visibile per UE, India, Corea del Sud, Türkiye, Vietnam, California, New York e Pennsylvania, asset etichettati che possono non uscire sui dispositivi audio, etichette di Google non rimovibili, divieto di volti o voci generati di persone vere.",
+    "🔴 Sez. 6: l'età «Sconosciuta» resta sempre inclusa nel pubblico di ogni campagna e non si propone di escluderla, nemmeno con una quota alta della spesa; si restringono solo le fasce (Cristiano, 19/12, feedback_eta_sconosciuta_sempre_inclusa.md)."
    ]
   },
   "linkedin-ads": {
@@ -1116,7 +1126,8 @@
    "voci": [
     "🔴 Sez. 7: dal 17/12/2026 commenti e risposte su LinkedIn, Substack e altri canali: tutti i testi insieme a Cristiano in chat, col suo via libera li pubblica la chat (prima, dal 29/11, scriveva nelle caselle e pubblicava lui) (Cristiano, 17/12, feedback_commenti_li_pubblica_cris.md).",
     "🔴 Sez. 5: nei testi di Cristiano un fatto di piattaforma si cita con la pagina ufficiale e non col post LinkedIn di chi ne ha parlato, che si linka solo se il testo parla di quel post; proposte un post alla volta con contesto, un sì non vale per il testo dopo (Cristiano, 18/12, feedback_commenti_un_post_alla_volta.md).",
-    "🟡 Sez. 2: Premium Company Page, pagina del 18/12: aggiunta la fatturazione trimestrale a 257,97 euro (14 % di sconto), mensile e annuale invariati."
+    "🟡 Sez. 2: Premium Company Page, pagina del 18/12: aggiunta la fatturazione trimestrale a 257,97 euro (14 % di sconto), mensile e annuale invariati.",
+    "🔴 Sez. 7: prima di proporre un commento a nome di Cristiano si guardano immagini, grafici, caroselli, video e documenti del post, non solo il testo, e si dice in una riga a cosa risponde il commento (Cristiano, 29/11 e 19/12, feedback_commenti_guardare_immagini.md)."
    ]
   },
   "redmine-harvest": {
@@ -1124,6 +1135,13 @@
    "livello": "sostanziale",
    "voci": [
     "🔴 Sez. 8: dal 18/12/2026 il testo di una riga di ore (Harvest, project, registro) si mostra a Cristiano in chat prima di salvarla, il sì alle ore non vale per il testo; prima cosa si è fatto o aggiunto, poi i controlli (Cristiano, 18/12, feedback_ore_e_testo_project.md)."
+   ]
+  },
+  "meta-pixel-capi": {
+   "dal": "2026-12-21",
+   "livello": "sostanziale",
+   "voci": [
+    "🔴 Sez. 9: Shopify dall'11/11/2026 senza più i livelli Standard, Avanzato e Massimo: le installazioni nuove del canale Facebook & Instagram mandano Pixel e CAPI con i dati personali di default, chi aveva Standard o la condivisione spenta resta senza CAPI finché non rimuove e reinstalla il canale; verifica in Gestione eventi (pagina Shopify riscritta, letta il 21/12)."
    ]
   }
  },
@@ -1161,7 +1179,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-19",
+  "ultima_lettura": "2026-12-21",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1854,6 +1872,36 @@
     "data": "2026-12-18",
     "mittente": "substack.com",
     "esito": "due newsletter personali, fuori perimetro"
+   },
+   "1a28d70dee1e0baf": {
+    "data": "2026-12-19",
+    "mittente": "ads-support@google.com",
+    "esito": "assistenza Google Ads: limite di spesa temporaneo rimosso dall account di Cristiano, credito promozionale Demand Gen in scadenza il 25/12: da fare a mano, non una novità di piattaforma"
+   },
+   "giro-2026-12-21-gtm": {
+    "data": "2026-12-19",
+    "mittente": "notify-noreply@google.com",
+    "esito": "notifiche di versioni GTM pubblicate sui container di Cristiano, fuori perimetro"
+   },
+   "giro-2026-12-21-google-account": {
+    "data": "2026-12-21",
+    "mittente": "no-reply@accounts.google.com",
+    "esito": "avvisi di accesso e di condivisione dati dell account Google di Cristiano (Stape, Tailscale, iPad), fuori perimetro"
+   },
+   "1a2972ad56f60d78": {
+    "data": "2026-12-21",
+    "mittente": "maccount@microsoft.com",
+    "esito": "digest settimanale Clarity di un progetto cliente, fuori perimetro"
+   },
+   "1a292feef023532d": {
+    "data": "2026-12-20",
+    "mittente": "ebay@ebay.it",
+    "esito": "etichetta di spedizione di una vendita personale, fuori perimetro"
+   },
+   "giro-2026-12-21-substack": {
+    "data": "2026-12-21",
+    "mittente": "substack.com",
+    "esito": "tre newsletter personali, fuori perimetro"
    }
   }
  },

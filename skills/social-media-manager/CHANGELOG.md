@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 21/12/2026
+- 🔴 Sez. 7: prima di proporre un commento a nome di Cristiano si guardano immagini, grafici, caroselli, video e documenti del post, non solo il testo, e si dice in una riga a cosa risponde il commento (Cristiano, 29/11 e 19/12, feedback_commenti_guardare_immagini.md).
+
 ## 19/12/2026
 - 🔴 Sez. 5: nei testi di Cristiano un fatto di piattaforma si cita con la pagina ufficiale e non col post LinkedIn di chi ne ha parlato, che si linka solo se il testo parla di quel post; proposte un post alla volta con contesto, un sì non vale per il testo dopo (Cristiano, 18/12, feedback_commenti_un_post_alla_volta.md).
 - 🟡 Sez. 2: Premium Company Page, pagina del 18/12: aggiunta la fatturazione trimestrale a 257,97 euro (14 % di sconto), mensile e annuale invariati.
