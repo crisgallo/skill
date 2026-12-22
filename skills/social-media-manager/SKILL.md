@@ -5,7 +5,7 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 
 # Social media manager (Facebook, Instagram, LinkedIn): regole operative
 
-**Ultima verifica delle fonti: 21 dicembre 2026.**
+**Ultima verifica delle fonti: 22 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -152,6 +152,9 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 09-11/12/2026, ricevute il 12/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
 - **Il link in bio di Instagram aggiunge parametri suoi.** Oltre agli UTM scritti da noi, Instagram aggiunge al link della bio **`utm_content=link_in_bio`** e **`fbclid`**: in GA4 quel `utm_content` non è un UTM sbagliato da correggere, è la firma del link in bio (progetto del Collettivo, 09/12/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 21/12/2026, ricevute il 22/12/2026):** prova su un e-commerce (anonimizzato) del 21/12/2026, non documentazione ufficiale; vale finché il connettore non cambia.
+- 🟡 **Dove si leggono i numeri organici.** I numeri organici di Facebook e Instagram (follower, follow nuovi e persi, copertura e interazioni organiche, numeri dei singoli post) e il testo dei commenti **non passano dal connettore Meta Ads** di claude.ai: si leggono su Business Suite in Chrome, in una passata sola con «Ultimi 7 giorni». Dal connettore si prendono solo i numeri delle inserzioni e l'elenco dei contenuti Instagram (data, tipo, didascalia, mi piace, numero dei commenti), vedi meta-ads-performance sez. 7.
 
 
 ## 9. Accessibilità e qualità del materiale

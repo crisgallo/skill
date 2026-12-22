@@ -1060,7 +1060,8 @@
    "dal": "2026-12-22",
    "livello": "🟡",
    "voci": [
-    "Sez. 6: asset ammessi in Demand Gen (sitelink e promozioni sì, moduli per i lead e chiamata no)"
+    "Sez. 6: asset ammessi in Demand Gen (sitelink e promozioni sì, moduli per i lead e chiamata no)",
+    "Sez. 7: saperi Mother del 21/12 sul connettore Google Ads (asta e «altri termini» non dall'API, da verificare) e sulla quota persa per budget con spesa zero (BIDDING_STRATEGY_LIMITED)"
    ]
   },
   "google-cloud": {
@@ -1075,6 +1076,20 @@
    "livello": "🟡",
    "voci": [
     "Sez. 10: policy del 21/12/2026, temi sensibili di salute, legali e finanziari anche posti in generale; elenco esplicito dei contesti brand unsafe e sensibili"
+   ]
+  },
+  "meta-ads-performance": {
+   "dal": "2026-12-22",
+   "livello": "🟡",
+   "voci": [
+    "Sez. 7: sapere Mother del 21/12 sul connettore Meta Ads (cosa dà e cosa no, profilo per id)"
+   ]
+  },
+  "social-media-manager": {
+   "dal": "2026-12-22",
+   "livello": "🟡",
+   "voci": [
+    "Sez. 8: sapere Mother del 21/12: numeri organici e testo dei commenti su Business Suite, non dal connettore"
    ]
   }
  },

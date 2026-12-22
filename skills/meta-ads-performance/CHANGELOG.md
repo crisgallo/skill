@@ -1,5 +1,8 @@
 # Changelog meta-ads-performance
 
+## 22/12/2026
+- 🟡 Sez. 7: sapere della regia Mother del 21/12/2026 sul connettore Meta Ads (metriche disponibili, `ads_get_ig_media`, cosa non dà, profilo scelto per id).
+
 ## 21/12/2026
 - 🔴 Sez. 5: l'età «Sconosciuta» non si esclude mai dal pubblico, su nessuna piattaforma; si lavora sulle fasce estreme (Cristiano, 19/12, feedback_eta_sconosciuta_sempre_inclusa.md).
 

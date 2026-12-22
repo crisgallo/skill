@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Meta Ads: regole operative
 
-**Ultima verifica delle fonti: 21 dicembre 2026.**
+**Ultima verifica delle fonti: 22 dicembre 2026.**
 
 🔄 **Cosa è cambiato (verifica del 20/09/2026), con la data del cambio di Meta, non quella in cui ce ne siamo accorti:**
 
@@ -238,6 +238,9 @@ Ordine di lettura che fa emergere i problemi veri:
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Cambiare l'obiettivo a una bozza azzera tutto.** Passando da Interazioni a Traffico, in tutti i gruppi tornano ai valori predefiniti date, luogo, età suggerita, posizionamenti (Advantage+ con Facebook e la «spesa limitata sui posizionamenti esclusi», fino al 5% fuori) e luogo della conversione, e le creatività di tutte le inserzioni restano senza media né testo. Sul carosello rimontato Meta aggiunge tag di prodotto automatici (#2238069) e riaccende «unità finale del profilo» e «metti in evidenza». Non si parte da una campagna copiata con un altro obiettivo: si ricrea (e-commerce, 30/11/2026).
+
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 21/12/2026, ricevute il 22/12/2026):** prova su un e-commerce (anonimizzato) del 21/12/2026, confrontata con gli Insights di Business Suite; non verificata sulla documentazione Meta; vale finché una versione nuova del connettore non la smentisce.
+- 🟡 **Connettore Meta Ads: cosa dà e cosa no.** Per campagne e inserzioni, anche giorno per giorno, dà spesa, impression, copertura, clic sul link e in uscita, visualizzazioni della pagina di destinazione, follow di Instagram attribuiti e visite al profilo come risultato; cambia campagne, gruppi e inserzioni **solo col sì di Cristiano**. Con `ads_get_ig_media` dà l'elenco dei contenuti Instagram con data, tipo, didascalia, mi piace e numero dei commenti. **Non dà** i follower totali, i follow nuovi, chi smette di seguire, le visite e i clic organici, la copertura e le interazioni organiche, i numeri dei singoli post né il testo dei commenti: per quelli Business Suite su Chrome (social-media-manager sez. 8). L'account pubblicitario mostra anche i profili Instagram di altri progetti: il profilo si sceglie per id, non per nome.
 
 ---
 

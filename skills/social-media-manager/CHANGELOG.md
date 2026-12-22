@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 22/12/2026
+- 🟡 Sez. 8: sapere della regia Mother del 21/12/2026: i numeri organici e il testo dei commenti si leggono su Business Suite, non dal connettore Meta Ads.
+
 ## 21/12/2026
 - 🔴 Sez. 7: prima di proporre un commento a nome di Cristiano si guardano immagini, grafici, caroselli, video e documenti del post, non solo il testo, e si dice in una riga a cosa risponde il commento (Cristiano, 29/11 e 19/12, feedback_commenti_guardare_immagini.md).
 
