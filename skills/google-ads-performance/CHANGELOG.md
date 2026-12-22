@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 22/12/2026
+- 🟡 Sez. 6: asset ammessi in Demand Gen (sitelink e promozioni sì, moduli per i lead e chiamata no), pagina 13695777 riletta il 22/12/2026.
+
 ## 21/12/2026
 - 🔴 Sez. 6: l'età «Sconosciuta» resta sempre inclusa nel pubblico di ogni campagna e non si propone di escluderla, nemmeno con una quota alta della spesa; si restringono solo le fasce (Cristiano, 19/12, feedback_eta_sconosciuta_sempre_inclusa.md).
 

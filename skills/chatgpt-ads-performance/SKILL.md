@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, misurare e diagnosticare 
 
 # ChatGPT Ads: regole operative
 
-**Ultima verifica delle fonti: 19 dicembre 2026.**
+**Ultima verifica delle fonti: 22 dicembre 2026.**
 
 🔴 **Questo canale è in BETA dichiarata, e cambia più in fretta di Meta e Google.** OpenAI scrive che durante la beta cambieranno consegna, inventario, formati e modi di comprare e ottimizzare. Ogni numero qui sotto va ricontrollato prima di applicarlo, e la verifica in pannello vince sempre sulla documentazione.
 
@@ -255,6 +255,8 @@ Impression, clic, spesa, CTR, CPC medio, CPM medio, conversioni, per campagna, g
 🟡 **Messaggio di revisione più preciso e Policy Center** (newsletter OpenAI «ChatGPT Ads Product Updates» ricevuta da Cristiano il 25/11/2026): quando un'inserzione non viene approvata, il messaggio di revisione in Ads Manager indica **quale policy si applica**, per decidere se correggere o chiedere una nuova revisione; il **Policy Center** si apre dal menu a tendina **in basso a sinistra** di Ads Manager. Le regole di approvazione non cambiano.
 
 **Contesti sensibili:** la policy attuale parla genericamente di «sensitive user contexts» e «brand unsafe contexts»; dalla v1.1 (aprile 2026) i contesti di consiglio medico, legale e finanziario non sono più esclusi a priori; l'help utenti cita solo «personal health, mental health, or politics». L'elenco puntuale della versione precedente di questa skill (salute mentale, crisi, vulnerabilità, minori, terrorismo, armi, disinformazione, odio, privacy) non trovato in nessuna fonte al 20/09/2026, da verificare sul pannello. https://openai.com/policies/ad-policies/ · https://help.openai.com/en/articles/20001047-ads-in-chatgpt
+
+🟡 **Aggiornamento della policy del 21/12/2026** ([ad-policies](https://openai.com/policies/ad-policies/), letta il 22/12/2026): OpenAI ha chiarito che **non mostra annunci accanto a contenuti centrati su temi sensibili di salute, legali o finanziari, anche se la domanda è posta in generale o non dice chi è coinvolto**; le domande di routine (compilare la dichiarazione dei redditi, rinnovare un visto) restano idonee. Un accenno di passaggio da solo non esclude il posizionamento; la cornice educativa o di finzione non lo rende automaticamente idoneo. La pagina ora elenca per esteso i **contesti brand unsafe** (alcol, gioco e tabacco; violenza esplicita; odio e molestie; contenuti illeciti; disinformazione; **contenuti politici**; volgarità; eventi sensibili e grandi tragedie degli ultimi 100 anni; temi sociali controversi; contenuti sessuali; suicidio e autolesionismo; terrorismo) e i **contesti sensibili dell'utente** (dipendenza emotiva da ChatGPT, disagio psicologico, salute, questioni legali gravi come sfratto o espulsione, difficoltà finanziarie gravi, vulnerabilità personale come lutto o abuso): l'elenco che al 20/09/2026 non si trovava è oggi sulla pagina ufficiale. Per il piano media: la spesa non arriva alle conversazioni su salute, debiti e cause legali nemmeno per inserzionisti di quei settori.
 
 ## 11. API inserzionisti
 

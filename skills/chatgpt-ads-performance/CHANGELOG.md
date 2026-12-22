@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 22/12/2026
+- 🟡 Sez. 10: policy del 21/12/2026 letta il 22/12/2026: chiarimento sui temi sensibili di salute, legali e finanziari anche posti in generale; elenco esplicito dei contesti brand unsafe e sensibili.
+
 ## 19/12/2026
 - 🟡 Sez. 5: tabella dei minimi riletta: EUR 15, GBP 15, CHF 20, USD 25 al giorno confermati, minimo che può salire con offerte e target, minimo a parte per il budget totale di campagna, nessun impegno di spesa anticipato.
 - 🟡 Sez. 11: Bulk API: ad_group.create può scegliere target_cpc con max_bid_micros come CPC medio obiettivo, ad_group.update cambia l'importo senza cambiare la strategia, controllo in bidding_config prima dell'attivazione.

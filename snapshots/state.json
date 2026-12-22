@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-21",
+  "ultima_lettura": "2026-12-22",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -44,8 +44,8 @@
     "esito": "regola Trello del progetto NEM, non integrata"
    },
    "feedback_card_apertura_e_rotazione.md": {
-    "modificato": "2026-12-13",
-    "esito": "14/12: versione del 13/12 (task 1.191, diario della card con trello.py nota, senza Fonti, riletto in automatico): decisione di Cristiano del 13/12, integrata in trello sez. 10"
+    "modificato": "2026-12-21",
+    "esito": "22/12: copia propagata il 21/12, versione del 13/12 già integrata in trello sez. 10: invariata"
    },
    "feedback_mai_la_parola_agenzia.md": {
     "modificato": "2026-09-23",
@@ -104,8 +104,8 @@
     "esito": "regola di progetto NEM (ore di Ale, Blueprint Tracker), non integrata"
    },
    "feedback_voce_di_cris.md": {
-    "modificato": "2026-11-19",
-    "esito": "20/11: versione del 19/11 (quanto basta 11/11, due punti quasi mai 19/11): integrata in social-media-manager sez. 5 e substack-intelligence"
+    "modificato": "2026-12-21",
+    "esito": "22/12: versione del 21/12 (propagata alle 11:18): due regole nuove delle 12:17 (una mail tecnica a un cliente chiude con il verdetto, le sigle del cliente restano sigle), integrate in cristiano-gallinelli-persona «Tono generale» 📌 🔴"
    },
    "feedback_descrittori_fedeli_a_linkedin.md": {
     "modificato": "2026-09-28",
@@ -136,8 +136,8 @@
     "esito": "integrata in meta-pixel-capi e meta-ads-performance il 29/09/2026"
    },
    "feedback_piattaforme_e_campagne.md": {
-    "modificato": "2026-11-16",
-    "esito": "17/11: regola globale del 16/11 (pagine pubbliche nel browser integrato, login su Chrome): integrata in strumenti-ai sez. 8"
+    "modificato": "2026-12-21",
+    "esito": "22/12: copia propagata il 21/12, contenuto fino al 03/12 (piano di misurazione) già integrato in gtm sez. 5: invariata"
    },
    "feedback_report_e_numeri.md": {
     "modificato": "2026-10-13",
@@ -152,8 +152,8 @@
     "esito": "regola di processo sulla manutenzione delle skill, già coperta dalla routine, non integrata"
    },
    "feedback_lavoro_con_cris.md": {
-    "modificato": "2026-11-29",
-    "esito": "30/11: versione del 29/11 con le due regole del 29/11 (domanda non è ordine, autocorreggersi): la prima integrata in trello sez. 5, la seconda è di processo (Mother), solo registrata"
+    "modificato": "2026-12-21",
+    "esito": "22/12: copia propagata il 21/12 alle 11:18, stesso contenuto della versione del 29/11: niente di nuovo"
    },
    "feedback_verbali_e_sal.md": {
     "modificato": "2026-10-09",
@@ -196,8 +196,8 @@
     "esito": "05/11: regola di Cristiano integrata in trello sez. 4 (🔴) su segnalazione della chat di manutenzione, prima del giro del 06/11"
    },
    "feedback_trello_date_sui_task.md": {
-    "modificato": "2026-10-14",
-    "esito": "integrata in trello sez. 5 (versione del 14/10 10:32: se Cristiano chiede una voce senza dire il giorno, lo sceglie la chat con criterio dichiarato e glielo dice dopo; integrata il 15/10/2026)"
+    "modificato": "2026-12-21",
+    "esito": "22/12: copia propagata il 21/12, contenuto fino al 24/11 (scadenza vera non si supera, --entro) già in trello sez. 5: invariata"
    },
    "feedback_trello_passata_completa.md": {
     "modificato": "2026-10-07",
@@ -280,8 +280,8 @@
     "esito": "regola di processo, ritocco di sincronizzazione"
    },
    "feedback_pianificazione_spazio_calendario.md": {
-    "modificato": "2026-12-07",
-    "esito": "08/12: versione del 07/12 (39.281 byte): nuova sezione «Su Trello la data solo alle scadenze vere e agli appuntamenti (07/12/2026, task 1.144)», regola globale di Cristiano integrata in trello sez. 5 📌 🔴; il resto (date_trello.py, registro dell'agenda) è strumento di Mother"
+    "modificato": "2026-12-21",
+    "esito": "22/12: copia propagata il 21/12, 39.281 byte come la versione del 07/12: invariata"
    },
    "feedback_trello_hub_promemoria.md": {
     "modificato": "2026-11-17",
@@ -452,8 +452,8 @@
     "esito": "17/11: regola locale di un progetto (correzioni di difetti propri non contabilizzate): non integrata"
    },
    "feedback_routine_e_mac_spento.md": {
-    "modificato": "2026-10-25",
-    "esito": "25/10: regola globale sulle routine col Mac spento (riga di recupero nei SKILL.md delle routine, buonanotte, guardiano, guardia della posta su Apps Script): regola di processo del sistema locale, nessuna skill del repository"
+    "modificato": "2026-12-21",
+    "esito": "22/12: copia propagata il 21/12 alle 11:18 in più cartelle, contenuto fino al 21/11 (passo 0 del turno dei due Mac, P74): processo del sistema locale, nessuna skill"
    },
    "feedback_niente_legame_almaphyto.md": {
     "modificato": "2026-10-27",
@@ -532,8 +532,8 @@
     "esito": "17/11: 40 file feedback_* ricopiati in blocco alle 11:45 UTC nelle cartelle di progetto; letti con due sottoagenti, solo quelli sopra avevano voci dal 10/11 (voce_di_cris 11/11 e fare_non_far_fare 12/11 già integrate il 12-13/11)"
    },
    "feedback_solleciti.md": {
-    "modificato": "2026-11-29",
-    "esito": "30/11: versione del 29/11, regola nuova sulla riga del registro aggiornata nello stesso turno e segnale orario: integrata in trello sez. 7"
+    "modificato": "2026-12-21",
+    "esito": "22/12: copia propagata il 21/12 con la sezione «Il blocco (task 1.81, 30/11/2026)» che il 30/11 non era ancora nel file: regola di Cristiano integrata in trello sez. 7 📌 🔴"
    },
    "feedback_lei_nei_solleciti.md": {
     "modificato": "2026-11-16",
@@ -696,8 +696,8 @@
     "esito": "02/12: regola LOCALE del progetto e-commerce (grafica di dicembre, taglio del marchio, pulizia del modulo CSS, tabelle delle etichette): non riguarda le skill del repo, solo registrata"
    },
    "feedback_regola_senza_controllo.md": {
-    "modificato": "2026-12-06",
-    "esito": "07/12: regola globale di processo della regia (ogni regola mancata prende un blocco in uno script o hook, regola_mancata.py, sfuggite dal 06/12): non riguarda le skill del repo, solo registrata; il blocco sui solleciti delle candidature a 30 giorni conferma la regola 2 già in trello sez. 7"
+    "modificato": "2026-12-21",
+    "esito": "22/12: copia propagata il 21/12, versione del 06/12 già registrata il 07/12: invariata"
    },
    "feedback_tono_mail_fornitori.md": {
     "modificato": "2026-12-08",
@@ -754,6 +754,18 @@
    "feedback_tachimetro_budget.md": {
     "modificato": "2026-12-19",
     "esito": "21/12: tachimetro della quota di utilizzo di Claude, regola di processo della regia, non per le skill del repo"
+   },
+   "feedback_lista_testi_non_si_ferma.md": {
+    "modificato": "2026-12-21",
+    "esito": "22/12: regola nuova del 21/12 (una lista di testi portati uno alla volta non si ferma per un problema in mezzo): processo della regia Mother, nessuna skill del repository"
+   },
+   "feedback_needs_input_non_e_permesso.md": {
+    "modificato": "2026-12-21",
+    "esito": "22/12: regola nuova del 21/12 («needs_input» non è un permesso da dare; le ore di get_session sono in UTC): la parte UTC integrata in strumenti-ai sez. 5 📌 🔴 (verificata sui campi con suffisso Z); il resto è processo della regia"
+   },
+   "feedback_solo_dal_nastro.md": {
+    "modificato": "2026-12-21",
+    "esito": "22/12: regola nuova del 21/12 (i task partono solo quando Cristiano li vede in testa al nastro): processo della regia Mother, nessuna skill"
    }
   }
  },
@@ -925,7 +937,8 @@
    "livello": "minore",
    "voci": [
     "20/11 🟡 aggiornamento dei modelli di offerta (blog 18/11/2026)",
-    "26/11 🟡 sez. 13: versionamento API con header Api-Revision"
+    "26/11 🟡 sez. 13: versionamento API con header Api-Revision",
+    "Sez. 1, 3, 8, 9: soglie del Consent signal (75%), etichette AI all'import con filigrana solo in UE e New York, Customer Match da customer data platform, titoli RSA come sitelink"
    ]
   },
   "ebay-venditore": {
@@ -992,7 +1005,9 @@
     "🟡 Sez. 11: changelog API del 16/12: chiavi API dei sotto-account gestite dal master (lista, creazione, lettura, modifica, cancellazione; il valore intero della chiave si legge solo alla creazione); ruoli personalizzati assegnabili via API ai sotto-account Enterprise con role_id.",
     "🟡 Sez. 1: articolo degli add-on riscritto: crediti email prepagati da 5.000 a 1 milione senza scadenza e anche senza piano (persi tornando al Free), crediti SMS su tutti i piani e WhatsApp solo Professional ed Enterprise, iscritti push aggiuntivi su Professional, add-on non rimborsabili.",
     "🟡 Sez. 5: plugin WooCommerce documentato alla 4.0.64, testato fino a WordPress 6.8.3, opzione «Import contacts as subscribed» (articolo riletto il 19/12).",
-    "🟡 Sez. 11: changelog del 17/12: nessuna quota di archiviazione per la libreria dei contenuti (i 2 e 5 GB non erano applicati), endpoint degli avvisi di prodotto, API dei segmenti con definizione tipizzata; ruoli personalizzati via API datati 09/12."
+    "🟡 Sez. 11: changelog del 17/12: nessuna quota di archiviazione per la libreria dei contenuti (i 2 e 5 GB non erano applicati), endpoint degli avvisi di prodotto, API dei segmenti con definizione tipizzata; ruoli personalizzati via API datati 09/12.",
+    "Sez. 9: aperture e clic senza consenso salvati senza IP, email ed external ID ma contati nei report (articoli aggiornati il 21/12/2026)",
+    "Sez. 11: changelog API del 18/12/2026, cancellazione degli avvisi back in stock via API v3 e SDK aggiornati"
    ]
   },
   "corsa-allenamento-salute": {
@@ -1012,9 +1027,10 @@
   },
   "trello": {
    "dal": "2026-12-16",
-   "livello": "minore",
+   "livello": "🔴",
    "voci": [
-    "🟡 Sez. 8: pagina Atlassian su Trello MCP aggiornata: l'assistente archivia ma non cancella per sempre, allegati solo come link (niente file locali), Custom Fields e assegnazione o data sulle voci di checklist solo da Standard, un solo assegnatario per voce, focus time in Planner da Premium; in arrivo upload di file, copia di card, membri ed eventi Planner."
+    "🟡 Sez. 8: pagina Atlassian su Trello MCP aggiornata: l'assistente archivia ma non cancella per sempre, allegati solo come link (niente file locali), Custom Fields e assegnazione o data sulle voci di checklist solo da Standard, un solo assegnatario per voce, focus time in Planner da Premium; in arrivo upload di file, copia di card, membri ed eventi Planner.",
+    "Sez. 7: un task che aspetta la risposta di qualcuno si lega con --dopo alla voce «Leggere la risposta di …», non si apre come voce datata (Cristiano, 30/11/2026, riletto il 22/12)"
    ]
   },
   "ga4-performance": {
@@ -1022,6 +1038,43 @@
    "livello": "minore",
    "voci": [
     "🟡 Sez. 11: lo stesso parametro registrabile due volte come dimensione personalizzata, ambito Utente e ambito Evento con nomi diversi senza toccare il tag; prima si verifica su quali eventi il parametro arriva (sapere via Mother, 15/12)."
+   ]
+  },
+  "strumenti-ai": {
+   "dal": "2026-12-22",
+   "livello": "🔴",
+   "voci": [
+    "Sez. 1: Claude Opus 5.6 e Sonnet 5.6 usciti il 21/12/2026 (stessi prezzi dei 5.5, sforzo di default medio, conoscenza a ottobre 2026, Opus 5.6 con conservazione dati a 30 giorni salvo ZDR; Claude Code 2.1.354 li rende default e riparte da sforzo medio)",
+    "Sez. 5: le ore di get_session sono in UTC, si converte prima di dire da quanto una sessione è ferma; «needs_input» non è un permesso da dare (Cristiano, 21/12/2026)",
+    "Sez. 5: pagina delle sessioni cloud riletta (/big-bets in beta, sessione inattiva mentre aspetta un'approvazione MCP, settings.json letto solo con un repository)"
+   ]
+  },
+  "cristiano-gallinelli-persona": {
+   "dal": "2026-12-22",
+   "livello": "🔴",
+   "voci": [
+    "«Tono generale»: una mail tecnica a un cliente chiude con il verdetto e non con la conseguenza, le sigle del cliente non si sciolgono (Cristiano, 21/12/2026)"
+   ]
+  },
+  "google-ads-performance": {
+   "dal": "2026-12-22",
+   "livello": "🟡",
+   "voci": [
+    "Sez. 6: asset ammessi in Demand Gen (sitelink e promozioni sì, moduli per i lead e chiamata no)"
+   ]
+  },
+  "google-cloud": {
+   "dal": "2026-12-22",
+   "livello": "🟡",
+   "voci": [
+    "Sez. 10: panoramica delle quote riletta (fatturazione non iscrive al livello Scaled, rifiuti automatici dal livello Standard, Cost estimator)"
+   ]
+  },
+  "chatgpt-ads-performance": {
+   "dal": "2026-12-22",
+   "livello": "🟡",
+   "voci": [
+    "Sez. 10: policy del 21/12/2026, temi sensibili di salute, legali e finanziari anche posti in generale; elenco esplicito dei contesti brand unsafe e sensibili"
    ]
   }
  },
@@ -1059,7 +1112,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-21",
+  "ultima_lettura": "2026-12-22",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1782,6 +1835,56 @@
     "data": "2026-12-21",
     "mittente": "substack.com",
     "esito": "tre newsletter personali, fuori perimetro"
+   },
+   "1a29c907d2813543": {
+    "data": "2026-12-22",
+    "mittente": "Substack (newsletter di altro autore)",
+    "esito": "saltata: fuori perimetro, podcast di un autore Substack"
+   },
+   "1a29c725df178238": {
+    "data": "2026-12-22",
+    "mittente": "Substack (newsletter di altro autore)",
+    "esito": "saltata: fuori perimetro, newsletter di un autore Substack"
+   },
+   "1a29952e3ab966c7": {
+    "data": "2026-12-21",
+    "mittente": "noreply@ads.google.com",
+    "esito": "saltata: «Suggerimenti personalizzati per risultati migliori», mail commerciale di ottimizzazioni, nessuna novità di prodotto"
+   },
+   "1a298d0660631c64": {
+    "data": "2026-12-21",
+    "mittente": "no-reply@substack.com",
+    "esito": "saltata: notifica nuovo follower"
+   },
+   "1a298d09b085485e": {
+    "data": "2026-12-21",
+    "mittente": "no-reply@substack.com",
+    "esito": "saltata: notifica nuovo abbonato free"
+   },
+   "1a297a060622d6bd": {
+    "data": "2026-12-21",
+    "mittente": "Substack (newsletter di altro autore)",
+    "esito": "saltata: fuori perimetro"
+   },
+   "1a2978327ccba8ff": {
+    "data": "2026-12-21",
+    "mittente": "no-reply@google.com",
+    "esito": "saltata: rivedi le impostazioni dell'Account Google, fuori perimetro"
+   },
+   "1a29782366e3a078": {
+    "data": "2026-12-21",
+    "mittente": "no-reply@accounts.google.com",
+    "esito": "saltata: avviso di sicurezza nuovo accesso, fuori perimetro"
+   },
+   "1a2976a684295a79": {
+    "data": "2026-12-21",
+    "mittente": "Substack (newsletter di altro autore)",
+    "esito": "saltata: fuori perimetro, podcast di un autore Substack"
+   },
+   "giro-2026-12-22-opus-sonnet-5-6": {
+    "data": "2026-12-22",
+    "mittente": "release notes della piattaforma Claude (passo C)",
+    "esito": "segnale: strumenti-ai, fonte ufficiale trovata (Opus 5.6 e Sonnet 5.6 del 21/12/2026)"
    }
   }
  },

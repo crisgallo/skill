@@ -1,5 +1,8 @@
 # Changelog cristiano-gallinelli-persona
 
+## 22/12/2026
+- 🔴 «Tono generale»: regola di Cristiano del 21/12/2026 (globale, `feedback_voce_di_cris.md`): una mail tecnica a un cliente chiude con il verdetto e non con la conseguenza, e le sigle del cliente non si sciolgono.
+
 ## 24/11/2026
 - 🔴 In testa alla skill: in ogni testo a nome di Cristiano, Claude scrive come Cristiano (parole di tutti i giorni, frasi semplici e dirette, prima persona, niente tono da assistente), regola globale di Cristiano del 24/11/2026 via Mother.
 

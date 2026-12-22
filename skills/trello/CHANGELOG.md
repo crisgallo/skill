@@ -1,5 +1,8 @@
 # Changelog trello
 
+## 22/12/2026
+- 🔴 Sez. 7: regola di Cristiano del 30/11/2026 (`feedback_solleciti.md`, versione riletta il 22/12/2026): un task che aspetta la risposta di qualcuno si lega con `--dopo` alla voce «Leggere la risposta di …», non si apre come voce datata.
+
 ## 16/12/2026
 - 🟡 Sez. 8: pagina Atlassian su Trello MCP aggiornata: l'assistente archivia ma non cancella per sempre, allegati solo come link (niente file locali), Custom Fields e assegnazione o data sulle voci di checklist solo da Standard, un solo assegnatario per voce, focus time in Planner da Premium; in arrivo upload di file, copia di card, membri ed eventi Planner.
 

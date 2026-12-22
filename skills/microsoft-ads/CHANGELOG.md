@@ -1,5 +1,11 @@
 # Changelog microsoft-ads
 
+## 22/12/2026
+- 🟡 Sez. 1: soglie della colonna Consent signal (Healthy sopra il 75% degli eventi in sette giorni, Moderate, Missing), pagina riletta il 22/12/2026.
+- 🟡 Sez. 3: etichette AI (Advertiser AI Label) impostate all'import dalle attestazioni di Google Ads, filigrana solo in UE e New York.
+- 🟡 Sez. 8: Customer Match anche da customer data platform collegate, upload solo da inserzionista diretto o rappresentante autorizzato.
+- 🟡 Sez. 9: i titoli RSA non in uscita possono servire come sitelink dello stesso annuncio, suddivisione Serving Placement nel rapporto Asset Performance.
+
 ## 26/11/2026
 - 🟡 Sez. 13: versionamento dell'API Microsoft Advertising con header Api-Revision (blog API, letto il 26/11/2026).
 

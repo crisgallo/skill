@@ -1,5 +1,9 @@
 # Changelog brevo
 
+## 22/12/2026
+- 🟡 Sez. 9: articoli sul consenso al pixel e sul tracciamento anonimo aggiornati il 21/12/2026 (aperture e clic senza consenso salvati senza IP, email ed external ID ma contati nei report; colonne CSV «Anonymized data»).
+- 🟡 Sez. 11: changelog API del 18/12/2026 (cancellazione degli avvisi back in stock via API v3, SDK aggiornati).
+
 ## 19/12/2026
 - 🟡 Sez. 1: articolo degli add-on riscritto: crediti email prepagati da 5.000 a 1 milione senza scadenza e anche senza piano (persi tornando al Free), crediti SMS su tutti i piani e WhatsApp solo Professional ed Enterprise, iscritti push aggiuntivi su Professional, add-on non rimborsabili.
 - 🟡 Sez. 5: plugin WooCommerce documentato alla 4.0.64, testato fino a WordPress 6.8.3, opzione «Import contacts as subscribed» (articolo riletto il 19/12).

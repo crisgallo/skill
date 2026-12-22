@@ -1,5 +1,8 @@
 # Changelog google-cloud
 
+## 22/12/2026
+- 🟡 Sez. 10: panoramica delle quote riletta il 22/12/2026 (fatturazione non iscrive al livello Scaled, rifiuti automatici alle richieste dal livello Standard, Cost estimator).
+
 ## 19/12/2026
 - 🟡 Sez. 4: pagina della prova gratuita riscritta: un credito per cliente, pre-autorizzazione fra 0 e 1 $, credito residuo spendibile dopo l'upgrade entro i 90 giorni originali, dati marcati per la cancellazione nei 30 giorni di grazia, crediti nella colonna «Altri risparmi» del report.
 

@@ -1,5 +1,10 @@
 # Changelog strumenti-ai
 
+## 22/12/2026
+- 🔴 Sez. 1: Claude Opus 5.6 e Sonnet 5.6 (21/12/2026): ID, stessi prezzi dei 5.5, sforzo di default medio, conoscenza a ottobre 2026, ritiro non prima del 21/12/2027, Opus 5.6 con conservazione dati a 30 giorni salvo ZDR; Claude Code 2.1.354 li rende default e riparte da sforzo medio; tabella e intro aggiornate (release notes, modelli, prezzi, ritiri, changelog letti il 22/12/2026).
+- 🟡 Sez. 5: pagina delle sessioni cloud riletta il 22/12/2026 (/big-bets in beta, sessione inattiva mentre aspetta un'approvazione MCP, settings.json letto solo con un repository).
+- 🔴 Sez. 5: regola di Cristiano del 21/12/2026: le ore di get_session sono in UTC, si converte prima di dire da quanto una sessione è ferma; «needs_input» non è un permesso da dare.
+
 ## 19/12/2026
 - 🟡 Sez. 1: pagina prezzi API riorganizzata: colonne della cache (scrittura 5 minuti 1,25×, 1 ora 2×, lettura 0,025-0,1×), residenza dei dati 1,1× con inference_geo, Fable 5.1 e Mythos 5.1 a 10/50; prezzi base invariati.
 

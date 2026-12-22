@@ -5,7 +5,7 @@ description: "Regole operative verificate per usare Trello da project manager: p
 
 # Trello: regole operative
 
-**Ultima verifica delle fonti: 16 dicembre 2026.**
+**Ultima verifica delle fonti: 22 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -187,6 +187,8 @@ Fonti:
 5. **Con clienti e fornitori, corto e cordiale.** Il tu o il lei di sempre; con selezionatori, aziende e persone che Cristiano non conosce **sempre il lei** (Cristiano, 16/11/2026, `feedback_lei_nei_solleciti.md`), firma con nome e cognome. Il sollecito ricorda il punto con la data e il link e dice con un fatto cosa si è fermato; niente rimproveri né insistenza. Il testo lo scrive la chat del progetto e Cristiano lo approva; una mail la mette in bozza Mother, mai spedita; un messaggio LinkedIn lo manda la chat dopo il sì di Cristiano a quel testo. Prima di ogni sollecito si cerca uno scambio già avvenuto col destinatario (Gmail in tutte le cartelle, messaggi LinkedIn, card).
 6. **Ogni sollecito partito va nel registro e sulla card** («ogni sollecito va a finire anche nei commenti della card di trello relativa»): foglio «[Cris] Registro solleciti» con `python3 ~/.claude/bin/registro_solleciti.py aggiungi --data … --chi … --azienda … --progetto … --canale … --domanda … --motivo … --link … --card …`, più un commento sulla card; alla risposta, o al passaggio a «Decidere su», `registro_solleciti.py esito --link … --stato … --esito …`. Le candidature non ci vanno. 📌 **La riga del registro si aggiorna nello stesso turno in cui si legge la risposta o si chiude la voce del sollecito (Cristiano, 20 e 29/11/2026, versione del 29/11 di `feedback_solleciti.md`: «Perchè queste righe non vengono aggiornate?»).** Anche quando la voce che segue (un controllo, una lettura) resta aperta: il 20/11 una risposta arrivata due minuti dopo il sollecito aveva già la sua voce di controllo sulla card, ma il registro era rimasto «In attesa»; il 29/11 la stessa svista su quattro righe. Dal 29/11 la regia legge ogni ora in Gmail i thread delle righe «In attesa» e, se dopo il sollecito c'è una risposta, apre un segnale che blocca la chiusura finché la riga non è aggiornata.
 La rete di sicurezza è la routine della posta: alla prima passata del giorno cerca le mail di Cristiano senza risposta da almeno 5 giorni lavorativi, mandate negli ultimi 60 giorni, e apre il sollecito che una chat ha dimenticato, con le stesse regole. Non è il modo normale: il modo normale è la regola 1.
+
+📌 **Un task che aspetta la risposta di qualcuno non si apre come voce normale con una data: si lega alla voce di lettura della risposta (Cristiano, 30/11/2026, «Sì, installalo», task 1.81; versione del 30/11 di `feedback_solleciti.md`, riletta il 22/12/2026).** Le voci del tipo «… se X dice sì», «quando Y conferma», «dopo la risposta di Z» nascono collegate (`--dopo` in `trello.py nuova`) alla voce «Leggere la risposta di …», quella che porta il sollecito, e lo script le rifiuta altrimenti; escluse le voci di lettura, i solleciti e i «Decidere su …». Il caso: una voce di un e-commerce aperta come task normale con una data mentre la risposta del cliente stava su WhatsApp: nessuno l'ha letta e il task è scivolato per dieci giorni, fino a quando non serviva più.
 
 ## 8. Con cosa si scrive: script, connettore MCP, Chrome, API
 
