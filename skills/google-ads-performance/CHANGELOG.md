@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 23/12/2026
+- 🔴 Sez. 11: logo aziendale per le campagne Shopping (favicon accanto al nome del commerciante, logo gestito in Google Ads e non importato da Merchant Center, un logo per account e uno per campagna, tre strade per aggiungerlo, ripiego senza favicon; PMax automatico), pagina 12497613 riscritta e letta il 23/12/2026.
+
 ## 22/12/2026
 - 🟡 Sez. 6: asset ammessi in Demand Gen (sitelink e promozioni sì, moduli per i lead e chiamata no), pagina 13695777 riletta il 22/12/2026.
 - 🟡 Sez. 7: saperi della regia Mother del 21/12/2026 (connettore: asta e «altri termini» non passano dall'API, da verificare; quota persa per budget con spesa zero è uno stato della strategia di offerta, `BIDDING_STRATEGY_LIMITED` verificato nell'API).

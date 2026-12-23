@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 23/12/2026
+- 🟡 Sez. 9: pagina delle imposte aggiornata (stima delle aliquote che corrispondono all'indirizzo del negozio, posizione predefinita del cliente, suffisso del prezzo sui prodotti variabili), letta il 23/12/2026.
+
 ## 18/12/2026
 - 🔴 Sez. 1: requisiti server WooCommerce cambiati di nuovo il 18/12: WordPress richiesta 7.1 (era 7.0 dal 13/12, 6.9 prima); PHP e database invariati.
 - 🔴 Sez. 2: WooCommerce 11.4 uscita il 17/12/2026, si installa direttamente la 11.4.1 (regressione nella modifica ordini corretta); aggiornamento del database dalla 11.3.x; copertura MCP allargata e AI tools, agentic commerce via UCP con interruttore acceso sui negozi nuovi e checklist di prontezza, filtri a tendina, MPN nativo, checkout senza pagamento preselezionato; non è una patch di sicurezza.

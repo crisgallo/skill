@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 23/12/2026
+- 🟡 Sez. 2: home di ads.openai.com riletta il 23/12/2026 (credito 500 $ ancora esposto, voce «Holiday» non leggibile dal controllo automatico, casi pilota).
+
 ## 22/12/2026
 - 🟡 Sez. 10: policy del 21/12/2026 letta il 22/12/2026: chiarimento sui temi sensibili di salute, legali e finanziari anche posti in generale; elenco esplicito dei contesti brand unsafe e sensibili.
 

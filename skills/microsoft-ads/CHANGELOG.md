@@ -1,5 +1,8 @@
 # Changelog microsoft-ads
 
+## 23/12/2026
+- 🟡 Sez. 13: post sul versionamento dell'API riscritto (SDK aggiornati senza azioni, header obbligatorio per i client custom, proxy da rigenerare), riletto il 23/12/2026.
+
 ## 22/12/2026
 - 🟡 Sez. 1: soglie della colonna Consent signal (Healthy sopra il 75% degli eventi in sette giorni, Moderate, Missing), pagina riletta il 22/12/2026.
 - 🟡 Sez. 3: etichette AI (Advertiser AI Label) impostate all'import dalle attestazioni di Google Ads, filigrana solo in UE e New York.

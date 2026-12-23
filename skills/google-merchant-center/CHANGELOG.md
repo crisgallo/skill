@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 23/12/2026
+- 🟡 Sez. 9: il logo accanto al nome del commerciante sugli annunci Shopping si carica in Google Ads, non in Merchant Center (pagina 12497613 letta il 23/12/2026).
+
 ## 18/12/2026
 - 🟡 Sez. 4: Google for WooCommerce iscrive al CSS di Google nel SEE, un secondo feed crea doppioni, la sincronizzazione spedizioni sostituisce quelle di Merchant Center (documentazione del 18/12).
 - 🟡 Sez. 10: landing non raggiungibile (Couldn't connect / HTTP 5xx, hostname non risolvibile): lista dei prodotti colpiti, ricontrollo dal dettaglio prodotto in Richiede attenzione, fino a 6 ore (pagina 12158123).

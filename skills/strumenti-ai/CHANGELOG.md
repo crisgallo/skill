@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 23/12/2026
+- 🟡 Sez. 3: skill condivise dai colleghi (spente finché non le si accende, già accese solo su Enterprise dopo i controlli automatici); sez. 2: casi di rimborso dei crediti comprati (pagine del centro assistenza lette il 23/12/2026).
+
 ## 22/12/2026
 - 🔴 Sez. 1: Claude Opus 5.6 e Sonnet 5.6 (21/12/2026): ID, stessi prezzi dei 5.5, sforzo di default medio, conoscenza a ottobre 2026, ritiro non prima del 21/12/2027, Opus 5.6 con conservazione dati a 30 giorni salvo ZDR; Claude Code 2.1.354 li rende default e riparte da sforzo medio; tabella e intro aggiornate (release notes, modelli, prezzi, ritiri, changelog letti il 22/12/2026).
 - 🟡 Sez. 5: pagina delle sessioni cloud riletta il 22/12/2026 (/big-bets in beta, sessione inattiva mentre aspetta un'approvazione MCP, settings.json letto solo con un repository).

@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 18 dicembre 2026.**
+**Ultima verifica delle fonti: 23 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -145,6 +145,7 @@ Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagi
 - **Multi-paese:** si aggiungono i paesi nelle impostazioni dell'origine dati, con spedizione per ogni paese nella **stessa valuta dell'offerta**; la conversione automatica di valuta è ammessa ma l'utente capisce che non sei locale; il targeting geografico della campagna deve coprire i paesi dell'origine ([15404838](https://support.google.com/merchants/answer/15404838?hl=en)); `shopping_ads_excluded_country` per escludere un paese dagli annunci ma non dalle schede gratuite ([9837523](https://support.google.com/merchants/answer/9837523?hl=en-GB)).
 - **Prodotti disapprovati:** non servono, e in una PMax la spesa si sposta sul resto del catalogo e sugli altri canali senza alcun avviso di campagna; si controlla la scheda Prodotti della campagna cercando gli stati diversi da "Approvato" ([13359353](https://support.google.com/google-ads/answer/13359353?hl=en)). Un calo del ROAS PMax si legge prima in Merchant Center, poi in Ads.
 - Le regole di struttura PMax e Shopping (gruppi di asset, esclusioni, target) stanno nella skill `google-ads-performance`, sez. 9.
+- 🟡 **Il logo accanto al nome del commerciante sugli annunci Shopping si gestisce in Google Ads, non qui** (pagina [12497613](https://support.google.com/google-ads/answer/12497613?hl=en) di Google Ads, letta il 23/12/2026): il nome esce da Merchant Center, ma un logo caricato in Merchant Center non passa alle campagne; si carica in Google Ads a livello di account o di campagna (1:1, 1200x1200 consigliato, massimo 5.120 kB), nelle Performance Max è automatico; senza logo approvato l'annuncio Shopping mostra il solo nome. Dettaglio in `google-ads-performance`, sez. 11.
 
 ---
 
