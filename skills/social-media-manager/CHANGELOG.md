@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 24/12/2026
+- 🔴 Sez. 5: Business Suite programma fino a 29 giorni e pubblica subito se l'interruttore della data è spento (caso nostro del 22/12/2026, via regia Mother); aggiornata la sez. 12.
+
 ## 22/12/2026
 - 🟡 Sez. 8: sapere della regia Mother del 21/12/2026: i numeri organici e il testo dei commenti si leggono su Business Suite, non dal connettore Meta Ads.
 

@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 24/12/2026
+- 🟡 Sez. 2: aggiornare un plugin con admin-ajax e azione update-plugin, timeout che non vuol dire errore (caso nostro, via regia Mother; azione e nonce confermati sul codice di WordPress il 24/12/2026).
+
 ## 23/12/2026
 - 🟡 Sez. 9: pagina delle imposte aggiornata (stima delle aliquote che corrispondono all'indirizzo del negozio, posizione predefinita del cliente, suffisso del prezzo sui prodotti variabili), letta il 23/12/2026.
 

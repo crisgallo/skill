@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 24/12/2026
+- 🔴 Sez. 5: «Invia email di prova» dall'editor di un'automazione attiva salva e mette online la modifica (caso nostro del 23/12/2026, via regia Mother).
+
 ## 22/12/2026
 - 🟡 Sez. 9: articoli sul consenso al pixel e sul tracciamento anonimo aggiornati il 21/12/2026 (aperture e clic senza consenso salvati senza IP, email ed external ID ma contati nei report; colonne CSV «Anonymized data»).
 - 🟡 Sez. 11: changelog API del 18/12/2026 (cancellazione degli avvisi back in stock via API v3, SDK aggiornati).

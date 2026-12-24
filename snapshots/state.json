@@ -1000,7 +1000,7 @@
   },
   "brevo": {
    "dal": "2026-12-15",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "🟡 Sez. 11: changelog API del 14/12: record associati di fino a 50 record sorgente in una chiamata (identifier_type e identifier ripetuto, errori elencati per identificatore, limit 1-100); SDK Node 6.3.0, PHP 6.1.0, Python 5.2.0 e Rust 1.1.0 con brand kit, HTML in drag-and-drop e wishlist.",
     "🟡 Sez. 11: changelog API del 16/12: chiavi API dei sotto-account gestite dal master (lista, creazione, lettura, modifica, cancellazione; il valore intero della chiave si legge solo alla creazione); ruoli personalizzati assegnabili via API ai sotto-account Enterprise con role_id.",
@@ -1008,7 +1008,8 @@
     "🟡 Sez. 5: plugin WooCommerce documentato alla 4.0.64, testato fino a WordPress 6.8.3, opzione «Import contacts as subscribed» (articolo riletto il 19/12).",
     "🟡 Sez. 11: changelog del 17/12: nessuna quota di archiviazione per la libreria dei contenuti (i 2 e 5 GB non erano applicati), endpoint degli avvisi di prodotto, API dei segmenti con definizione tipizzata; ruoli personalizzati via API datati 09/12.",
     "Sez. 9: aperture e clic senza consenso salvati senza IP, email ed external ID ma contati nei report (articoli aggiornati il 21/12/2026)",
-    "Sez. 11: changelog API del 18/12/2026, cancellazione degli avvisi back in stock via API v3 e SDK aggiornati"
+    "Sez. 11: changelog API del 18/12/2026, cancellazione degli avvisi back in stock via API v3 e SDK aggiornati",
+    "Sez. 5: «Invia email di prova» dall'editor di un'automazione attiva mette online la modifica"
    ]
   },
   "corsa-allenamento-salute": {
@@ -1095,9 +1096,10 @@
   },
   "social-media-manager": {
    "dal": "2026-12-22",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
-    "Sez. 8: sapere Mother del 21/12: numeri organici e testo dei commenti su Business Suite, non dal connettore"
+    "Sez. 8: sapere Mother del 21/12: numeri organici e testo dei commenti su Business Suite, non dal connettore",
+    "Sez. 5: Business Suite programma fino a 29 giorni e pubblica subito se l'interruttore della data è spento"
    ]
   },
   "google-merchant-center": {
@@ -1112,7 +1114,8 @@
    "dal": "2026-12-23",
    "livello": "minore",
    "voci": [
-    "Sez. 9: pagina delle imposte aggiornata (stima delle aliquote per l'indirizzo del negozio, posizione predefinita del cliente, suffisso sui prodotti variabili)"
+    "Sez. 9: pagina delle imposte aggiornata (stima delle aliquote per l'indirizzo del negozio, posizione predefinita del cliente, suffisso sui prodotti variabili)",
+    "Sez. 2: aggiornare un plugin con admin-ajax, timeout che non vuol dire errore"
    ]
   }
  },

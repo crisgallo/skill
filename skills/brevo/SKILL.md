@@ -141,6 +141,9 @@ Cosa serve al piano per un e-commerce (stessa fonte):
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Date nei template delle automazioni.** Un blocco si accende e si spegne per data con `{% if time_now|time_in_location:"Europe/Rome"|date:"2006-01-02" == "…" or … %}` (filtro dentro `if` non documentato ma provato, fuso di Roma rispettato dopo mezzanotte; date col formato di Go). `order_completed` del modulo PrestaShop porta `data.date` come MM-GG-AAAA senza ora; nell'anteprima del template `order_completed` non c'è, si prova con `order_created` (e-commerce, 01-02/12/2026).
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voce del 23/12/2026, ricevuta il 24/12/2026):** caso di un e-commerce (anonimizzato), non documentazione ufficiale; gli articoli Brevo letti il 24/12/2026 non ne parlano.
+- 🔴 **«Invia email di prova» su un'automazione attiva mette online la modifica.** Dall'editor dell'email di un'automazione accesa, il tasto salva anche il codice dell'email vera: la modifica va in produzione in quel momento, anche se la si voleva solo far vedere. **Per una prova prima del via libera non si usa quel tasto sull'email attiva.** Se è già successo: si rimette il codice di prima e nel Log di scenari si guarda se è partita qualche email mentre il blocco era online. Nel caso visto, tre email ripristinate dopo pochi minuti e nessun invio nel mezzo. Osservato sulle email di automazione, non sulle newsletter.
+
 ---
 
 ## 5b. CRM e Sales Platform: deal, pipeline, task, punteggi
