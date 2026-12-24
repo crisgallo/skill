@@ -5,7 +5,7 @@ description: "Regole operative verificate per gestire in organico pagine e profi
 
 # Social media manager (Facebook, Instagram, LinkedIn): regole operative
 
-**Ultima verifica delle fonti: 22 dicembre 2026.**
+**Ultima verifica delle fonti: 19 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 

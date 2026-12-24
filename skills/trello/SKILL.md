@@ -5,7 +5,7 @@ description: "Regole operative verificate per usare Trello da project manager: p
 
 # Trello: regole operative
 
-**Ultima verifica delle fonti: 22 dicembre 2026.**
+**Ultima verifica delle fonti: 16 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 

@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-23",
+  "ultima_lettura": "2026-12-24",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -1028,7 +1028,7 @@
   },
   "trello": {
    "dal": "2026-12-16",
-   "livello": "🔴",
+   "livello": "sostanziale",
    "voci": [
     "🟡 Sez. 8: pagina Atlassian su Trello MCP aggiornata: l'assistente archivia ma non cancella per sempre, allegati solo come link (niente file locali), Custom Fields e assegnazione o data sulle voci di checklist solo da Standard, un solo assegnatario per voce, focus time in Planner da Premium; in arrivo upload di file, copia di card, membri ed eventi Planner.",
     "Sez. 7: un task che aspetta la risposta di qualcuno si lega con --dopo alla voce «Leggere la risposta di …», non si apre come voce datata (Cristiano, 30/11/2026, riletto il 22/12)"
@@ -1043,71 +1043,90 @@
   },
   "strumenti-ai": {
    "dal": "2026-12-22",
-   "livello": "🔴",
+   "livello": "sostanziale",
    "voci": [
     "Sez. 1: Claude Opus 5.6 e Sonnet 5.6 usciti il 21/12/2026 (stessi prezzi dei 5.5, sforzo di default medio, conoscenza a ottobre 2026, Opus 5.6 con conservazione dati a 30 giorni salvo ZDR; Claude Code 2.1.354 li rende default e riparte da sforzo medio)",
     "Sez. 5: le ore di get_session sono in UTC, si converte prima di dire da quanto una sessione è ferma; «needs_input» non è un permesso da dare (Cristiano, 21/12/2026)",
     "Sez. 5: pagina delle sessioni cloud riletta (/big-bets in beta, sessione inattiva mentre aspetta un'approvazione MCP, settings.json letto solo con un repository)",
-    "Sez. 3 e 2: skill condivise dai colleghi e casi di rimborso dei crediti comprati (centro assistenza, 23/12/2026)"
+    "Sez. 3 e 2: skill condivise dai colleghi e casi di rimborso dei crediti comprati (centro assistenza, 23/12/2026)",
+    "Sez. 7: quick write e voce; sez. 1: correzioni su modelli consigliati e fast mode"
    ]
   },
   "cristiano-gallinelli-persona": {
    "dal": "2026-12-22",
-   "livello": "🔴",
+   "livello": "sostanziale",
    "voci": [
     "«Tono generale»: una mail tecnica a un cliente chiude con il verdetto e non con la conseguenza, le sigle del cliente non si sciolgono (Cristiano, 21/12/2026)"
    ]
   },
   "google-ads-performance": {
    "dal": "2026-12-22",
-   "livello": "🔴",
+   "livello": "sostanziale",
    "voci": [
     "Sez. 6: asset ammessi in Demand Gen (sitelink e promozioni sì, moduli per i lead e chiamata no)",
     "Sez. 7: saperi Mother del 21/12 sul connettore Google Ads (asta e «altri termini» non dall'API, da verificare) e sulla quota persa per budget con spesa zero (BIDDING_STRATEGY_LIMITED)",
-    "Sez. 11: logo aziendale per le campagne Shopping (favicon accanto al nome, logo gestito in Google Ads e non importato da Merchant Center, un logo per account e uno per campagna, tre strade per aggiungerlo, senza logo approvato esce il solo nome; nelle PMax automatico), pagina 12497613 riscritta il 23/12/2026"
+    "Sez. 11: logo aziendale per le campagne Shopping (favicon accanto al nome, logo gestito in Google Ads e non importato da Merchant Center, un logo per account e uno per campagna, tre strade per aggiungerlo, senza logo approvato esce il solo nome; nelle PMax automatico), pagina 12497613 riscritta il 23/12/2026",
+    "Sez. 12: dal 04/12/2026 le Performance Max nuove prendono le immagini dal sito di default, anche con le immagini dinamiche spente sull'account"
    ]
   },
   "google-cloud": {
    "dal": "2026-12-22",
-   "livello": "🟡",
+   "livello": "minore",
    "voci": [
-    "Sez. 10: panoramica delle quote riletta (fatturazione non iscrive al livello Scaled, rifiuti automatici dal livello Standard, Cost estimator)"
+    "Sez. 10: panoramica delle quote riletta (fatturazione non iscrive al livello Scaled, rifiuti automatici dal livello Standard, Cost estimator)",
+    "Sez. 11: contatti Security e Technical richiesti oltre i 90 giorni"
    ]
   },
   "chatgpt-ads-performance": {
    "dal": "2026-12-22",
-   "livello": "🟡",
+   "livello": "minore",
    "voci": [
     "Sez. 10: policy del 21/12/2026, temi sensibili di salute, legali e finanziari anche posti in generale; elenco esplicito dei contesti brand unsafe e sensibili",
-    "Sez. 2: home di ads.openai.com riletta (credito 500 $ ancora esposto, voce «Holiday» non leggibile, casi pilota)"
+    "Sez. 2: home di ads.openai.com riletta (credito 500 $ ancora esposto, voce «Holiday» non leggibile, casi pilota)",
+    "Sez. 2: correzione sulla dichiarazione di VistaPrint"
    ]
   },
   "meta-ads-performance": {
    "dal": "2026-12-22",
-   "livello": "🟡",
+   "livello": "minore",
    "voci": [
     "Sez. 7: sapere Mother del 21/12 sul connettore Meta Ads (cosa dà e cosa no, profilo per id)"
    ]
   },
   "social-media-manager": {
    "dal": "2026-12-22",
-   "livello": "🟡",
+   "livello": "minore",
    "voci": [
     "Sez. 8: sapere Mother del 21/12: numeri organici e testo dei commenti su Business Suite, non dal connettore"
    ]
   },
   "google-merchant-center": {
    "dal": "2026-12-23",
-   "livello": "🟡",
+   "livello": "minore",
    "voci": [
-    "Sez. 9: il logo accanto al nome del commerciante sugli annunci Shopping si carica in Google Ads, non in Merchant Center"
+    "Sez. 9: il logo accanto al nome del commerciante sugli annunci Shopping si carica in Google Ads, non in Merchant Center",
+    "Sez. 11: vista unificata dei prezzi e clic delle Promozioni non confrontabili con prima"
    ]
   },
   "wordpress-woocommerce": {
    "dal": "2026-12-23",
-   "livello": "🟡",
+   "livello": "minore",
    "voci": [
     "Sez. 9: pagina delle imposte aggiornata (stima delle aliquote per l'indirizzo del negozio, posizione predefinita del cliente, suffisso sui prodotti variabili)"
+   ]
+  },
+  "prestashop": {
+   "dal": "2026-12-24",
+   "livello": "sostanziale",
+   "voci": [
+    "Sez. 10: Slider Revolution, uscita la versione corretta 6.2.22.6 per PrestaShop 9.x, con installazione pulita"
+   ]
+  },
+  "meta-pixel-capi": {
+   "dal": "2026-12-24",
+   "livello": "sostanziale",
+   "voci": [
+    "Sez. 2: eventi automatici di Meta, rinuncia per singolo dataset"
    ]
   }
  },
@@ -1145,7 +1164,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-23",
+  "ultima_lettura": "2026-12-24",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1922,7 +1941,7 @@
    "1a2a1ecfa920e9db": {
     "data": "2026-12-23",
     "mittente": "noreply@skool.com (AI Builders Club)",
-    "esito": "saltata: digest settimanale della community, fuori perimetro"
+    "esito": "letta per intero il 24/12 (il 23/12 era stata saltata senza leggerla): testo ridotto ai link, nell'anteprima solo una domanda sulla pubblicazione social; niente da integrare"
    },
    "1a2a1b706ad707b2": {
     "data": "2026-12-23",
@@ -1938,6 +1957,36 @@
     "data": "2026-12-22",
     "mittente": "meetings-noreply@google.com",
     "esito": "saltata: record di una riunione Google Meet, fuori perimetro"
+   },
+   "1a2a3a1fefff3cef": {
+    "data": "2026-12-23",
+    "mittente": "info@adworldexperience.it",
+    "esito": "segnale: News-Parade 4-11 e 11-18/12 lette. Fonte ufficiale trovata: meta-pixel-capi (eventi automatici), google-ads-performance (immagini dal sito nelle PMax), google-merchant-center (vista unificata dei prezzi). Non trovata: Smart Bidding Exploration su Shopping in portafoglio dal 18/01/2027, titoli brevi automatici in Merchant Center, preferenza per la qualità dei lead e add-on di chiamata su Meta, annunci lead nativi Google"
+   },
+   "1a2a3daeea4ccc07": {
+    "data": "2026-12-23",
+    "mittente": "noreply@skool.com (AI Builders Club)",
+    "esito": "segnale: strumenti-ai, fonte ufficiale trovata (quick write e voce, 17/12/2026)"
+   },
+   "1a2a486d481e2875": {
+    "data": "2026-12-23",
+    "mittente": "noreply.notifications@trustpilot.com",
+    "esito": "saltata: notifica di una recensione"
+   },
+   "1a2a311e9d2590e5": {
+    "data": "2026-12-23",
+    "mittente": "no-reply@google.com",
+    "esito": "saltata: impostazioni dell'Account Google"
+   },
+   "1a2a310f94e963cb": {
+    "data": "2026-12-23",
+    "mittente": "no-reply@accounts.google.com",
+    "esito": "saltata: avviso di nuovo accesso"
+   },
+   "1a2a253d5ecce3ba": {
+    "data": "2026-12-23",
+    "mittente": "bingwb@microsoft.com",
+    "esito": "saltata: benvenuto in Bing Webmaster Tools per il blog"
    }
   }
  },

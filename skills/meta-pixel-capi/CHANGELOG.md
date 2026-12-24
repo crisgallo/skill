@@ -1,5 +1,8 @@
 # Changelog meta-pixel-capi
 
+## 24/12/2026
+- 🔴 Sez. 2: eventi automatici di Meta (avviso di 30 giorni, rinuncia per singolo dataset, eventi senza valore né valuta, 7 giorni di revisione); data 07/01/2027 da fonti di terzi, da verificare sull'avviso (pagine Meta lette il 24/12/2026).
+
 ## 21/12/2026
 - 🔴 Sez. 9: Shopify dall'11/11/2026 senza più i livelli Standard, Avanzato e Massimo: le installazioni nuove del canale Facebook & Instagram mandano Pixel e CAPI con i dati personali di default, chi aveva Standard o la condivisione spenta resta senza CAPI finché non rimuove e reinstalla il canale; verifica in Gestione eventi (pagina Shopify riscritta, letta il 21/12).
 

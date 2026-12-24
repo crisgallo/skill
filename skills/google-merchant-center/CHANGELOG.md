@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 24/12/2026
+- 🟡 Sez. 11: vista unificata dei prezzi (07/12/2026) e clic del report Promozioni non confrontabili con prima.
+
 ## 23/12/2026
 - 🟡 Sez. 9: il logo accanto al nome del commerciante sugli annunci Shopping si carica in Google Ads, non in Merchant Center (pagina 12497613 letta il 23/12/2026).
 

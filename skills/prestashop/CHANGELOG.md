@@ -1,5 +1,8 @@
 # Changelog prestashop
 
+## 24/12/2026
+- 🔴 Sez. 10: Slider Revolution (CVE-2026-117360), uscita la versione corretta 6.2.22.6 per PrestaShop 9.x; installazione pulita obbligatoria, negozi su versioni precedenti dal fornitore del tema (Friends of Presta, letta il 24/12/2026).
+
 ## 18/12/2026
 - 🔴 Sez. 1 e 3: PrestaShop 9.2.2 uscita il 17/12/2026: falla critica 9.8/10 (GHSA-cw6r-fp2q-93mx) nel profiler Symfony raggiungibile senza login con la modalità debug accesa, su ogni PrestaShop 9 prima della 9.2.2; si aggiorna subito, se il negozio è mai stato in debug esposto si ruotano i segreti di parameters.php e le chiavi API; in attesa dell'aggiornamento debug a No, blocco di /_profiler e /_wdt su Apache, Nginx o Cloudflare; aggiornate anche Smarty, Twig e Symfony con avvisi di sicurezza.
 

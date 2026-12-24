@@ -1,5 +1,8 @@
 # Changelog google-cloud
 
+## 24/12/2026
+- 🟡 Sez. 11: contatti essenziali Security e Technical richiesti a organizzazioni e progetti autonomi oltre i 90 giorni (release notes del 22/12/2026).
+
 ## 22/12/2026
 - 🟡 Sez. 10: panoramica delle quote riletta il 22/12/2026 (fatturazione non iscrive al livello Scaled, rifiuti automatici alle richieste dal livello Standard, Cost estimator).
 

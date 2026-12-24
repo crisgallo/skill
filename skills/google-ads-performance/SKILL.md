@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Google Ads: regole operative
 
-**Ultima verifica delle fonti: 23 dicembre 2026.**
+**Ultima verifica delle fonti: 24 dicembre 2026.**
 
 **Cosa è cambiato (revisione del 20/09/2026, precedente 11/08/2026):**
 
@@ -317,6 +317,8 @@ Solo quello che le fonti verificate sostengono; nessuna soglia numerica inventat
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 12 al 17/11/2026, ricevute il 18/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Video PMax e canale YouTube proposto.** Caricando video in un gruppo di asset PMax il pannello ha proposto come destinazione il canale YouTube di un altro cliente a cui l'utente ha accesso. Si sceglie il canale di archiviazione («Video ad upload channel for <account>», video non in elenco) e dopo il caricamento si controlla il canale su YouTube, perché il pannello non lo mostra (16/11/2026).
+
+- 🔴 **Dal 04/12/2026 le Performance Max nuove prendono le immagini dal sito di default** ([blog Google Ads API, 21/10/2026](https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in), letto il 24/12/2026; [guida ai controlli](https://support.google.com/google-ads/answer/16144436?hl=en)). L'estrazione delle immagini dalla pagina di destinazione nasce accesa su ogni campagna nuova, da pannello, Editor e API, **anche se le immagini dinamiche sono spente a livello di account**: quell'impostazione non protegge più. Le campagne esistenti restano com'erano. Contrasta con la regola degli annunci approvati (sez. 6): montando una PMax si apre l'impostazione della campagna sulle immagini della pagina di destinazione e la si spegne, salvo decisione contraria. Da API è `GENERATE_IMAGE_EXTRACTION` su `OPTED_OUT` in `asset_automation_settings`; quel campo si riscrive intero, quindi si rimandano anche le altre voci o si cancellano.
 
 ## 13. Aprire un account Google Ads per un cliente da zero (verificato il 21/10/2026)
 

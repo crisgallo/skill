@@ -1,5 +1,8 @@
 # Changelog chatgpt-ads-performance
 
+## 24/12/2026
+- 🟡 Sez. 2, correzione: la frase sui visitatori nuovi è del solo VistaPrint, non dei quattro inserzionisti.
+
 ## 23/12/2026
 - 🟡 Sez. 2: home di ads.openai.com riletta il 23/12/2026 (credito 500 $ ancora esposto, voce «Holiday» non leggibile dal controllo automatico, casi pilota).
 

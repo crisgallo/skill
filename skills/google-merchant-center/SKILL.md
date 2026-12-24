@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 23 dicembre 2026.**
+**Ultima verifica delle fonti: 24 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -166,6 +166,7 @@ Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagi
 ## 11. Report in Merchant Center
 
 - 🟡 **Report Prezzi riscritto** ([About Pricing in Merchant Center Analytics, 13798101](https://support.google.com/merchants/answer/13798101?hl=en), dove ora rimanda la vecchia 9626903; riletta il 04/12/2026): in testa la scheda **«How prices affect clicks to your online store»** che riassume quanto traffico portano le strategie di prezzo (**Sale prices, Promotions, Price changes, Automated discounts**), con viste di dettaglio per ognuna e suggerimenti di prezzo di vendita per i prodotti che spostano di più clic e conversioni; la scheda mostra solo le funzioni che l'account usa davvero (senza promozioni o sconti automatici quelle righe non compaiono).
+- 🟡 **Vista unificata dei prezzi, dal 07/12/2026** ([Unified Pricing View, 19029296](https://support.google.com/merchants/answer/19029296?hl=en), letta il 24/12/2026): in Analytics > Prezzi una scheda divide i clic fra prezzi scontati, promozioni, variazioni di prezzo e sconti automatici. ⚠️ **I clic del report Promozioni non si confrontano con prima**: quelli dei badge diversi dalle promozioni (prezzi scontati, cali di prezzo) sono passati alla pagina Prezzi, quindi un calo può essere solo lo spostamento.
 - **Prezzi (Analytics → Prezzi):** benchmark = prezzo medio che tende a vincere più aste, click e conversioni sugli stessi GTIN; senza GTIN valido non c'è benchmark; con conversioni con dati carrello, `cost_of_goods_sold` e `auto_pricing_min_price` arrivano i suggerimenti di prezzo scontato con uplift stimato ([9626903](https://support.google.com/merchants/answer/9626903?hl=en)). Va letto **prima** di alzare un'offerta su un prodotto che perde le aste per prezzo.
 - **Prodotti popolari (best seller):** rango per frequenza di ricerca, fascia di prezzo, in stock/fuori stock, filtrabile per paese e categoria, dati settimanali con 2 settimane di ritardo; report potenziato a giugno 2026, quindi ranghi e copertura prima/dopo non sono confrontabili; i dati non si rivendono né si espongono pubblicamente ([13299535](https://support.google.com/merchants/answer/13299535?hl=en), [annunci](https://support.google.com/merchants/announcements/6192467?hl=en)).
 - 🔴 **Report rendimento cambiati dal 24/08/2026** con ricalcolo retroattivo al 01/07/2026: il traffico affiliato YouTube esce da "Organico" (calo apparente una tantum), le definizioni di click e impressioni organiche YouTube sono state riallineate, il report prodotti Ads include ora PMax, Video, App e Demand Gen (impressioni e click in aumento apparente); in arrivo la dimensione "Rete" ([17103877](https://support.google.com/merchants/answer/17103877?hl=en)). **Confronti anno su anno su questi report: solo da luglio 2026 in poi.**

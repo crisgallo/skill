@@ -1,5 +1,9 @@
 # Changelog strumenti-ai
 
+## 24/12/2026
+- 🟡 Sez. 7: quick write (dettatura in qualsiasi app), voce in 50 lingue e traduzione dal vivo, post del 17/12/2026.
+- 🟡 Sez. 1, correzioni: quattro modelli consigliati e non «sei correnti», consiglio di partenza aggiornato a Opus 5.6, fast mode di Opus 5.6 su entrambe le versioni Google Cloud e non sull'API di Claude.
+
 ## 23/12/2026
 - 🟡 Sez. 3: skill condivise dai colleghi (spente finché non le si accende, già accese solo su Enterprise dopo i controlli automatici); sez. 2: casi di rimborso dei crediti comprati (pagine del centro assistenza lette il 23/12/2026).
 

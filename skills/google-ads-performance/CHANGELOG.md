@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 24/12/2026
+- 🔴 Sez. 12: dal 04/12/2026 le Performance Max nuove estraggono le immagini dal sito di default, anche con le immagini dinamiche spente sull'account (blog Google Ads API, letto il 24/12/2026).
+
 ## 23/12/2026
 - 🔴 Sez. 11: logo aziendale per le campagne Shopping (favicon accanto al nome del commerciante, logo gestito in Google Ads e non importato da Merchant Center, un logo per account e uno per campagna, tre strade per aggiungerlo, ripiego senza favicon; PMax automatico), pagina 12497613 riscritta e letta il 23/12/2026.
 
