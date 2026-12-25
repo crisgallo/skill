@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 25/12/2026
+- 🔴 Sez. 5: corretta la voce del 03/12/2026 sulle misure in Business Suite: il carosello quadrato nei dettagli è un'anteprima, la misura vera si legge su instagram.com, le slide 4:5 non si rifanno quadrate senza aver guardato un carosello uscito (caso nostro del 25/12/2026, via regia Mother).
+
 ## 24/12/2026
 - 🔴 Sez. 5: Business Suite programma fino a 29 giorni e pubblica subito se l'interruttore della data è spento (caso nostro del 22/12/2026, via regia Mother); aggiornata la sez. 12.
 
