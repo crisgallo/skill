@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 25/12/2026
+- 🟡 Sez. 1: output strutturati senza più garanzia di schema su Opus 5.6 e Sonnet 5.6, da controllare nelle app collegate all'API; sez. 4: l'advisor sperimentale di Claude Code si spegne il 05/01/2027 (changelog del 21/12/2026).
+
 ## 24/12/2026
 - 🟡 Sez. 7: quick write (dettatura in qualsiasi app), voce in 50 lingue e traduzione dal vivo, post del 17/12/2026.
 - 🟡 Sez. 1, correzioni: quattro modelli consigliati e non «sei correnti», consiglio di partenza aggiornato a Opus 5.6, fast mode di Opus 5.6 su entrambe le versioni Google Cloud e non sull'API di Claude.

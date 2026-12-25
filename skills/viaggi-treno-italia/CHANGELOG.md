@@ -1,5 +1,8 @@
 # Changelog viaggi-treno-italia
 
+## 25/12/2026
+- 🟡 Sez. 8 e 10: orari Adriabus delle festività (23/12-05/01) e avviso ATAC sugli SMS falsi (lette il 25/12/2026).
+
 ## 10/12/2026
 - 🟡 Sez. 14: sapere via Mother (10/12): gli inviti di Trenitalia nel calendario spariscono, gli eventi del viaggio si creano a mano nel calendario principale e si rileggono.
 

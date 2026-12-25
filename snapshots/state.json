@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-24",
+  "ultima_lettura": "2026-12-25",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -987,7 +987,8 @@
    "dal": "2026-12-10",
    "livello": "minore",
    "voci": [
-    "🟡 Sez. 14: eventi del viaggio creati dalla chat nel calendario principale, gli inviti Trenitalia spariscono (sapere via Mother, 10/12)"
+    "🟡 Sez. 14: eventi del viaggio creati dalla chat nel calendario principale, gli inviti Trenitalia spariscono (sapere via Mother, 10/12)",
+    "Sez. 8 e 10: orari Adriabus delle festività e avviso ATAC sugli SMS falsi"
    ]
   },
   "consent-mode-privacy": {
@@ -1050,7 +1051,8 @@
     "Sez. 5: le ore di get_session sono in UTC, si converte prima di dire da quanto una sessione è ferma; «needs_input» non è un permesso da dare (Cristiano, 21/12/2026)",
     "Sez. 5: pagina delle sessioni cloud riletta (/big-bets in beta, sessione inattiva mentre aspetta un'approvazione MCP, settings.json letto solo con un repository)",
     "Sez. 3 e 2: skill condivise dai colleghi e casi di rimborso dei crediti comprati (centro assistenza, 23/12/2026)",
-    "Sez. 7: quick write e voce; sez. 1: correzioni su modelli consigliati e fast mode"
+    "Sez. 7: quick write e voce; sez. 1: correzioni su modelli consigliati e fast mode",
+    "Sez. 1: output strutturati senza più garanzia di schema sui 5.6; sez. 4: l'advisor sperimentale di Claude Code si spegne il 05/01/2027"
    ]
   },
   "cristiano-gallinelli-persona": {
@@ -1153,7 +1155,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-24",
+  "ultima_lettura": "2026-12-25",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -1976,6 +1978,21 @@
     "data": "2026-12-23",
     "mittente": "bingwb@microsoft.com",
     "esito": "saltata: benvenuto in Bing Webmaster Tools per il blog"
+   },
+   "1a2ac339f7e91274": {
+    "data": "2026-12-25",
+    "mittente": "no-reply@substack.com",
+    "esito": "saltata: nuovo follower"
+   },
+   "1a2a89aa4baef886": {
+    "data": "2026-12-24",
+    "mittente": "notification@facebookmail.com",
+    "esito": "saltata: conferma dell'indirizzo email di un portfolio aziendale Meta, azione di Cristiano"
+   },
+   "1a2a7e1d8e735e79": {
+    "data": "2026-12-24",
+    "mittente": "Substack (newsletter di altro autore)",
+    "esito": "saltata: fuori perimetro"
    }
   }
  },
