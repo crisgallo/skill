@@ -1,5 +1,8 @@
 # Changelog sviluppo-web
 
+## 26/12/2026
+- 🟡 Sez. 2: classi CSS nuove senza contenitore che rompono blocchi vecchi; prova di CSS e JavaScript sulla pagina vera in WebKit prima della messa online (casi nostri del 25-26/12/2026, via regia Mother).
+
 ## 03/12/2026
 - 🟡 Sez. 14: sapere via Mother (03/12): su Safari iOS 100vh supera la parte visibile, si aggiunge 100dvh e si prova sul telefono vero.
 

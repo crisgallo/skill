@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 26/12/2026
+- 🟡 Sez. 6: titolo e autore nel riquadro LinkedIn vengono dall'oEmbed di WordPress, correzione col filtro oembed_response_data e nome utente esposto (caso nostro del 24/12/2026, codice di WordPress letto il 26/12/2026).
+
 ## 24/12/2026
 - 🟡 Sez. 2: aggiornare un plugin con admin-ajax e azione update-plugin, timeout che non vuol dire errore (caso nostro, via regia Mother; azione e nonce confermati sul codice di WordPress il 24/12/2026).
 

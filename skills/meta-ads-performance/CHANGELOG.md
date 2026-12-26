@@ -1,5 +1,8 @@
 # Changelog meta-ads-performance
 
+## 26/12/2026
+- 🔴 Sez. 7: campagne solo Instagram con la Pagina Facebook nascosta, il profilo può non essere selezionabile come identità; controllo in bozza prima del montaggio (caso nostro del 24/12/2026, via regia Mother).
+
 ## 22/12/2026
 - 🟡 Sez. 7: sapere della regia Mother del 21/12/2026 sul connettore Meta Ads (metriche disponibili, `ads_get_ig_media`, cosa non dà, profilo scelto per id).
 

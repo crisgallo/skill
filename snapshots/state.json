@@ -929,7 +929,8 @@
    "livello": "minore",
    "voci": [
     "🟡 24/10: sez. 0: avviso informativo php.net del 23/10/2026 su session upload progress (CVE-2026-115560): nessuna release nuova, la mitigazione session.upload_progress.enabled=0 del 21/10 resta al suo posto",
-    "03/12 🟡 sez. 14: sapere via Mother: su Safari iOS 100vh supera la parte visibile, si aggiunge 100dvh"
+    "03/12 🟡 sez. 14: sapere via Mother: su Safari iOS 100vh supera la parte visibile, si aggiunge 100dvh",
+    "Sez. 2: classi CSS senza contenitore e prova del codice sulla pagina vera"
    ]
   },
   "microsoft-ads": {
@@ -1092,9 +1093,10 @@
   },
   "meta-ads-performance": {
    "dal": "2026-12-22",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
-    "Sez. 7: sapere Mother del 21/12 sul connettore Meta Ads (cosa dà e cosa no, profilo per id)"
+    "Sez. 7: sapere Mother del 21/12 sul connettore Meta Ads (cosa dà e cosa no, profilo per id)",
+    "Sez. 7: campagne solo Instagram con la Pagina Facebook nascosta, controllare in bozza che il profilo sia selezionabile"
    ]
   },
   "social-media-manager": {
@@ -1103,7 +1105,9 @@
    "voci": [
     "Sez. 8: sapere Mother del 21/12: numeri organici e testo dei commenti su Business Suite, non dal connettore",
     "Sez. 5: Business Suite programma fino a 29 giorni e pubblica subito se l'interruttore della data è spento",
-    "Sez. 5, correzione: il carosello quadrato nei dettagli di Business Suite è solo un'anteprima, le slide 4:5 non si rifanno quadrate"
+    "Sez. 5, correzione: il carosello quadrato nei dettagli di Business Suite è solo un'anteprima, le slide 4:5 non si rifanno quadrate",
+    "Sez. 5: Business Suite da computer non programma per un profilo Instagram senza Pagina; su LinkedIn togliere il link dal testo toglie il riquadro",
+    "Sez. 2: limiti di una Pagina Facebook appena creata e cambi di nome su Instagram e LinkedIn"
    ]
   },
   "google-merchant-center": {
@@ -1119,7 +1123,8 @@
    "livello": "minore",
    "voci": [
     "Sez. 9: pagina delle imposte aggiornata (stima delle aliquote per l'indirizzo del negozio, posizione predefinita del cliente, suffisso sui prodotti variabili)",
-    "Sez. 2: aggiornare un plugin con admin-ajax, timeout che non vuol dire errore"
+    "Sez. 2: aggiornare un plugin con admin-ajax, timeout che non vuol dire errore",
+    "Sez. 6: titolo e autore nel riquadro LinkedIn vengono dall'oEmbed"
    ]
   }
  },

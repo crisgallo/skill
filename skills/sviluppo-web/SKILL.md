@@ -56,6 +56,10 @@ Le quattro domande da fare e da mettere nel contratto:
 - **Pagina di manutenzione con codice HTTP 503**, non 200 e non una home "in costruzione": un 503 dice a Google di ripassare, un 200 con "torniamo presto" viene indicizzato.
 - ⛔ **Nessuna modifica diretta ai file di produzione fuori dal repository** ("ho sistemato al volo via FTP"). Al deploy successivo la modifica sparisce e nessuno sa perché il sito è tornato rotto.
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 25-26/12/2026, ricevute il 26/12/2026):** casi e strumenti nostri.
+- 🟡 **CSS: una classe nuova senza contenitore può rompere un blocco vecchio con lo stesso nome.** Caso reale: un avviso nuovo nel carrello ha rotto per quattro giorni una striscia in fondo a un'altra pagina. Allo sviluppatore si chiede, prima della messa online, di cercare le classi che hanno sia una regola senza contenitore sia una dentro un contenitore di pagina; la classe nuova prende un nome suo o sta dentro il suo contenitore. Dopo la messa online **si guarda la pagina intera**, e le altre pagine che usano quella classe, non solo la parte cambiata.
+- 🟡 **Provare CSS e JavaScript sulla pagina vera prima di metterli online.** Il codice nuovo si inietta nella pagina pubblica in WebKit a **360, 393 e 430 px** e su computer, si scorre tutta la pagina per far caricare le immagini e si nascondono banner e pop-up dalla foto. Si guardano scritte sovrapposte, titoli attaccati al testo e schede affiancate di altezza diversa. Il controllo finale resta sul telefono vero, perché WebKit da computer non vede tutti i difetti (sez. 14).
+
 ## 3. DNS e domini: tre fornitori diversi, e l'email che si rompe
 
 **Registrar (chi possiede il dominio), DNS (chi risponde alle query) e hosting (chi serve il sito) sono tre ruoli, spesso tre aziende. Prima di qualunque migrazione si scrive chi è chi, con le credenziali intestate al cliente.** La migrazione che va storta nove volte su dieci non ha rotto il sito: ha rotto la posta.

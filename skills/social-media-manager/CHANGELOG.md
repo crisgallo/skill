@@ -1,5 +1,9 @@
 # Changelog social-media-manager
 
+## 26/12/2026
+- 🔴 Sez. 5: Business Suite da computer non apre il compositore per un profilo Instagram senza Pagina; su LinkedIn cancellare il link dal testo di un post programmato toglie il riquadro (prove nostre del 24/12/2026, via regia Mother).
+- 🟡 Sez. 2: limiti di una Pagina Facebook appena creata (nome, nome utente, post della foto) e cambi di nome su Instagram e LinkedIn.
+
 ## 25/12/2026
 - 🔴 Sez. 5: corretta la voce del 03/12/2026 sulle misure in Business Suite: il carosello quadrato nei dettagli è un'anteprima, la misura vera si legge su instagram.com, le slide 4:5 non si rifanno quadrate senza aver guardato un carosello uscito (caso nostro del 25/12/2026, via regia Mother).
 

@@ -133,6 +133,9 @@ Fonte principale: [hardening](https://developer.wordpress.org/advanced-administr
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voce del 23/11/2026, ricevuta il 25/11/2026):** casi reali su siti di Cristiano (Il Collettivo), non documentazione ufficiale; valgono finché una versione nuova non li smentisce.
 - **Redirection confronta la query in modo esatto.** Una regola 301 da `/insider/<slug>/` a `/#insider` funziona sull'URL nudo, ma lo stesso URL con una query aggiunta (`?utm_source=…`, `?fbclid=…`) risponde **404**: un link con UTM o fbclid verso una pagina rediretta così finisce su un 404 pur avendo la regola. Nel plugin l'opzione per ignorare o passare la query esiste ma non è stata provata [DA VERIFICARE]: dopo ogni regola si testa con `curl -I` anche l'URL con una query finta (Il Collettivo, 23/11/2026).
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 24/12/2026, ricevute il 26/12/2026):** caso nostro, riletto nel Post Inspector dopo la correzione.
+- 🟡 **Titolo e autore sbagliati nel riquadro di LinkedIn: arrivano dall'oEmbed, non dai meta.** Condividendo la home, il riquadro mostrava «Home» e il nome di chi aveva creato la pagina, anche con i meta a posto. Il [codice di WordPress](https://github.com/WordPress/WordPress/blob/master/wp-includes/embed.php), letto il 26/12/2026, lo conferma: l'oEmbed espone il titolo della pagina e il **nome visualizzato dell'autore**. Lo sviluppatore li corregge col filtro `oembed_response_data` in `functions.php` del tema child, limitato alla home; poi si svuota la cache, si rilegge l'oEmbed da fuori e si ripassa l'URL nel Post Inspector di LinkedIn. ⚠️ Se il nome visualizzato coincide con quello di accesso, l'oEmbed lo rende pubblico: nel controllo di un sito si guardano anche titolo e autore, non solo i meta.
+
 ---
 
 ## 7. Tracciamento su WordPress: GTM, dataLayer, consenso, cache
