@@ -1,5 +1,8 @@
 # Changelog google-cloud
 
+## 26/12/2026
+- 🔴 Sezione BigQuery: avviso di limite superato sull'export GA4, pausa dopo 6 giorni consecutivi o subito se lo sforamento è forte, e cosa fare (email di servizio del 25/12/2026 e pagina 9823238).
+
 ## 24/12/2026
 - 🟡 Sez. 11: contatti essenziali Security e Technical richiesti a organizzazioni e progetti autonomi oltre i 90 giorni (release notes del 22/12/2026).
 

@@ -9,7 +9,7 @@ Per ogni URL citato in skills/*/SKILL.md scarica la pagina, toglie script, stili
 normalizza gli spazi e calcola un hash. Firma = insieme degli hash delle frasi; cambiata = almeno 3 frasi e il 5% diverse.
 Lo stato tiene anche il codice HTTP: 403/404/timeout sono "non leggibili", non "cambiati".
 """
-import concurrent.futures as cf, hashlib, json, os, re, ssl, sys, time, urllib.request, urllib.error
+import concurrent.futures as cf, gzip, hashlib, json, os, re, ssl, sys, time, urllib.request, urllib.error
 from datetime import date
 from html.parser import HTMLParser
 
@@ -59,7 +59,10 @@ def fetch(u):
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (skill-snapshot)","Accept-Language":"en-US,en;q=0.9"})
     try:
         with urllib.request.urlopen(req,timeout=25,context=ctx) as r:
-            body=r.read(2_000_000).decode(r.headers.get_content_charset() or "utf-8","replace")
+            raw=r.read(2_000_000)
+            # alcuni server mandano gzip anche se non richiesto: senza decompressione le frasi sono rumore
+            if raw[:2]==b"\x1f\x8b": raw=gzip.decompress(raw)
+            body=raw.decode(r.headers.get_content_charset() or "utf-8","replace")
             code=r.status
             if m:
                 try: body=json.loads(body)["article"]["body"]
