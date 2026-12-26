@@ -5,7 +5,7 @@ description: "Regole operative verificate di grafica e web design per chi commis
 
 # Grafica e web design: regole operative
 
-**Ultima verifica delle fonti: 6 dicembre 2026.**
+**Ultima verifica delle fonti: 26 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -68,6 +68,15 @@ description: "Regole operative verificate di grafica e web design per chi commis
 - **Favicon** ([Google, 28/08/2026](https://developers.google.com/search/docs/appearance/favicon-in-search)): quadrata, almeno 8×8 ma **consigliata sopra 48×48 px** (multipli di 48), una per hostname, URL stabile, `<link rel="icon">` in home, raggiungibile da Googlebot; deve rappresentare il brand. Set completo: `.ico` legacy, PNG 32 e 192, SVG, `apple-touch-icon` 180 px (regola empirica per le dimensioni Apple, `[DA VERIFICARE]`).
 - **Specifiche delle creatività pubblicitarie e dei post**: stanno nelle skill di piattaforma e non si copiano qui. Meta: 9:16 a 1440×2560 e 4:5 a 1440×1800, 30 MB, aree di sicurezza 14% / 35% / 6% (`meta-ads-performance` sez. 6). LinkedIn: 1200×628, 1200×1200, 720×900, caroselli 2-10 schede (`linkedin-ads`). Google: 1200×628, 1200×1200, 960×1200, 5 MB, niente testo sovrapposto sugli asset di ricerca (`google-ads-performance` sez. 6 e 9).
 
+🔴 **Immagini e video fatti con l'IA: quando si dichiarano.** L'articolo 50 del regolamento (UE) 2024/1689 si applica dal **02/08/2026** ([testo](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50); [orientamenti della Commissione C/2026/6005](http://publications.europa.eu/resource/oj/C_202606005.ENG), Gazzetta ufficiale del 12/11/2026, letti il 26/12/2026). Non è una consulenza legale.
+- **Vale anche per gli oggetti**, beni di consumo compresi, se l'immagine sembra vera e non lo è.
+- **Si dichiara** l'immagine di prodotto generata che può far sbagliare su aspetto, caratteristiche o uso; l'influencer sintetico; le persone finte che usano il prodotto. Per questi casi il regime più leggero delle opere creative non vale.
+- **Di solito non serve** per correzione del colore, estensione o cambio dello sfondo a fini estetici, composizione di prodotti veri, ridimensionamento. La valutazione resta caso per caso.
+- **L'etichetta si deve vedere o sentire senza strumenti**: la marcatura nascosta del fornitore non basta, e nemmeno la dicitura che Meta mette da sola (`meta-ads-performance` sez. 6).
+- **Testi**: gli esempi della Commissione lasciano fuori i testi pubblicitari e le schede prodotto, **tranne quelli con affermazioni su salute, sicurezza o sostenibilità**. Quelli possono rientrare nell'obbligo, che cade se una persona competente li rivede nel merito e qualcuno ne risponde: una rilettura ortografica non basta. In pratica su un prodotto per la salute il testo passa sempre da una persona e si annota chi e quando; se dopo ci rimette mano l'IA, la revisione si rifà.
+- I contenuti pubblicati prima del 02/08/2026 non si etichettano a posteriori. Il rinvio al 02/12/2026 riguarda solo la marcatura tecnica dei fornitori.
+- **In pratica**: confezione e prodotto sono foto vere, l'IA si usa per lo sfondo; nel brief si scrive cosa è generato e chi lo ha deciso.
+
 ## 6. Le prestazioni sono un vincolo di design
 
 - Un intervento si accetta sui **Core Web Vitals sul campo al 75° percentile**, mobile e desktop separati: **LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1** ([web.dev/vitals, 31/10/2024](https://web.dev/articles/vitals)). Il dettaglio di come si leggono sta in `sviluppo-web` sez. 6.
@@ -102,6 +111,7 @@ description: "Regole operative verificate di grafica e web design per chi commis
 - 📌 **Slide e documento sorgente** (chat Cowork del 03/07/2026, progetto Palabra, `feedback_slide_gdoc_coherence.md`): una slide non è verificata finché non combacia col documento da cui nasce: tesi, meccanismo causale (chi fa cosa), numeri, esempi, terminologia. Di norma è la slide che si allinea al documento; se sbaglia il documento si dice a Cristiano e decide lui.
 - 📌 **Parlato e slide** (06/07/2026, `feedback_scaletta_aderenza_slide.md`): ciò che il relatore dice tiene un filo diretto con ciò che il pubblico vede; le frasi chiave stampate sulla slide si pronunciano o si richiamano; il materiale in più si sposta sulla slide che lo mostra, non si taglia il claim che è già a schermo.
 - Regole empiriche per le slide: un'idea per slide, titolo che è una frase e non un'etichetta, corpo minimo 24 pt in sala, contrasto come sul web, un grafico per slide con il messaggio nel titolo, niente muri di bullet, immagini a tutta slide invece di clip art. Per i grafici vale la regola della skill `looker-studio`: una fonte per numero, niente dati provvisori.
+- 🟡 **Sottotitoli in ogni video, riletti a mano** (pratica di un'agenzia), dentro l'area sicura del formato. Quelli automatici sbagliano nomi di prodotto e dosi: con prodotti regolati una parola sbagliata è un'affermazione non approvata ([articolo](https://loopsrl.agency/blog/creativita/migliora-video-con-i-sottotitoli/), 01/10/2024).
 
 ## 11. Brief a un grafico e controllo della consegna
 
@@ -116,6 +126,8 @@ description: "Regole operative verificate di grafica e web design per chi commis
 6. I file sorgente sono modificabili e nominati; il logo è in SVG; le licenze delle immagini sono documentate.
 7. Ciò che verrà pubblicato ha i Core Web Vitals entro soglia in anteprima (Lighthouse) e un controllo automatico di accessibilità senza errori.
 8. Tutto ciò che è «quasi uguale» al brand kit è un errore: colori, pesi e spazi si confrontano con i valori scritti, non a occhio.
+- 🟡 **Diritti su quello che si monta** (pratica di un'agenzia): meme, spezzoni di TV, video presi dai social e musica entrano solo con il diritto d'uso **per la pubblicità**; la ricevuta si chiede alla consegna, come per font e immagini stock ([articolo](https://loopsrl.agency/blog/creativita/creative-sbagliate/), 28/08/2024).
+- 🔴 **Nel brief si scrive cosa è fatto con l'IA** e chi lo ha deciso: serve a sapere se va dichiarato (sez. 5).
 
 ## 12. Cosa non fare mai
 

@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 24 dicembre 2026.**
+**Ultima verifica delle fonti: 26 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -30,6 +30,7 @@ Merchant Center cambia nomi di menu, attributi obbligatori e date di enforcement
 - **Ordine di sincronizzazione:** prima si aggiorna il sito, poi il feed (via API subito dopo, o fetch programmato a ridosso). Feed prima del sito = mismatch garantito ([14916353](https://support.google.com/merchants/answer/14916353?hl=en)).
 - Dopo la correzione: la nuova richiesta di verifica del sito richiede **fino a 12 ore** e nel frattempo non se ne può inviare un'altra; il recrawl dei prodotti arriva "nelle ore o nei giorni successivi" ([6098334](https://support.google.com/merchants/answer/6098334?hl=en)). Il crawl budget si alza da Search Console ([15621352](https://support.google.com/merchants/answer/15621352?hl=en)).
 - ⚠️ Prezzo in Italia **IVA inclusa**; l'attributo `tax` è solo per USA/Canada e in UE non si usa ([7052112](https://support.google.com/merchants/answer/7052112?hl=en)).
+- 🔴 **Etichetta del prezzo scontato, i requisiti per l'Italia** ([9017019](https://support.google.com/merchants/answer/9017019?hl=en), riletta il 26/12/2026), per schede gratuite e annunci Shopping: sconto **sopra il 5% e sotto il 90%**; prezzo pieno praticato per almeno **30 giorni, anche non di fila, negli ultimi 200**; i due prezzi visibili sulla pagina e, per gli annunci Shopping, anche nei microdati e uguali al feed. Google consiglia sconti di non più di 30 giorni e non garantisce l'etichetta nemmeno con tutto a posto. È il requisito dell'etichetta, **non la regola italiana sul prezzo più basso degli ultimi 30 giorni, che resta**.
 
 ---
 
@@ -80,7 +81,7 @@ Fonte: [specifica dati prodotto (7052112)](https://support.google.com/merchants/
 | Attributo | Regola |
 |---|---|
 | `id` | max 50 caratteri, unico e **stabile nel tempo**: cambiarlo azzera lo storico del prodotto in Ads |
-| `title` "Titolo" | max 150; coerente con la pagina; per le varianti include colore/taglia |
+| `title` "Titolo" | max 150, ma **di solito se ne leggono 70 o meno**: marca, prodotto, formato e quantità all'inizio; niente prezzi, sconti, spedizione o nome dell'azienda ([6324415](https://support.google.com/merchants/answer/6324415?hl=en), riletta il 26/12/2026); coerente con la pagina; per le varianti include colore/taglia |
 | `description` "Descrizione" | max 5.000; coerente con la pagina |
 | `link` | dominio verificato, https, niente interstitial, URL della variante |
 | `image_link` "Link immagine" | **min 500×500 px con enforcement dal 31/01/2027**, avvisi già dal 14/04/2026; niente testo promozionale, watermark, bordi |
@@ -93,7 +94,7 @@ Fonte: [specifica dati prodotto (7052112)](https://support.google.com/merchants/
 | `item_group_id`, `is_bundle`, `multipack` | **obbligatori in Italia** quando esistono varianti, bundle o multipack |
 | `certification` | obbligatorio per i prodotti con etichetta energetica UE: `EC:EPREL:<codice>`; `energy_efficiency_class` non vale per l'UE |
 | `google_product_category` | ID o percorso della tassonomia Google; decide policy e formati |
-| `product_type` "Tipo di prodotto" | max 750; percorso proprio (`Casa > Cucina > Pentole`), è quello che si usa per i gruppi in Ads |
+| `product_type` "Tipo di prodotto" | max 750; percorso proprio (`Casa > Cucina > Pentole`), è quello che si usa per i gruppi in Ads. Pratica di un'agenzia: stesso albero e stessa profondità delle categorie mandate a GA4, così i rapporti si incrociano ([articolo](https://loopsrl.agency/blog/google-ads/come-creare-feed-di-prodotti/), 18/08/2022) |
 | `custom_label_0..4` | 5 etichette, fino a 1.000 valori ciascuna per account, 1-100 caratteri; compaiono in Ads in 24-48 ore ([6275295](https://support.google.com/google-ads/answer/6275295?hl=en)) |
 | `video_link` | nuovo 2026: validazione tecnica dal 14/04/2026, pubblicazione e avvisi di qualità dal 30/06/2026 |
 | `minimum_order_value`, `handling_cutoff_time` | nuovi dal 14/04/2026; **obbligatori dal 30/09/2026 in SEE/UK/CH per i prodotti con ritiro in negozio** insieme a `pickup_cost` (sez. 7) |
@@ -102,6 +103,7 @@ Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagi
 
 - 🔴 **Dal 14/01/2027 Google accende da solo i «miglioramenti automatici dell'immagine» sugli account** (email di servizio Merchant Center del 14/12/2026 a Cristiano, confermata sulla pagina [About automatic image improvements](https://support.google.com/merchants/answer/9242973), letta il 15/12/2026). La funzione prova a portare le immagini sotto i 500×500 px alla dimensione richiesta e a togliere sovrapposizioni promozionali senza cambiare l'aspetto del prodotto, con un controllo di qualità prima di pubblicare; l'upscaling è in distribuzione graduale. L'interruttore sta in **Prodotti e negozio → Prodotti → scheda Automazioni → Miglioramenti automatici dell'immagine → Visualizza dettagli**; i sotto-account di un multi-account possono ereditare l'impostazione dell'account principale. Cosa fare: 1) decidere **prima del 14/01** se lasciarlo acceso, account per account se se ne gestiscono più d'uno; 2) non fidarsi che risolva tutto: le immagini che non si possono migliorare vanno **sostituite a mano entro il 31/01/2027**, altrimenti il prodotto si disapprova; 3) per avere il controllo sul risultato c'è Product Studio, gratuito, che alza la risoluzione e toglie gli sfondi.
 - 🔴 **Le immagini prodotto si possono scaricare in originale, metadati compresi** (pagina [image_link](https://support.google.com/merchants/answer/6324350?hl=en), sezione nuova «Original image downloads and embedded metadata», letta il 15/12/2026): per trasparenza dei contenuti gli utenti delle superfici Shopping di Google **possono scaricare il file originale** delle immagini prodotto, servito così com'è stato fornito (feed, caricamento in Merchant Center o crawl del sito), **con tutti i metadati incorporati**: EXIF, modello di fotocamera o dispositivo, autore e copyright, provenienza IA (C2PA, IPTC). Vale anche per le immagini **già caricate**. Due regole: **i metadati di provenienza o dichiarazione IA non si rimuovono** dalle immagini generate; tutto il resto che non si vuole esporre (dati del fotografo, del dispositivo, coordinate) **si toglie dai file prima di caricarli** o di renderli raggiungibili a Google. Da mettere nel brief al fotografo e nel controllo del feed.
+- 🟡 **L'ordine delle parole nel titolo** (pratica di un'agenzia) si sceglie guardando i termini di ricerca che hanno già convertito; con prodotti regolati si usano solo parole che stanno sulla scheda (regola di Cristiano).
 
 ---
 

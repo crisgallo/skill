@@ -43,6 +43,13 @@ description: "Regole operative per costruire e controllare i conti di marketing 
 - **Valore attuale.** Un euro fra n anni vale oggi 1 / (1 + r)^n, con r il tasso che il cliente usa per il costo del capitale (si chiede, non si inventa; in mancanza si mostra il conto con due tassi). Serve a confrontare un investimento che paga subito con uno che paga fra due anni e a sgonfiare i CLTV a lungo termine.
 - **Mix e base.** Un margine medio che scende può dipendere dal mix di prodotti e non dai prezzi; un tasso di conversione che sale può dipendere dal mix di traffico. Prima di spiegare una variazione si scompone in effetto mix ed effetto a parità di mix.
 
+🟡 **Conti dell'e-commerce, spunti da un'agenzia** (via regia Mother, 26/12/2026; le formule sono rifatte da noi, le soglie dell'agenzia non sono regole):
+- **MER, nCAC, aMER.** MER = ricavi netti del negozio / tutta la spesa pubblicitaria. nCAC = spesa / clienti nuovi. aMER = ricavi da clienti nuovi / spesa. Stanno sopra i ROAS dei pannelli, che si sovrappongono, ma non dicono quale canale ha prodotto la vendita. aMER gira con definizioni diverse: si scrive sempre la formula. Una linea fuori dall'obiettivo si toglie sia dai ricavi sia dalla spesa. Non stanno nella stessa tabella dei dati dei pannelli ([1](https://loopsrl.agency/blog/digital-strategy/mer-vs-roas/), 10/06/2026 · [2](https://loopsrl.agency/blog/digital-strategy/kpi-da-monitorare/), 04/12/2024).
+- **Tetto di costo per ordine.** Ricavo senza IVA e sconti, meno merce, preparazione, spedizione a carico, commissioni e resi stimati (una volta sola), meno il margine che si vuole tenere: quello che resta è il massimo pagabile per un ordine. **MER obiettivo = ricavo netto / tetto.** Prima si guarda se il valore inviato dal tag comprende IVA e spedizione: ROAS e pareggio si confrontano sulla stessa base ([articolo](https://loopsrl.agency/blog/digital-strategy/audit-black-friday/), 26/11/2026).
+- **Una promozione si giudica sul margine per sessione** = tasso di conversione × margine per ordine. Da 1,6% × 40 € = 0,64 € a 2% × 28 € = 0,56 €: la conversione sale e si guadagna meno ([articolo](https://loopsrl.agency/blog/digital-strategy/strategia-multicanale/), 14/10/2026).
+- **Da dove sale il costo per ordine** = CPM / (1000 × CTR × tasso di conversione), con CTR e conversione in decimali. Dice quale dei tre fattori si è mosso, non perché ([articolo](https://loopsrl.agency/blog/digital-strategy/kpi-dellecommerce-business/), 23/12/2026).
+- **Alzare lo scontrino prima di scontare.** Con poco margine si provano prima confezioni multiple e soglia di spedizione gratuita. La soglia si calcola poco sopra il valore d'ordine **più frequente**, non sulla media, e si controlla il margine dopo la spedizione ([1](https://loopsrl.agency/blog/digital-strategy/fare-promozioni/), 31/01/2024 · [2](https://loopsrl.agency/blog/digital-strategy/upsell-e-cross-sell/), 13/12/2023).
+
 ---
 
 ## 3. Percentuali: dove si sbaglia sempre
@@ -68,6 +75,7 @@ Fonte di convenzione: Eurostat, [Percentage point](https://ec.europa.eu/eurostat
 - **Soglia di decisione.** Un test o un pilota si fa quando il costo di provare è inferiore al valore atteso dell'informazione che dà: un A/B che costa due settimane di traffico su un sito con 300 visite non può dare informazione (`statistico` sez. 3) e non vale il suo costo.
 - **Probabilità piccole e numeri grandi.** Un evento «all'1%» su 10.000 ordini al mese sono 100 ordini: la probabilità va sempre moltiplicata per il volume prima di dirla trascurabile.
 - **Indipendenza.** Le probabilità si moltiplicano solo per eventi indipendenti: le conversioni di due canali che condividono lo stesso pubblico non lo sono, e l'attribuzione li conta due volte.
+- 🟡 **Scosse da dare al piano prima di alzare la spesa** (pratica di un'agenzia): costo per cliente +20%, margine -5 punti, riacquisto più basso, CPM +30% sul canale principale. Se una sola scossa manda la cassa in rosso il budget non si alza. Le misure sono convenzioni: si adattano allo storico ([articolo](https://loopsrl.agency/blog/digital-strategy/acquisire-clienti-in-perdita/), 16/06/2026).
 
 ---
 
@@ -96,6 +104,7 @@ Da fare in ordine, su ogni tabella e su ogni frase con un numero.
 8. **Il segno**: un risparmio scritto come costo, un margine negativo scritto come positivo, una variazione calcolata al contrario (nuovo meno vecchio, diviso il vecchio).
 9. **Rifare il conto per un'altra strada**: il break-even in unità moltiplicato per il prezzo deve dare il break-even in fatturato; il ROAS di pareggio moltiplicato per il margine deve dare 1.
 10. **Chiedere all'incertezza**: il numero ha un intervallo? Se no, lo dice la `statistico` o lo si dichiara.
+- 🟡 **Verifica del budget al contrario** (pratica di un'agenzia): ordini voluti / tasso di conversione = sessioni; sessioni / quota di clic che diventa visita = clic; clic × CPC = spesa. Se la spesa supera il budget, l'obiettivo non sta in piedi. Costi e conversione si prendono dallo stesso mese degli anni prima, non da novembre e dicembre ([articolo](https://loopsrl.agency/blog/digital-strategy/il-budget-per-advertising/), 20/12/2023).
 
 ---
 

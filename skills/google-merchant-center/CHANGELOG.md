@@ -1,5 +1,9 @@
 # Changelog google-merchant-center
 
+## 26/12/2026
+- 🔴 Sez. 1: requisiti dell'etichetta del prezzo scontato in Italia (5-90%, 30 giorni su 200, microdati per Shopping).
+- 🟡 Sez. 5: primi 70 caratteri del titolo e product_type allineato a GA4 (via regia Mother, task 2.66, pagine rilette il 26/12/2026).
+
 ## 24/12/2026
 - 🟡 Sez. 11: vista unificata dei prezzi (07/12/2026) e clic del report Promozioni non confrontabili con prima.
 

@@ -917,11 +917,12 @@
   },
   "grafica-web-design": {
    "dal": "2026-10-17",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "🟡 17/10: sez. 9: carta intestata di Cristiano (regola del 16/10): strumento, font e colori dell'identità del blog",
     "13/11 🟡 sez. 2: CSS Color 4, CRD del 12/11/2026",
-    "06/12 🟡 sez. 3: sapere via Mother: glifo € impastato in Rubik Black ed ExtraBold, si prende da Rubik Bold"
+    "06/12 🟡 sez. 3: sapere via Mother: glifo € impastato in Rubik Black ed ExtraBold, si prende da Rubik Bold",
+    "Sez. 5 e 11: quando si dichiarano immagini, video e testi fatti con l'IA"
    ]
   },
   "sviluppo-web": {
@@ -1011,7 +1012,8 @@
     "🟡 Sez. 11: changelog del 17/12: nessuna quota di archiviazione per la libreria dei contenuti (i 2 e 5 GB non erano applicati), endpoint degli avvisi di prodotto, API dei segmenti con definizione tipizzata; ruoli personalizzati via API datati 09/12.",
     "Sez. 9: aperture e clic senza consenso salvati senza IP, email ed external ID ma contati nei report (articoli aggiornati il 21/12/2026)",
     "Sez. 11: changelog API del 18/12/2026, cancellazione degli avvisi back in stock via API v3 e SDK aggiornati",
-    "Sez. 5: «Invia email di prova» dall'editor di un'automazione attiva mette online la modifica"
+    "Sez. 5: «Invia email di prova» dall'editor di un'automazione attiva mette online la modifica",
+    "Sez. 3 e references: contenuto e ordine dei flussi, domande nel modulo"
    ]
   },
   "corsa-allenamento-salute": {
@@ -1041,7 +1043,8 @@
    "dal": "2026-12-17",
    "livello": "minore",
    "voci": [
-    "🟡 Sez. 11: lo stesso parametro registrabile due volte come dimensione personalizzata, ambito Utente e ambito Evento con nomi diversi senza toccare il tag; prima si verifica su quali eventi il parametro arriva (sapere via Mother, 15/12)."
+    "🟡 Sez. 11: lo stesso parametro registrabile due volte come dimensione personalizzata, ambito Utente e ambito Evento con nomi diversi senza toccare il tag; prima si verifica su quali eventi il parametro arriva (sapere via Mother, 15/12).",
+    "Sez. 6: quando il traffico finisce in Paid Social"
    ]
   },
   "strumenti-ai": {
@@ -1070,7 +1073,10 @@
     "Sez. 6: asset ammessi in Demand Gen (sitelink e promozioni sì, moduli per i lead e chiamata no)",
     "Sez. 7: saperi Mother del 21/12 sul connettore Google Ads (asta e «altri termini» non dall'API, da verificare) e sulla quota persa per budget con spesa zero (BIDDING_STRATEGY_LIMITED)",
     "Sez. 11: logo aziendale per le campagne Shopping (favicon accanto al nome, logo gestito in Google Ads e non importato da Merchant Center, un logo per account e uno per campagna, tre strade per aggiungerlo, senza logo approvato esce il solo nome; nelle PMax automatico), pagina 12497613 riscritta il 23/12/2026",
-    "Sez. 12: dal 04/12/2026 le Performance Max nuove prendono le immagini dal sito di default, anche con le immagini dinamiche spente sull'account"
+    "Sez. 12: dal 04/12/2026 le Performance Max nuove prendono le immagini dal sito di default, anche con le immagini dinamiche spente sull'account",
+    "Sez. 9, correzione: con lo Smart Bidding gli aggiustamenti di offerta non valgono, salvo -100% sul dispositivo",
+    "Sez. 1, 4, 6, 7, 12: priorità fra Search e Performance Max, esclusione di brand, testi automatici e URL finale accesi di default, parole escluse, date di conversione, esclusione dei dati, targeting ottimizzato, salute e pubblici",
+    "Sez. 2, 4, 9 e references: stagionalità, tetto di CPC, limiti dei testi, conto alla rovescia, pratiche di un'agenzia"
    ]
   },
   "google-cloud": {
@@ -1096,7 +1102,9 @@
    "livello": "sostanziale",
    "voci": [
     "Sez. 7: sapere Mother del 21/12 sul connettore Meta Ads (cosa dà e cosa no, profilo per id)",
-    "Sez. 7: campagne solo Instagram con la Pagina Facebook nascosta, controllare in bozza che il profilo sia selezionabile"
+    "Sez. 7: campagne solo Instagram con la Pagina Facebook nascosta, controllare in bozza che il profilo sia selezionabile",
+    "Sez. 5 e 6: vincoli veri di Advantage+ audience, pubblici legati alla salute bloccati, voci di Advantage+ Creative che toccano il testo",
+    "Sez. 2, 5, 6, 7, 9: value rules, limiti per gruppo, punteggio di opportunità, integratori dimagranti ai maggiorenni, pratiche di un'agenzia"
    ]
   },
   "social-media-manager": {
@@ -1112,10 +1120,11 @@
   },
   "google-merchant-center": {
    "dal": "2026-12-23",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "Sez. 9: il logo accanto al nome del commerciante sugli annunci Shopping si carica in Google Ads, non in Merchant Center",
-    "Sez. 11: vista unificata dei prezzi e clic delle Promozioni non confrontabili con prima"
+    "Sez. 11: vista unificata dei prezzi e clic delle Promozioni non confrontabili con prima",
+    "Sez. 1 e 5: requisiti dell'etichetta del prezzo scontato in Italia, primi 70 caratteri del titolo"
    ]
   },
   "wordpress-woocommerce": {
@@ -1125,6 +1134,27 @@
     "Sez. 9: pagina delle imposte aggiornata (stima delle aliquote per l'indirizzo del negozio, posizione predefinita del cliente, suffisso sui prodotti variabili)",
     "Sez. 2: aggiornare un plugin con admin-ajax, timeout che non vuol dire errore",
     "Sez. 6: titolo e autore nel riquadro LinkedIn vengono dall'oEmbed"
+   ]
+  },
+  "meta-pixel-capi": {
+   "dal": "2026-12-26",
+   "livello": "sostanziale",
+   "voci": [
+    "Sez. 2 e 8: restrizioni per categoria del dataset, informazioni vietate, conversioni personalizzate segnalate, avvertenza sugli eventi con nome personalizzato"
+   ]
+  },
+  "matematico": {
+   "dal": "2026-12-26",
+   "livello": "minore",
+   "voci": [
+    "Sez. 2, 4, 6: MER, nCAC, tetto di costo per ordine, margine per sessione e altri conti dell'e-commerce"
+   ]
+  },
+  "statistico": {
+   "dal": "2026-12-26",
+   "livello": "minore",
+   "voci": [
+    "Sez. 3 e 6: ordine dei test, spesa di canale e ricerche del marchio"
    ]
   }
  },

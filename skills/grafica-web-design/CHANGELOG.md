@@ -1,5 +1,9 @@
 # Changelog grafica-web-design
 
+## 26/12/2026
+- 🔴 Sez. 5 e 11: quando si dichiarano immagini, video e testi fatti con l'IA (articolo 50 dell'AI Act e orientamenti C/2026/6005, letti il 26/12/2026).
+- 🟡 Sez. 10 e 11: sottotitoli riletti a mano e diritti d'uso per la pubblicità (pratiche di un'agenzia; via regia Mother, task 2.66).
+
 ## 06/12/2026
 - 🟡 Sez. 3: sapere via Mother (06/12): in Rubik Black ed ExtraBold il glifo € è impastato, si sostituisce con quello di Rubik Bold nelle grafiche con prezzi.
 

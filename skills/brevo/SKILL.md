@@ -77,6 +77,7 @@ Cosa serve al piano per un e-commerce (stessa fonte):
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci dal 26/11 al 02/12/2026, ricevute il 03/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **Query paginata dei contatti: al massimo 100 per pagina.** Con `limit:500` si ricevono 100 righe e uno script si ferma alla prima pagina credendo di aver finito: `limit:100` e un ciclo sulle pagine (e-commerce, 02/12/2026).
+- 🟡 **Si chiede un dato solo se cambia un messaggio** (pratica di un'agenzia): una domanda sola nel modulo e un ramo per chi non risponde ([articolo](https://loopsrl.agency/blog/marketing-automation/zero-party-data/), 08/04/2026). ⚠️ Una domanda su disturbi o condizioni raccoglie **dati sulla salute**: prima si valuta con chi segue la privacy, e la risposta non va mai a Meta, a Google o in un pubblico pubblicitario (limite nostro; `meta-pixel-capi` sez. 8).
 
 ---
 
@@ -143,6 +144,7 @@ Cosa serve al piano per un e-commerce (stessa fonte):
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voce del 23/12/2026, ricevuta il 24/12/2026):** caso di un e-commerce (anonimizzato), non documentazione ufficiale; gli articoli Brevo letti il 24/12/2026 non ne parlano.
 - 🔴 **«Invia email di prova» su un'automazione attiva mette online la modifica.** Dall'editor dell'email di un'automazione accesa, il tasto salva anche il codice dell'email vera: la modifica va in produzione in quel momento, anche se la si voleva solo far vedere. **Per una prova prima del via libera non si usa quel tasto sull'email attiva.** Se è già successo: si rimette il codice di prima e nel Log di scenari si guarda se è partita qualche email mentre il blocco era online. Nel caso visto, tre email ripristinate dopo pochi minuti e nessun invio nel mezzo. Osservato sulle email di automazione, non sulle newsletter.
+- ➡️ Cosa scrivere e in che ordine nei flussi di riordino, carrello e benvenuto: pratiche di un'agenzia in [references/automazioni.md](references/automazioni.md), sez. 11.
 
 ---
 

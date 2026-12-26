@@ -1,5 +1,8 @@
 # Changelog brevo
 
+## 26/12/2026
+- 🟡 Sez. 3 e references/automazioni.md sez. 11: contenuto e ordine dei flussi (riordino, carrello, benvenuto, coorti) e domande nel modulo, con il limite sui dati di salute (pratiche di un'agenzia; via regia Mother, task 2.66).
+
 ## 24/12/2026
 - 🔴 Sez. 5: «Invia email di prova» dall'editor di un'automazione attiva salva e mette online la modifica (caso nostro del 23/12/2026, via regia Mother).
 

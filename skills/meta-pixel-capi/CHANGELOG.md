@@ -1,5 +1,9 @@
 # Changelog meta-pixel-capi
 
+## 26/12/2026
+- 🔴 Sez. 8 e 2: restrizioni per categoria del dataset e informazioni vietate lette sul Centro assistenza, conversioni personalizzate segnalate, avvertenza sugli eventi con nome personalizzato; il limite di 100 è per account.
+- 🟡 Sez. 4 e 11: acquisto dalla conferma d'ordine del server, più eventi dal browser che dal server (pratiche di un'agenzia; via regia Mother, task 2.66).
+
 ## 24/12/2026
 - 🔴 Sez. 2: eventi automatici di Meta (avviso di 30 giorni, rinuncia per singolo dataset, eventi senza valore né valuta, 7 giorni di revisione); data 07/01/2027 da fonti di terzi, da verificare sull'avviso (pagine Meta lette il 24/12/2026).
 

@@ -1,5 +1,11 @@
 # Changelog google-ads-performance
 
+## 26/12/2026
+- 🔴 Sez. 9, correzione: con lo Smart Bidding gli aggiustamenti di offerta non valgono, salvo -100% sul dispositivo e lo spostamento del target con CPA target.
+- 🔴 Sez. 12: priorità fra Search e PMax, esclusione di brand, espansione dell'URL finale e testi automatici accesi di default; 🟡 temi di ricerca fino a 50, esclusioni di siti a livello di account.
+- 🔴 Sez. 1, 4, 6, 7: cosa coprono le parole escluse, due date di una conversione, esclusione dei dati dopo un guasto, targeting ottimizzato acceso in Demand Gen, salute e pubblici.
+- 🟡 Sez. 2, 4, 9: stagionalità, tetto di CPC, conversioni da GA4, categorie sensibili, limiti dei testi, conto alla rovescia. Nuovo file references/pratiche-agenzia.md (via regia Mother, task 2.66, pagine Google rilette il 26/12/2026).
+
 ## 24/12/2026
 - 🔴 Sez. 12: dal 04/12/2026 le Performance Max nuove estraggono le immagini dal sito di default, anche con le immagini dinamiche spente sull'account (blog Google Ads API, letto il 24/12/2026).
 

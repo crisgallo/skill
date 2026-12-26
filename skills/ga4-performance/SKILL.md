@@ -5,7 +5,7 @@ description: "Regole operative verificate per configurare, igienizzare e interro
 
 # GA4: regole operative
 
-**Ultima verifica delle fonti: 17 dicembre 2026.**
+**Ultima verifica delle fonti: 26 dicembre 2026.**
 
 ---
 
@@ -308,6 +308,8 @@ In GA4 i modelli sono **tre**: **basato sui dati**, **ultimo clic a pagamento e 
 ✅ **Finestre di lookback degli eventi chiave** (Amministrazione, Visualizzazione dei dati, Eventi, Impostazioni di attribuzione): per gli eventi chiave di acquisizione (`first_open`, `first_visit`) default **30 giorni**, opzione 7; per tutti gli altri default **90**, opzioni 30 e 60; engaged-view 3 giorni (https://support.google.com/analytics/answer/16291704).
 
 ⚠️ **Conversioni non è sinonimo di eventi chiave.** Le *conversioni* condivise con Google Ads si gestiscono in Pubblicità, Gestione conversioni (https://support.google.com/analytics/answer/13965727) e dall'**11/08/2026** hanno finestre a intero libero: 1-90 giorni click-through, 1-30 engaged-view (prima fissa a 3). Altra impostazione non retroattiva che sposta i numeri fra due periodi (note di rilascio https://support.google.com/analytics/answer/9164320, voce *Updated Conversion Window Configuration*).
+
+🟡 **Quando il traffico finisce in Paid Social** ([9756891](https://support.google.com/analytics/answer/9756891?hl=en), riletta il 26/12/2026): la sorgente deve essere un sito social dell'elenco di Google **e** il mezzo deve contenere «cp», essere `ppc` o `retargeting`, oppure cominciare con `paid`. `paid_social` e `cpc` vanno bene; `social` manda in **Organic Social**. Si controlla prima della campagna e non si cambia a metà.
 
 ### Ultimo clic contro percorsi di conversione
 

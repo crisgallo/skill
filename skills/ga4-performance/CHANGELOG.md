@@ -1,5 +1,8 @@
 # Changelog ga4-performance
 
+## 26/12/2026
+- 🟡 Sez. 6: quando sorgente e mezzo mandano il traffico in Paid Social (pagina 9756891 riletta il 26/12/2026, via regia Mother).
+
 ## 17/12/2026
 - 🟡 Sez. 11: lo stesso parametro registrabile due volte come dimensione personalizzata, ambito Utente e ambito Evento con nomi diversi senza toccare il tag; prima si verifica su quali eventi il parametro arriva (sapere via Mother, 15/12).
 

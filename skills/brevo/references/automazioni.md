@@ -119,3 +119,14 @@ Sintesi operativa, non una pagina Brevo.
 7. Email del passo: mittente, filtro "Subscribed" sulle promozionali, blocco dinamico con limite di elementi giusto.
 8. Log: ultimi ingressi, contatti "on hold" da settimane, eventi custom che non arrivano.
 9. Statistiche: conversioni per passo e Revenue sulla pagina Workflows, con MPP e bot esclusi nei report.
+
+## 11. Contenuto e ordine dei flussi: pratiche di un'agenzia
+
+Integrate il 26/12/2026 (via regia Mother, task 2.66) dal sito dell'agenzia Loop. **Non sono documentazione Brevo**: la meccanica del pannello resta quella delle sezioni sopra. I testi seguono le regole di Cristiano.
+
+- **Riordino sulla durata della confezione.** Il messaggio parte poco prima che il prodotto finisca: giorni = unità nella confezione / unità al giorno indicate sulla scheda, contati dalla consegna. Le vendite che ne nascono si tengono fuori dal risultato delle campagne ([1](https://loopsrl.agency/blog/digital-strategy/customer-retention-strategie/), 18/08/2022 · [2](https://loopsrl.agency/blog/marketing-automation/personalizzazione-email/), 23/10/2024).
+- **Carrello, cosa dire e a chi.** Prima email promemoria, seconda recensioni vere e servizio, terza assistenza. Rami separati per clienti e non clienti, e per carrelli sopra o sotto lo scontrino tipico. Lo sconto è l'ultima leva e solo dove il margine regge ([1](https://loopsrl.agency/blog/marketing-automation/5-consigli-per-recuperare-carrelli/), 01/10/2024 · [caso studio](https://loopsrl.agency/case-study/case-study-come-far-crescere-un-business-del-68-migliorando-le-proprie-strategie/), 27/10/2024).
+- **Chi è in un flusso non riceve la newsletter generica.** Il carrello ha la precedenza: chi è dentro si esclude dagli invii meno importanti finché non esce ([articolo](https://loopsrl.agency/blog/marketing-automation/5-consigli-per-recuperare-carrelli/), 01/10/2024).
+- **Benvenuto in 3-4 email.** Subito la conferma con quello che il modulo prometteva, dopo 1-2 giorni il marchio, dopo altri 2-3 i prodotti più venduti e le prove vere. Si esce al primo acquisto ([articolo](https://loopsrl.agency/blog/marketing-automation/perche-un-welcome-flow/), 18/08/2022).
+- **Quanto insistere lo dicono le coorti.** Di chi ha lasciato il carrello in un mese, quanti comprano in quel mese e nei successivi: dove la curva si ferma, si ferma il flusso. I numeri dell'agenzia vengono da un cliente sotto Black Friday e non si copiano ([articolo](https://loopsrl.agency/blog/marketing-automation/strategia-crm-q4/), 28/10/2026).
+- **Un flusso che non converte.** Prima di riscriverlo si chiede: è il messaggio, il momento, l'offerta o il prodotto? Il calo riguarda tutti i segmenti? Coincide con un cambio di prezzo o di campagna? ([articolo](https://loopsrl.agency/blog/marketing-automation/marketing-automation/), 04/02/2026).

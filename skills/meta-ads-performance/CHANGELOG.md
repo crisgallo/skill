@@ -2,6 +2,8 @@
 
 ## 26/12/2026
 - 🔴 Sez. 7: campagne solo Instagram con la Pagina Facebook nascosta, il profilo può non essere selezionabile come identità; controllo in bozza prima del montaggio (caso nostro del 24/12/2026, via regia Mother).
+- 🔴 Sez. 5 e 6: vincoli veri di Advantage+ audience, pubblici che fanno intuire una condizione di salute, elenco delle voci di Advantage+ Creative che toccano il testo.
+- 🟡 Sez. 2, 5, 6, 7, 9: limiti di spesa per gruppo, value rules, dicitura sull'IA, punteggio di opportunità, pratiche di un'agenzia segnate come tali (via regia Mother, task 2.66, pagine Meta rilette il 26/12/2026).
 
 ## 22/12/2026
 - 🟡 Sez. 7: sapere della regia Mother del 21/12/2026 sul connettore Meta Ads (metriche disponibili, `ads_get_ig_media`, cosa non dà, profilo scelto per id).
