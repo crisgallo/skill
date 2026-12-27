@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, controllare e riparare il
 
 # Google Tag Manager (gtm), container web e server: regole operative
 
-**Ultima verifica delle fonti: 15 dicembre 2026.**
+**Ultima verifica delle fonti: 27 dicembre 2026.**
 
 ---
 
@@ -98,6 +98,13 @@ Il posto dove si vede il doppio colpo è **DebugView**: due righe uguali nello s
 
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 07-09/12/2026, ricevute il 10/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
 - **Il tag Google è un container: ogni sua modifica passa da una versione pubblicata.** Un dominio aggiunto ai referral indesiderati nelle impostazioni del tag Google resta «in attesa, non pubblicata» finché non si clicca **«Invia»** e si pubblica la versione; dopo si controlla che il dominio compaia nel `gtag.js` servito (progetto cliente, 09/12/2026; vedi `ga4-performance` sez. 2).
+
+🟡 **Leggere un container senza pannello, con l'API v2** (via regia Mother, 27/12/2026; [permessi](https://developers.google.com/tag-platform/tag-manager/api/v2/authorization) e [limiti](https://developers.google.com/tag-platform/tag-manager/api/v2/limits-quotas) riletti lo stesso giorno):
+- **Basta `tagmanager.readonly`** per l'elenco delle versioni, la versione pubblicata e una versione qualsiasi, con tag, attivatori, variabili, modelli, client e trasformazioni. Noi usiamo uno script con quattro comandi: conti, versioni, versione pubblicata, scarico di una versione.
+- ⚠️ **Creare una versione via API cancella l'area di lavoro di partenza** ([create_version](https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/create_version)) e chiede `tagmanager.edit.containerversions`; pubblicare chiede `tagmanager.publish`. Nessuno dei due si concede a uno strumento di lettura.
+- **Quote strette**: 10.000 richieste al giorno e 0,25 al secondo per progetto. Almeno 4,1 secondi fra una chiamata e l'altra, e ci si ferma al primo 403 o 429.
+- **Nelle copie scaricate si mascherano i segreti**: token della Conversions API di Meta, chiavi Google anche dentro l'HTML, variabili con un nome da segreto.
+- **Server MCP**: non ne risulta uno di Google per Tag Manager. Quello di [Stape](https://github.com/stape-io/google-tag-manager-mcp-server) è stato scartato: nella versione ospitata i dati passano dal loro server (README, letto il 27/12/2026) e nella prova di Mother chiedeva tutti e sette i permessi, compresi pubblicazione e utenti.
 
 
 ---
@@ -209,6 +216,7 @@ Il posto dove si vede il doppio colpo è **DebugView**: due righe uguali nello s
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 09-11/12/2026, ricevute il 12/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché il pannello non cambia.
 - **LiveChat (Text) installata con l'integrazione GTM.** Nel `gtm.js` pubblicato compare come tag HTML personalizzato con lo snippet (`organizationId`, `integration_name` = `gtm`), su tutte le pagine e senza requisiti di consenso, ed espone `window.LiveChatWidget`. La [Chat Widget JS API](https://www.text.com/docs/api/chat-widget-js-api/methods.md) (letta il 12/12/2026) documenta gli eventi `visibility_changed`, `new_event` (con `author.type` customer o agent), `form_submitted` (prechat, postchat, ticket), `availability_changed` e `customer_status_changed`: un listener in GTM su questi eventi traccia le conversazioni senza accesso all'account LiveChat (sez. 3 per il listener). Il tag dell'integrazione va legato al consenso (gruppo editoriale, 11/12/2026).
 - 🟡 **LiveChat (Text): ruoli e licenze prima di chiedere un accesso** ([pricing](https://www.livechat.com/pricing/) e [manager handbook](https://www.livechat.com/help/manager-handbook/), letti il 15/12/2026 su segnalazione della regia Mother). Non esiste un ruolo di sola lettura: **Owner** (tutto, fatturazione compresa), **Admin** (stesso accesso a impostazioni, fatturazione e abbonamento) e **Member** (risponde alle chat, non apre la fatturazione). Il listino è **per utente**: Essential **19 $ per utente al mese con fatturazione annuale (25 $ mensile)**, Growth **79 $ annuale (99 $ mensile)**, Enterprise su preventivo; il sito risponde «sì» alla domanda se si paga per utente. Non è scritto se Owner e Admin che non rispondono contino come posto; su un progetto cliente l'amministratore ha confermato che **un admin è un operatore a pagamento**. Per il tracciamento l'accesso all'account **non serve**: le impostazioni le cambia un admin del cliente su indicazione, e gli eventi si leggono dalla pagina con la Chat Widget JS API (sopra). Prima di chiedere un accesso a uno strumento a licenza per operatore si sa che costa un posto in più, e si propone la via senza accesso.
+- 🟡 **L'inventario si può fare in sola lettura**: si scarica la versione pubblicata via API (sez. 5) e si lavora sulla copia, con i segreti mascherati, senza chiedere il permesso di modifica.
 
 
 ---

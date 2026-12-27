@@ -1,5 +1,8 @@
 # Changelog gtm (fino al 30/10/2026 «gtm-server-side»)
 
+## 27/12/2026
+- 🟡 Sez. 5 e 12: lettura di un container via API v2 in sola lettura, quote, segreti da mascherare (via regia Mother, task 2.68, pagine ufficiali lette il 27/12/2026).
+
 ## 15/12/2026
 - 🟡 Sez. 4: Tag Assistant chiede conferma prima di seguire il debug su un dominio o sottodominio diverso da quello di partenza, e la pagina può ricaricarsi (pagina 10039345 aggiornata, letta il 15/12).
 - 🟡 Sez. 12: LiveChat (Text) senza ruolo di sola lettura (Owner, Admin, Member), listino per utente (Essential 19 $ annuale o 25 $ mensile, Growth 79 o 99 $), un admin è un posto pagato: per il tracciamento si lavora senza accesso (via Mother, fonti lette il 15/12).

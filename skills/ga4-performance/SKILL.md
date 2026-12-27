@@ -5,7 +5,7 @@ description: "Regole operative verificate per configurare, igienizzare e interro
 
 # GA4: regole operative
 
-**Ultima verifica delle fonti: 26 dicembre 2026.**
+**Ultima verifica delle fonti: 27 dicembre 2026.**
 
 ---
 
@@ -361,6 +361,13 @@ Il sintomo è scritto dentro GTM su ogni tag evento: *"Impossibile rilevare se i
 
 - 🟡 **Sezione Pubblicità, pagina ufficiale riorganizzata** ([10607798](https://support.google.com/analytics/answer/10607798), riletta il 12/11/2026): si vede solo dopo il collegamento a un prodotto pubblicitario Google (Google Ads, Campaign Manager 360, Display & Video 360, Search Ads 360; AdMob, Ad Manager e AdSense per il report Annunci publisher) e poi è aperta a tutti gli utenti della proprietà. I report elencati oggi: **Istantanea pubblicità**, **Percorsi di attribuzione degli eventi chiave**, **Rendimento delle conversioni** (per le conversioni condivise con un account Google Ads), i report di rendimento per prodotto collegato (campagne Google Ads, CM360, DV360, Search Ads) e **Annunci publisher**. Nel «Report view» si passa da «Google Analytics, tutti i canali» a «Google Ads» con la dimensione **Integrazione**: due viste che non tornano fra loro per costruzione (sez. 6). Nomi italiani del menu [DA VERIFICARE] sul pannello.
 - 🔴 **Suggerimenti di conversione: GA4 propone di creare conversioni e, se si accetta, le crea da sola come secondarie nell'account Google Ads collegato** ([nota di rilascio del 18/11/2026](https://support.google.com/analytics/answer/9164320?hl=en), letta il 09/12/2026). Se la proprietà ha eventi chiave attivi ma nessuna conversione, i suggerimenti compaiono in **Home**, nei report della sezione **Pubblicità** e **al momento del collegamento di un account Google Ads**; accettandoli GA4 crea **conversioni secondarie** in Google Ads, che aprono gli strumenti della sezione Pubblicità (budget cross-canale, scenari). Prima di accettare si apre Google Ads > Obiettivi > Conversioni: se l'evento è già importato come conversione primaria, il suggerimento crea un doppione secondario che non muove le offerte ma sporca «Tutte le conv.» e i report; chi governa le conversioni da Google Ads lascia il suggerimento dov'è e lo scrive nel verbale, così nessun collega lo accetta per sbaglio.
+
+### Lettura senza pannello (MCP)
+
+🟡 **GA4 si legge col server MCP ufficiale di Google**, `analytics-mcp` ([repository](https://github.com/googleanalytics/google-analytics-mcp), versione 1.1.1 del 07/12/2026, letto il 27/12/2026; in uso dal 26/12/2026, uno per conto Google). Legge conti, proprietà, collegamenti Google Ads, annotazioni, eventi chiave, dimensioni e metriche personalizzate, e lancia report normali, in tempo reale, a canalizzazione e delle conversioni. **Gli strumenti che scrivono richiedono `--allow-write` e il permesso `analytics.edit`: da noi si concede solo `analytics.readonly`.**
+- **Per farlo partire**: API Analytics Admin e Analytics Data accese nel progetto, variabili `GOOGLE_APPLICATION_CREDENTIALS` e `GOOGLE_CLOUD_PROJECT`. Dalle nostre prove del 26/12/2026, non dal README: con le credenziali di una persona serve anche `GOOGLE_CLOUD_QUOTA_PROJECT`, altrimenti 403; su macOS `GRPC_DNS_RESOLVER=native`.
+- **Quote**: token in `google-cloud` sez. 6. In più, **10 errori del server all'ora per progetto e proprietà**: superati quelli le richieste vengono bloccate, quindi niente ritentativi a raffica ([quote](https://developers.google.com/analytics/devguides/reporting/data/v1/quotas), riletta il 27/12/2026).
+- **Resta al pannello**: esplorazioni, raccolte e menu dei report, filtri dati, collegamenti, Data Manager.
 ---
 
 ## 8. Cardinalità, campionamento, conservazione

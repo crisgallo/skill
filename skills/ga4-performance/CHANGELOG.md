@@ -1,5 +1,8 @@
 # Changelog ga4-performance
 
+## 27/12/2026
+- 🟡 Sez. 7: lettura di GA4 senza pannello col server MCP ufficiale di Google, solo in lettura (via regia Mother, task 2.68, pagine ufficiali lette il 27/12/2026).
+
 ## 26/12/2026
 - 🟡 Sez. 6: quando sorgente e mezzo mandano il traffico in Paid Social (pagina 9756891 riletta il 26/12/2026, via regia Mother).
 

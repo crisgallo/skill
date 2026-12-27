@@ -1,5 +1,8 @@
 # Changelog google-search-console
 
+## 27/12/2026
+- 🟡 Sez. 9: permesso di sola lettura per l'API e prova di accesso su un dato vero (via regia Mother, task 2.68, pagine ufficiali lette il 27/12/2026).
+
 ## 11/12/2026
 - 🟡 Sez. 8: il collegamento GA4 sblocca anche il rapporto «Pagine IA generativa» (dal 10/12/2026).
 

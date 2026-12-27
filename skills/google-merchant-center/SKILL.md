@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 26 dicembre 2026.**
+**Ultima verifica delle fonti: 27 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -55,6 +55,7 @@ Merchant Center cambia nomi di menu, attributi obbligatori e date di enforcement
 - 🔴 **Dal 29/10/2026 Merchant Center chiede una passkey per alcune azioni sensibili** (email di servizio di Google del 22/10/2026 a un account di Cristiano, «You'll soon need a passkey for Merchant Center»): «Starting as soon as October 29, Google will require passkey protection for certain actions in Merchant Center, such as adding users and assigning permissions. This update does not change how you sign in.» Un avviso compare nell'account quando l'obbligo scatta per quell'account; **una passkey già creata per Google Ads vale anche qui**, non se ne fa una nuova. **Da fare prima del 29/10 su ogni Account Google che amministra un Merchant Center di un cliente**: creare la passkey (impronta, volto o PIN del dispositivo) dall'Account Google, altrimenti il giorno in cui serve aggiungere un utente o cambiare un permesso ci si ferma. Non tocca feed, prodotti e campagne. Pagina ufficiale del Centro assistenza Merchant Center non trovata al 24/10/2026 (le pagine sugli accessi non la citano ancora, la mail rimanda a link c.gle); elenco completo delle azioni coperte e tempi di attivazione di una passkey nuova **[DA VERIFICARE]**.
 - 🟡 **Stesso obbligo su Google Ads dall'11/11/2026** (annuncio di servizio del 26/10/2026 a un account di Cristiano): la passkey si abbina in 1-2 giorni ed è pienamente attiva dopo 7, quindi va creata subito e non il giorno in cui serve; dettagli e pagine ufficiali nella skill google-ads-performance, sez. 13.
 - **Termini di servizio:** la pagina ufficiale italiana è leggibile e riporta **"Ultima modifica: 1 June 2026"** ([merchants.google.com/mc/termsofservice/merchant_center/IT/latest](https://merchants.google.com/mc/termsofservice/merchant_center/IT/latest)); le fonti di settore indicano il **15/06/2026** come data da cui l'uso continuato vale accettazione (searchen 27/05/2026, lemon-web). Il testo concede a Google una licenza sui contenuti del merchant, sublicenziabile ad affiliate e utenti, e, se Google si iscrive alle email di marketing del merchant, il diritto di accedervi, indicizzarle e memorizzarle. **L'opt-out dall'indicizzazione delle email non sta nei Termini**: va cercato nel pannello (sez. 16). Verificato il 21/09/2026.
+- 🟡 **La Merchant API non ha un permesso di sola lettura**: l'unico scope è `https://www.googleapis.com/auth/content`, che legge e scrive ([definizione ufficiale dell'API](https://merchantapi.googleapis.com/$discovery/rest?version=products_v1), letta il 27/12/2026). **Il blocco si mette nel proprio script**: passano solo le letture e la ricerca nei rapporti. L'unica scrittura ammessa è la **registrazione una tantum del progetto Google sull'account**, senza la quale ogni chiamata riceve un 401; la fa chi ha accesso ADMIN e poi si aspettano 5 minuti ([registrazione](https://developers.google.com/merchant/api/guides/quickstart/registration), letta il 27/12/2026). L'API va accesa a mano nel progetto Google Cloud. Le modifiche restano al pannello.
 
 ---
 

@@ -5,7 +5,7 @@ description: "Regole operative verificate per leggere e usare Google Search Cons
 
 # Google Search Console: regole operative
 
-**Ultima verifica delle fonti: 11 dicembre 2026.**
+**Ultima verifica delle fonti: 27 dicembre 2026.**
 
 ---
 
@@ -157,6 +157,7 @@ description: "Regole operative verificate per leggere e usare Google Search Cons
 - 🟡 **Novità nella documentazione dell'API Search Analytics** (pagina [query](https://developers.google.com/webmaster-tools/v1/searchanalytics/query) riletta il 17/11/2026): filtro **`brandedClassification`** con valori `BRANDED` e `NON_BRANDED` (solo operatore `equals`, **non combinabile con un filtro `query` nella stessa richiesta**, dati dal **21/02/2026** e solo per proprietà di primo livello con volume sufficiente: è il filtro brand del pannello, sez. 2 punto 13, disponibile anche via API); tipo di ricerca **`webMultimodal`** (Lens, Cerchia e cerca, immagini caricate); **`filterLists[]`** per filtrare una dimensione su più valori esatti in un solo filtro (`country` in ISO 3166-1 alpha-3, `device`), non usabile sulla stessa dimensione insieme a `filters`. Per il report mensile: brand e non brand si estraggono ora in due chiamate senza regex sulle query.
 - 🟡 **Parametro `scope` nell'API Search Analytics** (pagina [query](https://developers.google.com/webmaster-tools/v1/searchanalytics/query) riletta il 10/12/2026): `"overall"` (default, tutto compreso l'IA generativa) oppure **`"generativeAi"`** (solo le feature di IA generativa), valido con `type` `web`, `webMultimodal` o `discover`, **dati dal 18/05/2026**; con `generativeAi` la **posizione media non viene restituita**. È la strada per portare in un foglio o in BigQuery via script i numeri del rapporto Rendimento IA generativa che il connettore di Data Studio non espone. La pagina elenca anche le proprietà «piattaforma» (`sc-creator-profile:tiktok.com/user/...`) accanto a URL-prefix e Dominio.
 - ⚠️ Il connettore Search Console di Looker Studio passa dall'API: una dashboard con query per pagina su un sito grande non fa il totale del rapporto. Il totale si prende con un'estrazione **senza** dimensioni query/pagina.
+- 🟡 **Accesso in sola lettura all'API** ([autorizzazione](https://developers.google.com/webmaster-tools/v1/how-tos/authorizing), letta il 27/12/2026): si concede `https://www.googleapis.com/auth/webmasters.readonly`; `https://www.googleapis.com/auth/webmasters` può anche modificare. **L'API va accesa a mano nel progetto Google Cloud** prima dell'accesso: spenta, la chiamata viene rifiutata anche col permesso giusto. ⚠️ **Una prova di accesso vale solo se legge un dato vero**: in un caso la prima prova dava l'API accesa ed era spenta (caso di progetto, e-commerce, 16 mesi di dati scaricati).
 
 ---
 

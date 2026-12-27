@@ -968,7 +968,8 @@
     "02/12 🟡 sez. 4: scheda Search generative AI features del rapporto Insights con quota di impressioni a fasce di 20 punti (minimo 100 impressioni) e sezione «Measure visibility» della guida all'IA generativa",
     "🟡 Sez. 4: dal 05/12/2026 classificazione più precisa delle query di brand, possibile calo di clic e impressioni filtrati per brand",
     "🟡 Sez. 9: API Search Analytics, parametro scope overall/generativeAi (dati dal 18/05/2026, senza posizione media), proprietà piattaforma sc-creator-profile",
-    "🟡 Sez. 8: il collegamento GA4 sblocca anche il rapporto «Pagine IA generativa» (dal 10/12/2026)"
+    "🟡 Sez. 8: il collegamento GA4 sblocca anche il rapporto «Pagine IA generativa» (dal 10/12/2026)",
+    "Sez. 9: permesso di sola lettura per l'API e prova di accesso su un dato vero"
    ]
   },
   "trustpilot": {
@@ -986,7 +987,8 @@
     "🟡 Sez. 5: il tag Google è un container, ogni modifica passa da una versione pubblicata (sapere via Mother, 10/12)",
     "🟡 Sez. 6 e 12: gtm.js contro prova sulle tre scelte (Clarity trattenuto dalla CMP); LiveChat via integrazione GTM e eventi della Chat Widget JS API (saperi via Mother, 12/12)",
     "🟡 Sez. 4: Tag Assistant chiede conferma prima di seguire il debug su un dominio o sottodominio diverso da quello di partenza, e la pagina può ricaricarsi (pagina 10039345 aggiornata, letta il 15/12).",
-    "🟡 Sez. 12: LiveChat (Text) senza ruolo di sola lettura (Owner, Admin, Member), listino per utente (Essential 19 $ annuale o 25 $ mensile, Growth 79 o 99 $), un admin è un posto pagato: per il tracciamento si lavora senza accesso (via Mother, fonti lette il 15/12)."
+    "🟡 Sez. 12: LiveChat (Text) senza ruolo di sola lettura (Owner, Admin, Member), listino per utente (Essential 19 $ annuale o 25 $ mensile, Growth 79 o 99 $), un admin è un posto pagato: per il tracciamento si lavora senza accesso (via Mother, fonti lette il 15/12).",
+    "Sez. 5 e 12: lettura di un container via API v2 in sola lettura, quote, segreti da mascherare"
    ]
   },
   "viaggi-treno-italia": {
@@ -1048,7 +1050,8 @@
    "livello": "minore",
    "voci": [
     "🟡 Sez. 11: lo stesso parametro registrabile due volte come dimensione personalizzata, ambito Utente e ambito Evento con nomi diversi senza toccare il tag; prima si verifica su quali eventi il parametro arriva (sapere via Mother, 15/12).",
-    "Sez. 6: quando il traffico finisce in Paid Social"
+    "Sez. 6: quando il traffico finisce in Paid Social",
+    "Sez. 7: lettura di GA4 senza pannello col server MCP ufficiale di Google, solo in lettura"
    ]
   },
   "strumenti-ai": {
@@ -1128,7 +1131,8 @@
    "voci": [
     "Sez. 9: il logo accanto al nome del commerciante sugli annunci Shopping si carica in Google Ads, non in Merchant Center",
     "Sez. 11: vista unificata dei prezzi e clic delle Promozioni non confrontabili con prima",
-    "Sez. 1 e 5: requisiti dell'etichetta del prezzo scontato in Italia, primi 70 caratteri del titolo"
+    "Sez. 1 e 5: requisiti dell'etichetta del prezzo scontato in Italia, primi 70 caratteri del titolo",
+    "Sez. 3: la Merchant API ha un solo permesso, che scrive; blocco nel proprio script e registrazione del progetto"
    ]
   },
   "wordpress-woocommerce": {

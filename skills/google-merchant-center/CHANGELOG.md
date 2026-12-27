@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 27/12/2026
+- 🟡 Sez. 3: la Merchant API ha un solo permesso, che scrive; blocco nel proprio script e registrazione del progetto (via regia Mother, task 2.68, pagine ufficiali lette il 27/12/2026).
+
 ## 26/12/2026
 - 🔴 Sez. 1: requisiti dell'etichetta del prezzo scontato in Italia (5-90%, 30 giorni su 200, microdati per Shopping).
 - 🟡 Sez. 5: primi 70 caratteri del titolo e product_type allineato a GA4 (via regia Mother, task 2.66, pagine rilette il 26/12/2026).
