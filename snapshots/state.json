@@ -1083,7 +1083,8 @@
     "Sez. 12: dal 04/12/2026 le Performance Max nuove prendono le immagini dal sito di default, anche con le immagini dinamiche spente sull'account",
     "Sez. 9, correzione: con lo Smart Bidding gli aggiustamenti di offerta non valgono, salvo -100% sul dispositivo",
     "Sez. 1, 4, 6, 7, 12: priorità fra Search e Performance Max, esclusione di brand, testi automatici e URL finale accesi di default, parole escluse, date di conversione, esclusione dei dati, targeting ottimizzato, salute e pubblici",
-    "Sez. 2, 4, 9 e references: stagionalità, tetto di CPC, limiti dei testi, conto alla rovescia, pratiche di un'agenzia"
+    "Sez. 2, 4, 9 e references: stagionalità, tetto di CPC, limiti dei testi, conto alla rovescia, pratiche di un'agenzia",
+    "Nuovo references/brand.md: il brand sono due lavori, raccogliere chi cerca il nome e farsi conoscere con video YouTube e Demand Gen; offerte, budget, limiti per la salute e misura della notorietà"
    ]
   },
   "google-cloud": {

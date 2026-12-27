@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 27/12/2026
+- 🔴 Nuovo file references/brand.md e richiamo in cima: il brand sono due lavori, raccogliere chi cerca il nome e farsi conoscere (video YouTube, Demand Gen, Display). Offerte, budget, formati, limiti per la salute, misura senza vendite, differenza minima visibile (Cristiano, 27/12/2026, via regia Mother, 6.114; pagine Google lette il 27/12/2026).
+
 ## 26/12/2026
 - 🔴 Sez. 9, correzione: con lo Smart Bidding gli aggiustamenti di offerta non valgono, salvo -100% sul dispositivo e lo spostamento del target con CPA target.
 - 🔴 Sez. 12: priorità fra Search e PMax, esclusione di brand, espansione dell'URL finale e testi automatici accesi di default; 🟡 temi di ricerca fino a 50, esclusioni di siti a livello di account.

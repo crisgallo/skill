@@ -1,11 +1,13 @@
 ---
 name: "google-ads-performance"
-description: "Regole operative verificate per montare, ottimizzare e diagnosticare campagne Google Ads: Search, Demand Gen, Performance Max. Usare ogni volta che si lavora sul pannello Google Ads: tipi di corrispondenza, strategie di offerta, struttura campagne, conversioni, esclusioni, specifiche degli asset. Serve anche per fare l'igiene di un account ereditato, e per aprire da zero un account Google Ads intestato a un cliente (MCC, profilo pagamenti, ruoli, verifica dell'inserzionista), e per capire e impugnare lo stato «Pubblicazione di annunci con limitazioni» (Limited ad serving) che frena le impressioni degli account nuovi o che citano marchi altrui."
+description: "Regole operative verificate per montare, ottimizzare e diagnosticare campagne Google Ads: Search, Demand Gen, Performance Max e campagne video YouTube. Usare ogni volta che si lavora sul pannello Google Ads: tipi di corrispondenza, strategie di offerta, struttura campagne, conversioni, esclusioni, specifiche degli asset. Serve anche per decidere come lavorare sul brand (ricerche del nome, notorietà, copertura e frequenza), per fare l'igiene di un account ereditato, e per aprire da zero un account Google Ads intestato a un cliente (MCC, profilo pagamenti, ruoli, verifica dell'inserzionista), e per capire e impugnare lo stato «Pubblicazione di annunci con limitazioni» (Limited ad serving) che frena le impressioni degli account nuovi o che citano marchi altrui."
 ---
 
 # Google Ads: regole operative
 
-**Ultima verifica delle fonti: 26 dicembre 2026.**
+**Ultima verifica delle fonti: 27 dicembre 2026.**
+
+🔴 **«Come lavoriamo sul brand?» ha sempre due risposte, e si danno tutte e due** (Cristiano, 27/12/2026): **1) raccogliere chi cerca già il nome** (Search sul nome in corrispondenza esatta, con un tetto al clic, sapendo che una parte di quei clic sarebbe arrivata gratis); **2) farsi conoscere da chi non ci conosce** (campagne video su YouTube per copertura, frequenza o visualizzazioni, e Demand Gen, Rete Display compresa). Obiettivi, offerte, budget, formati, limiti per la salute e misura in [references/brand.md](references/brand.md): si legge prima di rispondere. Una Demand Gen di remarketing ottimizzata sulle conversioni **non dice niente sulla notorietà**.
 
 **Cosa è cambiato (revisione del 20/09/2026, precedente 11/08/2026):**
 
@@ -265,7 +267,6 @@ Dalla copia locale di Cristiano del 05/09/2026 (sezione nata il 13/08/2026: una 
 - **Efficacia degli annunci Search: fa fede la pagina di dettaglio, non la colonna della tabella.** Dopo il cambio dei titoli l'editor dava «Eccellente» per tutti e sei gli annunci, mentre la colonna Efficacia della tabella Annunci restava su «Buono» per cinque di loro per oltre quattro ore; la pagina di dettaglio di ciascuno diceva «Eccellente» con i cinque controlli spuntati. Si chiude sul dettaglio (stessa cosa già vista sui gruppi di asset PMax, «Media» nell'editor e «Scadente» nell'elenco, sez. 12) (e-commerce, 09/12/2026).
 - **Gruppi «spariti» dopo la pubblicazione: prima si toglie il filtro di vista.** Una Search pubblicata e subito messa in pausa sembrava non aver salvato gruppi, parole chiave e annunci: la vista dei gruppi era filtrata su «Stato campagna: Attivato» e nascondeva la campagna in pausa, e il secondo tentativo ha lasciato un gruppo doppione da cancellare. Prima di concludere che un salvataggio è fallito si toglie il filtro di stato, e dopo il controllo lo si rimette com'era (e-commerce, 09/12/2026).
 - 🟡 **Asset usati come titolo** (pagina [7684791](https://support.google.com/google-ads/answer/7684791?hl=en) sugli annunci adattabili, aggiornata e letta il 16/12/2026): Google può mostrare **fino a un callout, il nome del sito o l'URL del dominio al posto di un titolo**, e quando prevede un rendimento migliore può spostare un titolo all'inizio della descrizione. Per impedirlo si **fissano i titoli voluti alle posizioni 1, 2 e 3**, sapendo che Google avverte di un possibile calo di rendimento. Per un cliente con un claim che non si tocca, si fissa; per gli altri si guarda il report degli asset prima di decidere.
-
 
 ## 10. Efficacia dell'annuncio: cosa è e cosa non è
 
