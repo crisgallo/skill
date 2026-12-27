@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-26",
+  "ultima_lettura": "2026-12-27",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -766,6 +766,10 @@
    "feedback_solo_dal_nastro.md": {
     "modificato": "2026-12-21",
     "esito": "22/12: regola nuova del 21/12 (i task partono solo quando Cristiano li vede in testa al nastro): processo della regia Mother, nessuna skill"
+   },
+   "feedback_campagne_non_nostre_numeri_meta.md": {
+    "modificato": "2026-12-26",
+    "esito": "27/12: regola di un solo progetto (gruppo editoriale: le campagne non sono nostre, i numeri di Meta e Google servono solo a controllare il tracciamento), non integrata nelle skill"
    }
   }
  },
@@ -1192,7 +1196,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-26",
+  "ultima_lettura": "2026-12-27",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -2048,6 +2052,36 @@
    },
    "1a2b10bb09018d39": {
     "data": "2026-12-26",
+    "mittente": "Substack (newsletter di altro autore)",
+    "esito": "saltata: fuori perimetro"
+   },
+   "1a2b41291981268d": {
+    "data": "2026-12-26",
+    "mittente": "noreply-analytics@google.com",
+    "esito": "già coperto in google-cloud: limite dell'export BigQuery superato su una terza proprietà dello stesso gruppo editoriale"
+   },
+   "1a2b328b2f7a4553": {
+    "data": "2026-12-26",
+    "mittente": "noreply.notifications@trustpilot.com",
+    "esito": "saltata: notifica di una recensione"
+   },
+   "1a2b2af22bb592b5": {
+    "data": "2026-12-26",
+    "mittente": "noreply.notifications@trustpilot.com",
+    "esito": "saltata: notifica di una recensione di prodotto"
+   },
+   "1a2b2deb3b6784d6": {
+    "data": "2026-12-26",
+    "mittente": "no-reply@accounts.google.com",
+    "esito": "saltata: autorizzazione di un'app sull'Account Google"
+   },
+   "1a2b26857c57d679": {
+    "data": "2026-12-26",
+    "mittente": "no-reply@accounts.google.com",
+    "esito": "saltata: Il mio centro per gli annunci"
+   },
+   "1a2b607aece25417": {
+    "data": "2026-12-27",
     "mittente": "Substack (newsletter di altro autore)",
     "esito": "saltata: fuori perimetro"
    }
