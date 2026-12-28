@@ -1,5 +1,10 @@
 # Changelog strumenti-ai
 
+## 28/12/2026
+- 🔴 Claude Duet: uscito dall'anteprima il 10/12/2026 ma non disponibile per i piani fatturati nel SEE, quindi in Italia; corretta la voce che lo dava in beta privata su richiesta.
+- 🔴 Modalità automatica di Claude Code: aggiornare entro il 16/02/2027 (Claude Code 2.1.345, Desktop 19.9903.1).
+- 🟡 Browser di Claude: accessi salvati, modulo sicuro per PIN e chiavi, codici di verifica. File verso le app collegate e messaggi fra progetti.
+
 ## 25/12/2026
 - 🟡 Sez. 1: output strutturati senza più garanzia di schema su Opus 5.6 e Sonnet 5.6, da controllare nelle app collegate all'API; sez. 4: l'advisor sperimentale di Claude Code si spegne il 05/01/2027 (changelog del 21/12/2026).
 

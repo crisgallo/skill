@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 27 dicembre 2026.**
+**Ultima verifica delle fonti: 28 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -142,7 +142,7 @@ Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagi
 
 ## 9. Collegamento con Google Ads: Shopping e Performance Max
 
-🔴 **Dal 16/12/2026 gli annunci Shopping non escono sulla Ricerca Google in Italia, fino a nuovo avviso** (email di servizio Google Ads del 03/12/2026 agli inserzionisti con Shopping sull'Italia, ricevuta da Cristiano; nessuna pagina ufficiale pubblica al 04/12/2026): per una richiesta di ingiunzione provvisoria Google toglie temporaneamente, entro la mattina del 16/12 ora italiana, gli annunci Shopping dei commercianti, quelli CSS e gli annunci di inventario locale da Ricerca, Immagini e Lens in Italia; **le schede gratuite restano**, e i feed continuano a servire alle campagne da feed su YouTube e Display e agli altri mercati; Google annuncia un'esperienza Shopping nuova in tutto lo SEE a gennaio 2027. Quindi in Merchant Center **non si spegne niente**: feed, promozioni e valutazioni continuano a lavorare sulle schede gratuite, e il calo delle conversioni Shopping da metà dicembre va letto in Google Ads (skill `google-ads-performance`, sez. 12), non come un problema del feed.
+🔴 **Dal 16/12/2026 gli annunci Shopping non escono sulla Ricerca Google in Italia, fino a nuovo avviso** (email di servizio Google Ads del 03/12/2026 agli inserzionisti con Shopping sull'Italia, ricevuta da Cristiano; confermata dalla [pagina ufficiale sugli annunci Shopping](https://support.google.com/google-ads/answer/2454022?hl=it), letta il 28/12/2026): per una richiesta di ingiunzione provvisoria Google toglie temporaneamente, entro la mattina del 16/12 ora italiana, gli annunci Shopping dei commercianti, quelli CSS e gli annunci di inventario locale da Ricerca, Immagini e Lens in Italia; **le schede gratuite restano**, e i feed continuano a servire alle campagne da feed su YouTube e Display e agli altri mercati; Google annuncia un'esperienza Shopping nuova in tutto lo SEE a gennaio 2027. Quindi in Merchant Center **non si spegne niente**: feed, promozioni e valutazioni continuano a lavorare sulle schede gratuite, e il calo delle conversioni Shopping da metà dicembre va letto in Google Ads (skill `google-ads-performance`, sez. 12), non come un problema del feed.
 
 - **In PMax l'account Merchant Center non si cambia dopo la creazione della campagna**: account sbagliato = campagna da rifare; si scelgono anche paese di vendita o feed label ([13717096](https://support.google.com/google-ads/answer/13717096?hl=en)). **Una sola feed label per campagna**, valida per Shopping, PMax e Demand Gen ([14994087](https://support.google.com/merchants/answer/14994087?hl=en)).
 - **Multi-paese:** si aggiungono i paesi nelle impostazioni dell'origine dati, con spedizione per ogni paese nella **stessa valuta dell'offerta**; la conversione automatica di valuta è ammessa ma l'utente capisce che non sei locale; il targeting geografico della campagna deve coprire i paesi dell'origine ([15404838](https://support.google.com/merchants/answer/15404838?hl=en)); `shopping_ads_excluded_country` per escludere un paese dagli annunci ma non dalle schede gratuite ([9837523](https://support.google.com/merchants/answer/9837523?hl=en-GB)).

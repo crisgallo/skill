@@ -1,5 +1,8 @@
 # Changelog cristiano-gallinelli-persona
 
+## 28/12/2026
+- 🔴 Voce aggiornata sui dieci articoli usciti dal 13/10 al 17/12/2026: titoli nei «Temi ossessivi», lessico nuovo parola per parola, due strutture nuove (il numero di tutti seguito fino a chi l'ha calcolato; l'esperimento su di sé con le ricevute) e tre posizioni nuove (chi misura vende la cura; uno zero dice meno di quanto sembra; farsi leggere sì, farsi riscrivere no). «Ultima verifica» e «Fonti» spostate al 28/12/2026.
+
 ## 22/12/2026
 - 🔴 «Tono generale»: regola di Cristiano del 21/12/2026 (globale, `feedback_voce_di_cris.md`): una mail tecnica a un cliente chiude con il verdetto e non con la conseguenza, e le sigle del cliente non si sciolgono.
 

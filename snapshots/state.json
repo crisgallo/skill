@@ -5,7 +5,7 @@
   "ga4-performance": "2026-09-19"
  },
  "chat": {
-  "ultima_lettura": "2026-12-27",
+  "ultima_lettura": "2026-12-28",
   "feedback_visti": {
    "feedback_tavole_carosello_chiare.md": {
     "modificato": "2026-09-22",
@@ -897,12 +897,13 @@
  "pendenti": {
   "seo-tecnica": {
    "dal": "2026-10-02",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "🟡 Sez. 14: spam update di settembre 2026 ancora in corso al 02/10 con una seconda ondata il 30/09 (fonte terza); pagina creating-helpful-content aggiornata il 01/10/2026 (chi, come, perché; automazione).",
     "🟡 09/10: sez. 14: September 2026 spam update completato l'08/10/2026 (14 giorni)",
     "24/11 🟡 sez. 12: back button hijacking, policy spam dal 13/04/2026 con FAQ del 23/11/2026",
-    "03/12 🟡 sez. 13: pagina ai-features riscritta come guida ufficiale alle feature di IA generativa (RAG, query fan-out, AEO/GEO = SEO, contenuti non-commodity); sez. 1: robots.txt in 5xx/429, 12 ore di stop e 30 giorni di cache"
+    "03/12 🟡 sez. 13: pagina ai-features riscritta come guida ufficiale alle feature di IA generativa (RAG, query fan-out, AEO/GEO = SEO, contenuti non-commodity); sez. 1: robots.txt in 5xx/429, 12 ore di stop e 30 giorni di cache",
+    "🔴 Core update di novembre (10-24/11) e dicembre (02-18/12) nella tabella, e core update di gennaio 2027 già annunciato da Google: export di Rendimento prima che parta, come leggere i cali fra Black Friday e Natale, riscontro da Search Console con l'hashtag."
    ]
   },
   "looker-studio": {
@@ -1063,14 +1064,18 @@
     "Sez. 5: pagina delle sessioni cloud riletta (/big-bets in beta, sessione inattiva mentre aspetta un'approvazione MCP, settings.json letto solo con un repository)",
     "Sez. 3 e 2: skill condivise dai colleghi e casi di rimborso dei crediti comprati (centro assistenza, 23/12/2026)",
     "Sez. 7: quick write e voce; sez. 1: correzioni su modelli consigliati e fast mode",
-    "Sez. 1: output strutturati senza più garanzia di schema sui 5.6; sez. 4: l'advisor sperimentale di Claude Code si spegne il 05/01/2027"
+    "Sez. 1: output strutturati senza più garanzia di schema sui 5.6; sez. 4: l'advisor sperimentale di Claude Code si spegne il 05/01/2027",
+    "🔴 Claude Duet: uscito dall'anteprima ma non disponibile per i piani fatturati in Italia; prima la skill lo dava in beta privata su richiesta.",
+    "🔴 Modalità automatica di Claude Code: aggiornare entro il 16/02/2027 (Claude Code 2.1.345, Desktop 19.9903.1).",
+    "🟡 Browser di Claude: accessi salvati, modulo sicuro per PIN e chiavi, codici di verifica; file verso le app collegate e messaggi fra progetti."
    ]
   },
   "cristiano-gallinelli-persona": {
    "dal": "2026-12-22",
    "livello": "sostanziale",
    "voci": [
-    "«Tono generale»: una mail tecnica a un cliente chiude con il verdetto e non con la conseguenza, le sigle del cliente non si sciolgono (Cristiano, 21/12/2026)"
+    "«Tono generale»: una mail tecnica a un cliente chiude con il verdetto e non con la conseguenza, le sigle del cliente non si sciolgono (Cristiano, 21/12/2026)",
+    "🔴 Voce aggiornata sui dieci articoli del blog usciti dal 13/10 al 17/12: titoli, lessico, due strutture nuove (il numero che tutti citano seguito fino a chi l'ha calcolato; il test su di sé con le ricevute) e tre posizioni nuove."
    ]
   },
   "google-ads-performance": {
@@ -1084,7 +1089,8 @@
     "Sez. 9, correzione: con lo Smart Bidding gli aggiustamenti di offerta non valgono, salvo -100% sul dispositivo",
     "Sez. 1, 4, 6, 7, 12: priorità fra Search e Performance Max, esclusione di brand, testi automatici e URL finale accesi di default, parole escluse, date di conversione, esclusione dei dati, targeting ottimizzato, salute e pubblici",
     "Sez. 2, 4, 9 e references: stagionalità, tetto di CPC, limiti dei testi, conto alla rovescia, pratiche di un'agenzia",
-    "Nuovo references/brand.md: il brand sono due lavori, raccogliere chi cerca il nome e farsi conoscere con video YouTube e Demand Gen; offerte, budget, limiti per la salute e misura della notorietà"
+    "Nuovo references/brand.md: il brand sono due lavori, raccogliere chi cerca il nome e farsi conoscere con video YouTube e Demand Gen; offerte, budget, limiti per la salute e misura della notorietà",
+    "🟡 Stop agli annunci Shopping in Italia dal 16/12: confermato dalla pagina ufficiale di Google Ads, senza data di fine."
    ]
   },
   "google-cloud": {
@@ -1133,7 +1139,8 @@
     "Sez. 9: il logo accanto al nome del commerciante sugli annunci Shopping si carica in Google Ads, non in Merchant Center",
     "Sez. 11: vista unificata dei prezzi e clic delle Promozioni non confrontabili con prima",
     "Sez. 1 e 5: requisiti dell'etichetta del prezzo scontato in Italia, primi 70 caratteri del titolo",
-    "Sez. 3: la Merchant API ha un solo permesso, che scrive; blocco nel proprio script e registrazione del progetto"
+    "Sez. 3: la Merchant API ha un solo permesso, che scrive; blocco nel proprio script e registrazione del progetto",
+    "🟡 Stop agli annunci Shopping in Italia dal 16/12: confermato dalla pagina ufficiale di Google Ads, senza data di fine."
    ]
   },
   "wordpress-woocommerce": {
@@ -1201,7 +1208,7 @@
   "matematico": "2026-12-11"
  },
  "newsletter": {
-  "ultima_lettura": "2026-12-27",
+  "ultima_lettura": "2026-12-28",
   "viste": {
    "1a0f2d6667188485": {
     "data": "2026-09-30",
@@ -2089,6 +2096,31 @@
     "data": "2026-12-27",
     "mittente": "Substack (newsletter di altro autore)",
     "esito": "saltata: fuori perimetro"
+   },
+   "1a2bb8173a18686f": {
+    "data": "2026-12-28",
+    "mittente": "AMP News",
+    "esito": "segnali sugli agenti, nessuna novità di piattaforma da integrare"
+   },
+   "1a2bb7ac4bc25a0b": {
+    "data": "2026-12-28",
+    "mittente": "Giorgio Taverniti, FastLetter N.63",
+    "esito": "segnale: Shopping Italia (pagina ufficiale trovata), Claude Duet non disponibile nel SEE (guida ufficiale trovata)"
+   },
+   "1a2bb5828f4aaabe": {
+    "data": "2026-12-28",
+    "mittente": "newsletter di opinione",
+    "esito": "fuori perimetro"
+   },
+   "1a2b941b8265b81e": {
+    "data": "2026-12-28",
+    "mittente": "Google Analytics",
+    "esito": "avviso limite di esportazione BigQuery, già in google-cloud"
+   },
+   "1a2b71f2cc190047": {
+    "data": "2026-12-28",
+    "mittente": "Google",
+    "esito": "avviso di sicurezza dell'account, fuori perimetro"
    }
   }
  },

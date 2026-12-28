@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 28/12/2026
+- 🟡 Stop agli annunci Shopping sulla Ricerca in Italia dal 16/12/2026: ora c'è la conferma sulla pagina ufficiale di Google Ads, senza data di fine. La regola non cambia.
+
 ## 27/12/2026
 - 🟡 Sez. 3: la Merchant API ha un solo permesso, che scrive; blocco nel proprio script e registrazione del progetto (via regia Mother, task 2.68, pagine ufficiali lette il 27/12/2026).
 

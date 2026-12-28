@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 28/12/2026
+- 🟡 Stop agli annunci Shopping sulla Ricerca in Italia dal 16/12/2026: ora c'è la conferma sulla pagina ufficiale di Google Ads, senza data di fine. La regola non cambia.
+
 ## 27/12/2026
 - 🔴 Nuovo file references/brand.md e richiamo in cima: il brand sono due lavori, raccogliere chi cerca il nome e farsi conoscere (video YouTube, Demand Gen, Display). Offerte, budget, formati, limiti per la salute, misura senza vendite, differenza minima visibile (Cristiano, 27/12/2026, via regia Mother, 6.114; pagine Google lette il 27/12/2026).
 

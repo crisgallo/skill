@@ -1,5 +1,8 @@
 # Changelog seo-tecnica
 
+## 28/12/2026
+- 🔴 Sez. 14: core update di novembre (10-24/11) e dicembre 2026 (02-18/12), spam update dell'08-09/12, core update di gennaio 2027 già annunciato; come leggere i cali a cavallo di Black Friday e Natale; preavvisi di Google sulla dashboard; riscontro da Search Console con l'hashtag; indirizzo nuovo della guida ai core update.
+
 ## 03/12/2026
 - 🟡 Sez. 13: pagina ai-features di Google riscritta come guida ufficiale alle feature di IA generativa (RAG, query fan-out, AEO/GEO = SEO, contenuti non-commodity, niente pagine per ogni query di fan-out); Sez. 1: comportamento di Google con robots.txt in 5xx/429 (12 ore di stop, 30 giorni di cache, niente fallback su errori DNS). Riletti il 03/12/2026.
 
