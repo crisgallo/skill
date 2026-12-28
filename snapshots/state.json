@@ -1042,6 +1042,22 @@
    "voci": [
     "Sez. 3 e 6: ordine dei test, spesa di canale e ricerche del marchio"
    ]
+  },
+  "meta-ads-performance": {
+   "dal": "2026-12-28",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 6: i contenuti correlati agganciati da soli alle bozze create dal connettore, che il connettore non legge: Storie e Reel si guardano nell'editor.",
+    "🟡 Nuovo references/integratori-claim.md: indicazioni sulla salute (Reg. CE 1924/2006 e due sentenze UE) e la formula «A chi serve?»."
+   ]
+  },
+  "google-ads-performance": {
+   "dal": "2026-12-28",
+   "livello": "minore",
+   "voci": [
+    "🟡 Sez. 6: le immagini di un annuncio Demand Gen già creato non si cambiano via API, si fa un annuncio nuovo (dal pannello da verificare).",
+    "🟡 Sez. 12: rimando alla scheda sugli integratori nella skill meta-ads-performance."
+   ]
   }
  },
  "ultima_mail": {
