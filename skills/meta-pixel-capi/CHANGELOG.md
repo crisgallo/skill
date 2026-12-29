@@ -1,5 +1,8 @@
 # Changelog meta-pixel-capi
 
+## 29/12/2026
+- 🟡 Rimando a `gtm` sez. 6: col consenso aggiuntivo il tag Pixel saltato non riparte da solo quando arriva il consenso.
+
 ## 26/12/2026
 - 🔴 Sez. 8 e 2: restrizioni per categoria del dataset e informazioni vietate lette sul Centro assistenza, conversioni personalizzate segnalate, avvertenza sugli eventi con nome personalizzato; il limite di 100 è per account.
 - 🟡 Sez. 4 e 11: acquisto dalla conferma d'ordine del server, più eventi dal browser che dal server (pratiche di un'agenzia; via regia Mother, task 2.66).

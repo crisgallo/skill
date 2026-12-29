@@ -1,5 +1,8 @@
 # Changelog meta-ads-performance
 
+## 29/12/2026
+- 🟡 Sez. 6: editor dei modelli del catalogo, condizioni per livello, grafica propria per un prodotto, prezzo dinamico, controllo delle anteprime prima di collegare (modello del 28/12/2026, sapere 2.75).
+
 ## 28/12/2026
 - 🟡 Sez. 6: i contenuti correlati agganciati da soli alle bozze create dal connettore, che il connettore non legge: Storie e Reel si guardano nell'editor. Caso del 27-28/12/2026, via regia Mother, task 2.71.
 - 🟡 Nuovo references/integratori-claim.md: indicazioni sulla salute (Reg. CE 1924/2006 e due sentenze UE) e la formula «A chi serve?». Testi letti alla fonte il 28/12/2026.

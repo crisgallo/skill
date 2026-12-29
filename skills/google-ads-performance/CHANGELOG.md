@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 29/12/2026
+- 🔴 Sez. 2: che cosa fa partire lo stato Apprendimento e che cosa no, durata massima 7 giorni, valutazione su 2 cicli o 2 settimane; la soglia del 20% sul budget vale solo per i geo-esperimenti (13020501 e 18073432 lette sulla pagina il 29/12/2026). Le voci 2 e 3 sul CPA target sono unite, senza togliere informazioni.
+
 ## 28/12/2026
 - 🟡 Stop agli annunci Shopping sulla Ricerca in Italia dal 16/12/2026: ora c'è la conferma sulla pagina ufficiale di Google Ads, senza data di fine. La regola non cambia.
 - 🟡 Sez. 6: le immagini di un annuncio Demand Gen già creato non si cambiano via API, si fa un annuncio nuovo (dal pannello da verificare). Caso del 28/12/2026, via regia Mother, task 2.71. Unite le due voci sul budget minimo di Demand Gen.

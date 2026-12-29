@@ -1,5 +1,9 @@
 # Changelog gtm (fino al 30/10/2026 «gtm-server-side»)
 
+## 29/12/2026
+- 🔴 Sez. 6: Pixel di Meta con consenso aggiuntivo su Initialization, il tag saltato non riparte quando arriva il consenso; correzione provata con modello personalizzato, evento e guardia (caso del 26/12/2026, sapere 2.75).
+- 🟡 Sez. 4: con «HeadlessChrome» il Pixel non manda la chiamata, si riprova con uno user agent normale e con WebKit (caso del 26/12/2026).
+
 ## 27/12/2026
 - 🟡 Sez. 5 e 12: lettura di un container via API v2 in sola lettura, quote, segreti da mascherare (via regia Mother, task 2.68, pagine ufficiali lette il 27/12/2026).
 

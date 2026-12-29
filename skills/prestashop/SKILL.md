@@ -272,6 +272,9 @@ Pannello: **Parametri negozio > Traffico e SEO > SEO e URL** ([docs 8, SEO and U
 📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voce del 05/12/2026, ricevuta l'08/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; vale finché il pannello non cambia.
 - **Smart Blog non programma l'uscita di un articolo.** Nel modulo Smart Blog di SmartDataSoft la «Published Date» non nasconde l'articolo: le query di lettura in `classes/SmartBlogPost.php` guardano solo `active=1`, quindi il testo nuovo salvato su un articolo attivo va online subito. Se l'articolo deve uscire a un'ora decisa, o se si riscrive un articolo già online senza farlo vedere a metà, si prepara l'HTML a parte e il cambio si fa in quel momento, a mano o con un controllo programmato (e-commerce, 05/12/2026; codice del modulo letto dalla chat del progetto).
 
+📌 **Verificato in pratica dalle chat di progetto (saperi della regia Mother, voci del 26/12/2026, ricevute il 29/12/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova non li smentisce.
+- 🟡 **Vendite e margini per prodotto dal Manager SQL.** Con una SELECT si leggono tutte le righe degli ordini di un anno. Il prezzo sulla riga è **già al netto dello sconto sul prodotto**: non si toglie una seconda volta. Controllo di quadratura: la somma delle righe di ogni ordine deve tornare con `total_products` (nel caso tornava in tutti gli ordini letti). ⚠️ Il **costo d'acquisto sulla riga può essere zero ovunque** se il negozio non lo compila: prima di promettere un margine per prodotto si guarda se il campo è pieno, altrimenti serve un foglio costi del cliente (e-commerce, 26/12/2026).
+
 
 ---
 

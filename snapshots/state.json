@@ -967,13 +967,14 @@
   },
   "gtm": {
    "dal": "2026-12-10",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "🟡 Sez. 5: il tag Google è un container, ogni modifica passa da una versione pubblicata (sapere via Mother, 10/12)",
     "🟡 Sez. 6 e 12: gtm.js contro prova sulle tre scelte (Clarity trattenuto dalla CMP); LiveChat via integrazione GTM e eventi della Chat Widget JS API (saperi via Mother, 12/12)",
     "🟡 Sez. 4: Tag Assistant chiede conferma prima di seguire il debug su un dominio o sottodominio diverso da quello di partenza, e la pagina può ricaricarsi (pagina 10039345 aggiornata, letta il 15/12).",
     "🟡 Sez. 12: LiveChat (Text) senza ruolo di sola lettura (Owner, Admin, Member), listino per utente (Essential 19 $ annuale o 25 $ mensile, Growth 79 o 99 $), un admin è un posto pagato: per il tracciamento si lavora senza accesso (via Mother, fonti lette il 15/12).",
-    "Sez. 5 e 12: lettura di un container via API v2 in sola lettura, quote, segreti da mascherare"
+    "Sez. 5 e 12: lettura di un container via API v2 in sola lettura, quote, segreti da mascherare",
+    "🔴 29/12: Pixel di Meta con consenso aggiuntivo su Initialization, il tag saltato non riparte quando arriva il consenso e la prima pagina si perde: correzione provata. 🟡 Con Chrome headless il Pixel sembra non scattare: si riprova con uno user agent normale."
    ]
   },
   "viaggi-treno-italia": {
@@ -1053,22 +1054,25 @@
    "livello": "minore",
    "voci": [
     "🟡 Sez. 6: i contenuti correlati agganciati da soli alle bozze create dal connettore, che il connettore non legge: Storie e Reel si guardano nell'editor.",
-    "🟡 Nuovo references/integratori-claim.md: indicazioni sulla salute (Reg. CE 1924/2006 e due sentenze UE) e la formula «A chi serve?»."
+    "🟡 Nuovo references/integratori-claim.md: indicazioni sulla salute (Reg. CE 1924/2006 e due sentenze UE) e la formula «A chi serve?».",
+    "🟡 29/12: editor dei modelli del catalogo, condizioni per livello e grafica propria per un prodotto."
    ]
   },
   "google-ads-performance": {
    "dal": "2026-12-28",
-   "livello": "minore",
+   "livello": "sostanziale",
    "voci": [
     "🟡 Sez. 6: le immagini di un annuncio Demand Gen già creato non si cambiano via API, si fa un annuncio nuovo (dal pannello da verificare).",
-    "🟡 Sez. 12: rimando alla scheda sugli integratori nella skill meta-ads-performance."
+    "🟡 Sez. 12: rimando alla scheda sugli integratori nella skill meta-ads-performance.",
+    "🔴 29/12: budget e target non fanno partire lo stato Apprendimento; dura al massimo 7 giorni, si valuta su 2 cicli di conversione o 2 settimane; la soglia del 20% vale solo per i geo-esperimenti."
    ]
   },
   "prestashop": {
    "dal": "2026-12-29",
    "livello": "minore",
    "voci": [
-    "🟡 29/12: PrestaShop Upgrade Toolbox, la migrazione da 1.6/1.7 a 9 guidata da un agente IA: cosa chiedere all'hosting, attenzione ai dati dei clienti, passaggio finale non ancora provato su un progetto reale."
+    "🟡 29/12: PrestaShop Upgrade Toolbox, la migrazione da 1.6/1.7 a 9 guidata da un agente IA: cosa chiedere all'hosting, attenzione ai dati dei clienti, passaggio finale non ancora provato su un progetto reale.",
+    "🟡 29/12: vendite e margini per prodotto dal Manager SQL, con la quadratura su total_products."
    ]
   },
   "redmine-harvest": {
@@ -1090,6 +1094,13 @@
    "livello": "minore",
    "voci": [
     "🟡 29/12: pagine aziendali LinkedIn in calo su Google dopo i core update di novembre e dicembre (osservazione di terzi)."
+   ]
+  },
+  "meta-pixel-capi": {
+   "dal": "2026-12-29",
+   "livello": "minore",
+   "voci": [
+    "🟡 29/12: rimando alla correzione del consenso in gtm sez. 6."
    ]
   }
  },
