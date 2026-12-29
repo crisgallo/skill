@@ -1,5 +1,8 @@
 # Changelog ebay-venditore
 
+## 29/12/2026
+- 🔴 Sez. 6: «Spedire con eBay» per i venditori privati, impostata da sola sulle inserzioni idonee: etichetta fornita da eBay, tre corrieri, copertura fino a 500 euro, tracciamento automatico senza «segna come spedito», QR solo per Poste Italiane e BRT (pagine ufficiali 5575 e 4088 lette il 29/12/2026; data di avvio [DA VERIFICARE]).
+
 ## 12/12/2026
 - 🟡 Sez. 7 e 13: saperi via Mother (12/12): ordine non pagato annullato su richiesta del compratore senza difetto né rimborso, «Rimetti in vendita» da spegnere; fuori sede programmato con data e ora, Inserzioni sponsorizzate restano attive ma non costano a vendite sospese.
 

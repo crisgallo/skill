@@ -5,7 +5,7 @@ description: "Regole operative verificate per fare audit, brief agli sviluppator
 
 # PrestaShop: regole operative
 
-**Ultima verifica delle fonti: 24 dicembre 2026.**
+**Ultima verifica delle fonti: 29 dicembre 2026.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -53,6 +53,7 @@ Stato al 20/09/2026:
 
 - Lo strumento ufficiale è il modulo **Update Assistant** (`autoupgrade`, v7.x; 7.6.6 ad agosto 2026): parte da **1.7 o superiore**, richiede PHP 7.1+, fa backup e ripristino, ha una CLI, canali "online / online_recommended / local" ([GitHub autoupgrade](https://github.com/PrestaShop/autoupgrade)). Per 9.1 serve la **7.6.0+**, che rileva i moduli incompatibili prima di partire ([build 9.1](https://build.prestashop-project.org/news/2026/prestashop-9-1-0-available/)).
 - **Da 1.6 si passa in due tappe**: prima 1.6 → 1.7 con autoupgrade 4.14.3, poi 1.7 → 8/9 con la versione corrente ([GitHub autoupgrade](https://github.com/PrestaShop/autoupgrade)).
+- 🟡 **PrestaShop Upgrade Toolbox: migrazione da 1.6 o 1.7 a PrestaShop 9 guidata da un agente IA** ([resoconto del PS Summit, 22/12/2026](https://build.prestashop-project.org/news/2026/ps-summit-2026-lyon-wrap-up/) e [repository ufficiale](https://github.com/PrestaShopCorp/PrestaShop-Upgrade-Toolbox), letti il 29/12/2026). Sette skill per Claude Code, Cursor, Codex e Gemini CLI, licenza OSL 3.0: audit, dati, moduli, riscrittura moduli, tema, integrità e passaggio finale. **Da chiedere all'hosting prima di partire:** copia dei file, dump del database, log di accesso di almeno una o due settimane, crontab, server di destinazione con PHP e MySQL adatti a PrestaShop 9. ⚠️ **Privacy:** l'agente manda al fornitore del modello quello che legge, dati dei clienti compresi: serve prima l'accordo del negoziante, titolare dei dati, e un contratto che lo copra (art. 28 GDPR). ⚠️ La [pagina di maturità](https://github.com/PrestaShopCorp/PrestaShop-Upgrade-Toolbox/blob/HEAD/docs/maturity.md) dichiara che **il passaggio finale in produzione non è ancora stato provato su un progetto reale**: per un PM è un buon elenco di controlli e un aiuto per audit e preventivo, non un motivo per saltare lo staging e lo sviluppatore.
 - 🔴 **Il modulo disinstalla da solo i moduli che giudica incompatibili**, anche senza consenso esplicito (segnalazione [#1773](https://github.com/PrestaShop/autoupgrade/issues/1773), 9.0.3 → 9.1.0). Prima di lanciare: esporto della lista moduli con versioni, e verifica di quali hanno una versione per la major di arrivo.
 - Sempre su **staging** con copia del database; mai sul negozio vivo la prima volta. Backup completo file + DB anche se il modulo lo fa da sé ([build 9.1.5](https://build.prestashop-project.org/news/2026/prestashop-9-1-5-security-release/)).
 

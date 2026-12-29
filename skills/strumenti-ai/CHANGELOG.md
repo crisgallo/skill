@@ -1,5 +1,8 @@
 # Changelog strumenti-ai
 
+## 29/12/2026
+- 🟡 Sez. 5: `/big-bets` riscritta sulla pagina aggiornata: piani (Max, Ultra, posti premium di Team; non Pro né Enterprise), durata, allegati e connettori, avvio di un lavoro con il numero (letta il 29/12/2026).
+
 ## 28/12/2026
 - 🔴 Claude Duet: uscito dall'anteprima il 10/12/2026 ma non disponibile per i piani fatturati nel SEE, quindi in Italia; corretta la voce che lo dava in beta privata su richiesta.
 - 🔴 Modalità automatica di Claude Code: aggiornare entro il 16/02/2027 (Claude Code 2.1.345, Desktop 19.9903.1).

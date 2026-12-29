@@ -1,5 +1,8 @@
 # Changelog seo-tecnica
 
+## 29/12/2026
+- 🟡 Sez. 14: calo delle pagine aziendali LinkedIn su Google e negli AI Overview dopo i core update di novembre e dicembre 2026 (osservazione di terzi, 28/12/2026).
+
 ## 28/12/2026
 - 🔴 Sez. 14: core update di novembre (10-24/11) e dicembre 2026 (02-18/12), spam update dell'08-09/12, core update di gennaio 2027 già annunciato; come leggere i cali a cavallo di Black Friday e Natale; preavvisi di Google sulla dashboard; riscontro da Search Console con l'hashtag; indirizzo nuovo della guida ai core update.
 

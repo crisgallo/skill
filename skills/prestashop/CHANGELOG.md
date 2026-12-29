@@ -1,5 +1,8 @@
 # Changelog prestashop
 
+## 29/12/2026
+- 🟡 Sez. 2: PrestaShop Upgrade Toolbox, sette skill per agenti IA che guidano la migrazione da 1.6/1.7 a 9: cosa chiedere all'hosting, avvertenza sui dati personali, passaggio finale non ancora provato su un progetto reale (resoconto PS Summit del 22/12/2026 e repository ufficiale, letti il 29/12/2026).
+
 ## 24/12/2026
 - 🔴 Sez. 10: Slider Revolution (CVE-2026-117360), uscita la versione corretta 6.2.22.6 per PrestaShop 9.x; installazione pulita obbligatoria, negozi su versioni precedenti dal fornitore del tema (Friends of Presta, letta il 24/12/2026).
 
