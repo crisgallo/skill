@@ -233,6 +233,7 @@ Pannello: **Parametri negozio > Traffico e SEO > SEO e URL** ([docs 8, SEO and U
 - Banner cookie con Consent Mode v2 e tag bloccati prima del consenso (sez. 7).
 - Feed Merchant Center con 0 disapprovazioni per prezzo o pagina non disponibile su un campione di combinazioni (sez. 8).
 - Elenco moduli con versione e licenza, per ogni negozio (sez. 11).
+- 🟡 **Provare un modulo in quattro passi prima di usarlo sul negozio** (sapere della regia Mother del 30/12/2026, caso nostro, non documentazione PrestaShop): 1) sintassi di ogni file con `php -l`, che controlla **senza eseguire il codice** ([manuale PHP](https://www.php.net/manual/en/features.commandline.options.php), letto il 30/12/2026); 2) prove con un finto negozio, cioè con le funzioni di PrestaShop simulate; 3) prova a vuoto sul sito, che elenca che cosa cambierebbe senza scrivere; 4) **una pagina sola**, riletta prima di fare il resto. Con questo giro centinaia di correzioni di refusi sono state fatte in pochi minuti invece di 5-6 ore a mano (stima nostra). ⚠️ `php -l` vale per la versione di PHP con cui gira: si usa quella del negozio (sez. 1), e un esito pulito non dice che il modulo funziona. Il giro non sostituisce backup e staging (sez. 2). Sul Mac della regia PHP si lancia da un programma a parte, versione 8.1.34 al 30/12/2026, non da quello di sistema: va bene per i negozi su PHP 8.1, per gli altri serve la loro versione.
 
 ---
 

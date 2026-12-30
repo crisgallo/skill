@@ -1,5 +1,8 @@
 # Changelog prestashop
 
+## 30/12/2026
+- 🟡 Sez. 14: provare un modulo in quattro passi (`php -l`, finto negozio, prova a vuoto, una pagina sola), con la versione di PHP del negozio (sapere della regia Mother del 30/12/2026).
+
 ## 29/12/2026
 - 🟡 Sez. 2: PrestaShop Upgrade Toolbox, sette skill per agenti IA che guidano la migrazione da 1.6/1.7 a 9: cosa chiedere all'hosting, avvertenza sui dati personali, passaggio finale non ancora provato su un progetto reale (resoconto PS Summit del 22/12/2026 e repository ufficiale, letti il 29/12/2026).
 - 🟡 Sez. 15: vendite e margini per prodotto dal Manager SQL, prezzo di riga già scontato, quadratura con `total_products`, costo d'acquisto spesso vuoto (caso del 26/12/2026, sapere 2.75).

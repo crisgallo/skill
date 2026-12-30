@@ -1069,7 +1069,8 @@
    "livello": "minore",
    "voci": [
     "🟡 29/12: PrestaShop Upgrade Toolbox, la migrazione da 1.6/1.7 a 9 guidata da un agente IA: cosa chiedere all'hosting, attenzione ai dati dei clienti, passaggio finale non ancora provato su un progetto reale.",
-    "🟡 29/12: vendite e margini per prodotto dal Manager SQL, con la quadratura su total_products."
+    "🟡 29/12: vendite e margini per prodotto dal Manager SQL, con la quadratura su total_products.",
+    "🟡 30/12: provare un modulo in quattro passi prima di usarlo sul negozio: `php -l`, finto negozio, prova a vuoto, una pagina sola."
    ]
   },
   "redmine-harvest": {
