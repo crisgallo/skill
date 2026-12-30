@@ -1,5 +1,8 @@
 # Changelog viaggi-treno-italia
 
+## 30/12/2026
+- 🟡 Sez. 5: Italo Più, promozione di soglie e benefici prorogata al 30/05/2027 (soglie invariate); precisato quando i punti sono doppi (pagine rilette il 30/12/2026).
+
 ## 25/12/2026
 - 🟡 Sez. 8 e 10: orari Adriabus delle festività (23/12-05/01) e avviso ATAC sugli SMS falsi (lette il 25/12/2026).
 

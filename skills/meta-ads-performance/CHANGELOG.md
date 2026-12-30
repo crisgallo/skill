@@ -1,5 +1,8 @@
 # Changelog meta-ads-performance
 
+## 30/12/2026
+- 🟡 Sez. 2: location fee, Turchia al 2,5% dal 01/01/2027 (fonte terza); Italia invariata al 3%.
+
 ## 29/12/2026
 - 🟡 Sez. 6: editor dei modelli del catalogo, condizioni per livello, grafica propria per un prodotto, prezzo dinamico, controllo delle anteprime prima di collegare (modello del 28/12/2026, sapere 2.75).
 

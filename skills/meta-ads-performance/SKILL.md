@@ -85,7 +85,7 @@ La direzione è **pochi gruppi grandi con molte creatività dentro**, non venti 
 
 ### Location fee (dal 01/07/2026)
 
-Sulle inserzioni viste in Europa Meta addebita un sovrapprezzo per Paese **fuori dal budget della campagna**, come voce separata in Fatturazione: **Italia 3%**, Francia 3%, Spagna 3%, UK 2%, Austria 5%, Turchia 5%. Il ROAS letto dal pannello è al lordo di quel 3%. Fonti: [tdmp](https://www.tdmp.co.uk/insights/meta-location-fees-dst-landing-july-2026-costs-billing-and-affected-ads-explained) · [almcorp](https://almcorp.com/blog/meta-location-fees-2026-ad-price-increase-six-countries/) · [digitalapplied](https://www.digitalapplied.com/blog/meta-europe-location-fees-july-2026-advertiser-guide).
+Sulle inserzioni viste in Europa Meta addebita un sovrapprezzo per Paese **fuori dal budget della campagna**, come voce separata in Fatturazione: **Italia 3%**, Francia 3%, Spagna 3%, UK 2%, Austria 5%, Turchia 5% (🟡 **2,5% dal 01/01/2027**, secondo digitalapplied che ha riletto la pagina di Meta il 29/12/2026; per l'Italia resta il 3%, lo stesso che Google applica dal 01/01/2027). Il ROAS letto dal pannello è al lordo di quel 3%. Fonti: [tdmp](https://www.tdmp.co.uk/insights/meta-location-fees-dst-landing-july-2026-costs-billing-and-affected-ads-explained) · [almcorp](https://almcorp.com/blog/meta-location-fees-2026-ad-price-increase-six-countries/) · [digitalapplied](https://www.digitalapplied.com/blog/meta-europe-location-fees-july-2026-advertiser-guide).
 
 ### Posizionamenti (aggiornato 20/09/2026)
 

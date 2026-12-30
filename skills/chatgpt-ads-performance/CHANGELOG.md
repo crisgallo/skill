@@ -1,5 +1,9 @@
 # Changelog chatgpt-ads-performance
 
+## 30/12/2026
+- 🔴 Sez. 7: vietati come destinazione gli URL Instagram e i link diretti a chat di messaggistica, anche con redirect (policy v1.8, letta il 30/12/2026).
+- 🟡 Sez. 2 e 9: tetto giornaliero di account solo con fattura posticipata; tempi e significato della scheda Products per le campagne da feed (lette il 30/12/2026).
+
 ## 24/12/2026
 - 🟡 Sez. 2, correzione: la frase sui visitatori nuovi è del solo VistaPrint, non dei quattro inserzionisti.
 

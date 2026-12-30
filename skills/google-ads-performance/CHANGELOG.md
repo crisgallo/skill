@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 30/12/2026
+- 🔴 Sez. 13: supplemento Google per gli annunci pubblicati in Italia dal 2,5% al 3% dal 01/01/2027 (Francia dal 2% al 3%), fuori dal budget e prima dell'IVA (pagina ufficiale 9750227 letta il 30/12/2026).
+
 ## 29/12/2026
 - 🔴 Sez. 2: che cosa fa partire lo stato Apprendimento e che cosa no, durata massima 7 giorni, valutazione su 2 cicli o 2 settimane; la soglia del 20% sul budget vale solo per i geo-esperimenti (13020501 e 18073432 lette sulla pagina il 29/12/2026). Le voci 2 e 3 sul CPA target sono unite, senza togliere informazioni.
 

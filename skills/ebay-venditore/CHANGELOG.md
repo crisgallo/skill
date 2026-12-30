@@ -1,5 +1,8 @@
 # Changelog ebay-venditore
 
+## 30/12/2026
+- 🔴 Sez. 2: commissioni dei professionali corrette sulla pagina riletta il 30/12/2026: accessori elettronici e ricambi per elettrodomestici 9,5 % (non 8,5 %); aggiunti giardino, carte collezionabili e borse.
+
 ## 29/12/2026
 - 🔴 Sez. 6: «Spedire con eBay» per i venditori privati, impostata da sola sulle inserzioni idonee: etichetta fornita da eBay, tre corrieri, copertura fino a 500 euro, tracciamento automatico senza «segna come spedito», QR solo per Poste Italiane e BRT (pagine ufficiali 5575 e 4088 lette il 29/12/2026; data di avvio [DA VERIFICARE]).
 

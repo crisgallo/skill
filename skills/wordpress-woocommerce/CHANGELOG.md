@@ -1,5 +1,9 @@
 # Changelog wordpress-woocommerce
 
+## 30/12/2026
+- 🔴 Sez. 2: WooCommerce 11.4.2 (29/12/2026), patch di sicurezza con aggiornamento del database: checkout e pagamenti, permessi su ordini e clienti, chiavi REST API, Store API, importazione CSV, e-mail. Richiede WordPress 7.1; nessuna patch gemella per i rami 11.3 e precedenti al 30/12.
+- 🟡 Sez. 2: WooCommerce Subscriptions 9.6.0 (24/12/2026), promemoria di rinnovo e modelli e-mail cambiati per tutti, avviso dei 14 giorni solo per il Regno Unito; WordPress 7.3 proposta per il 20/04/2027.
+
 ## 26/12/2026
 - 🟡 Sez. 6: titolo e autore nel riquadro LinkedIn vengono dall'oEmbed di WordPress, correzione col filtro oembed_response_data e nome utente esposto (caso nostro del 24/12/2026, codice di WordPress letto il 26/12/2026).
 
