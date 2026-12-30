@@ -1030,17 +1030,6 @@
     "🟡 30/12: tetto giornaliero di account solo con fattura posticipata; tempi della scheda Products per le campagne da feed."
    ]
   },
-  "wordpress-woocommerce": {
-   "dal": "2026-12-23",
-   "livello": "sostanziale",
-   "voci": [
-    "Sez. 9: pagina delle imposte aggiornata (stima delle aliquote per l'indirizzo del negozio, posizione predefinita del cliente, suffisso sui prodotti variabili)",
-    "Sez. 2: aggiornare un plugin con admin-ajax, timeout che non vuol dire errore",
-    "Sez. 6: titolo e autore nel riquadro LinkedIn vengono dall'oEmbed",
-    "🔴 30/12: WooCommerce 11.4.2 del 29/12, patch di sicurezza con aggiornamento del database: checkout e pagamenti, permessi su ordini e clienti, chiavi REST API, Store API, importazione CSV, e-mail. Richiede WordPress 7.1; nessuna patch gemella per i rami 11.3 e precedenti.",
-    "🟡 30/12: WooCommerce Subscriptions 9.6.0, promemoria di rinnovo cambiati per tutti; WordPress 7.3 proposta per il 20/04/2027."
-   ]
-  },
   "matematico": {
    "dal": "2026-12-26",
    "livello": "minore",
@@ -1125,7 +1114,7 @@
   "chatgpt-ads-performance": "2026-12-21",
   "ga4-performance": "2026-12-14",
   "linkedin-ads": "2026-11-30",
-  "wordpress-woocommerce": "2026-12-21",
+  "wordpress-woocommerce": "2026-12-30",
   "meta-ads-performance": "2026-12-28",
   "meta-pixel-capi": "2026-12-28",
   "trello": "2026-12-28",
