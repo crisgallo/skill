@@ -1,5 +1,8 @@
 # Changelog meta-ads-performance
 
+## 31/12/2026
+- 🟡 Sez. 2: posizionamenti riscritti dal connettore (`video_feeds` ed Esplora rifiutati) e posizionamento da togliere a una sola inserzione. Sez. 6: il feed supplementare non cambia prezzo e prezzo scontato (guida Meta letta il 31/12/2026), etichetta di sconto nel Reel di Facebook. Sez. 7: ripubblicata la Pagina, il connettore elenca di nuovo il profilo Instagram. Casi nostri del 24-30/12/2026, via regia Mother, task 2.84.
+
 ## 30/12/2026
 - 🟡 Sez. 2: location fee, Turchia al 2,5% dal 01/01/2027 (fonte terza); Italia invariata al 3%.
 
