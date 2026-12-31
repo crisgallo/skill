@@ -1,5 +1,8 @@
 # Changelog microsoft-ads
 
+## 31/12/2026
+- 🟡 Quote StatCounter Italia aggiornate a novembre 2026: Bing 5,43%, Yahoo 5,01%, DuckDuckGo 0,62% (CSV letto il 31/12/2026).
+
 ## 23/12/2026
 - 🟡 Sez. 13: post sul versionamento dell'API riscritto (SDK aggiornati senza azioni, header obbligatorio per i client custom, proxy da rigenerare), riletto il 23/12/2026.
 

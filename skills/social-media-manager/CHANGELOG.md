@@ -1,5 +1,8 @@
 # Changelog social-media-manager
 
+## 31/12/2026
+- 🔴 Sez. 5: dal 30/12/2026 sotto i reel degli articoli torna il commento fisso, sempre identico e senza link; sotto il carosello niente (regola di Cristiano, supera quella del 09/12).
+
 ## 26/12/2026
 - 🔴 Sez. 5: Business Suite da computer non apre il compositore per un profilo Instagram senza Pagina; su LinkedIn cancellare il link dal testo di un post programmato toglie il riquadro (prove nostre del 24/12/2026, via regia Mother).
 - 🟡 Sez. 2: limiti di una Pagina Facebook appena creata (nome, nome utente, post della foto) e cambi di nome su Instagram e LinkedIn.

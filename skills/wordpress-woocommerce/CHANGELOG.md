@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 31/12/2026
+- 🟡 Cache: la guida WooCommerce ora esclude dalla cache condivisa anche le pagine con blocchi Tutti i prodotti, Carrello o Checkout per chi ha una sessione, e le richieste con il parametro di sessione (riletta il 31/12/2026).
+
 ## 30/12/2026
 - 🔴 Sez. 2: WooCommerce 11.4.2 (29/12/2026), patch di sicurezza con aggiornamento del database: checkout e pagamenti, permessi su ordini e clienti, chiavi REST API, Store API, importazione CSV, e-mail. Richiede WordPress 7.1; nessuna patch gemella per i rami 11.3 e precedenti al 30/12.
 - 🟡 Sez. 2: WooCommerce Subscriptions 9.6.0 (24/12/2026), promemoria di rinnovo e modelli e-mail cambiati per tutti, avviso dei 14 giorni solo per il Regno Unito; WordPress 7.3 proposta per il 20/04/2027.

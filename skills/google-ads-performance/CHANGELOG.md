@@ -1,5 +1,8 @@
 # Changelog google-ads-performance
 
+## 31/12/2026
+- 🔴 Sez. 13: da gennaio 2027 l'account va in pausa anche se pubblica contenuti soggetti a limitazioni senza la certificazione richiesta; termine per mettersi in regola 30/01/2027 (aggiornamento 19018884 letto il 31/12/2026).
+
 ## 30/12/2026
 - 🔴 Sez. 13: supplemento Google per gli annunci pubblicati in Italia dal 2,5% al 3% dal 01/01/2027 (Francia dal 2% al 3%), fuori dal budget e prima dell'IVA (pagina ufficiale 9750227 letta il 30/12/2026).
 

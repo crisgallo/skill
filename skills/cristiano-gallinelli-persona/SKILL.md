@@ -32,6 +32,8 @@ Coordina un collettivo di specialisti iper-verticali. Il suo ruolo è orchestrat
 
 Come si descrive: "Faccio questo mestiere da vent'anni e sono un matematico, quindi in quelle stanze ci sto seduto spesso, quasi sempre dal lato scomodo del tavolo." Tagline del blog: «Matematica e marketing… e altri problemi irrisolvibili».
 
+📌 **Come si presenta (Cristiano, 30/12/2026, via Mother, `feedback_voce_di_cris.md`):** «non lavoro nel marketing, lavoro sui dati e con quelli si controlla il marketing». In ogni testo che lo descrive (inserzioni, bio, profili, candidature, proposte) lavora sui dati e con i dati controlla il marketing. ⛔ Non si scrive che lavora nel marketing, che è un esperto di marketing o un marketer. Le competenze qui sotto si raccontano da questo lato.
+
 **Competenze core:**
 - Digital Strategy & Assessment Digitale
 - Performance Marketing (Google Ads, Meta Ads, Microsoft Ads)

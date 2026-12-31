@@ -1,5 +1,8 @@
 # Changelog cristiano-gallinelli-persona
 
+## 31/12/2026
+- 🔴 «Chi è Cristiano»: come si presenta, lavora sui dati e con i dati controlla il marketing; mai «lavora nel marketing», «esperto di marketing» o «marketer» (regola di Cristiano del 30/12/2026).
+
 ## 28/12/2026
 - 🔴 Voce aggiornata sui dieci articoli usciti dal 13/10 al 17/12/2026: titoli nei «Temi ossessivi», lessico nuovo parola per parola, due strutture nuove (il numero di tutti seguito fino a chi l'ha calcolato; l'esperimento su di sé con le ricevute) e tre posizioni nuove (chi misura vende la cura; uno zero dice meno di quanto sembra; farsi leggere sì, farsi riscrivere no). «Ultima verifica» e «Fonti» spostate al 28/12/2026.
 
