@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 01/01/2027
+- 🔴 Sez. 2: WooPayments, aggiornamento di sicurezza del 31/12/2026 per tutte le versioni dalla 1.2.0 alla 11.3.1, versione corretta 11.3.2 e correzioni per ramo; aggiornare WooCommerce non basta, è un plugin separato.
+
 ## 31/12/2026
 - 🟡 Cache: la guida WooCommerce ora esclude dalla cache condivisa anche le pagine con blocchi Tutti i prodotti, Carrello o Checkout per chi ha una sessione, e le richieste con il parametro di sessione (riletta il 31/12/2026).
 

@@ -1,5 +1,8 @@
 # Changelog ebay-venditore
 
+## 01/01/2027
+- 🟡 Sez. 2: tariffa internazionale dei privati, abbinate le tre percentuali alle destinazioni (tabella eBay letta l'01/01/2027).
+
 ## 30/12/2026
 - 🔴 Sez. 2: commissioni dei professionali corrette sulla pagina riletta il 30/12/2026: accessori elettronici e ricambi per elettrodomestici 9,5 % (non 8,5 %); aggiunti giardino, carte collezionabili e borse.
 

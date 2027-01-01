@@ -5,7 +5,7 @@ description: "Regole operative verificate per vendere su eBay.it da venditore pr
 
 # eBay (venditore): regole operative
 
-**Ultima verifica delle fonti: 30 dicembre 2026.**
+**Ultima verifica delle fonti: 1 gennaio 2027.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -30,7 +30,7 @@ description: "Regole operative verificate per vendere su eBay.it da venditore pr
 **Venditore privato con indirizzo nello Spazio economico europeo** ([Tariffe venditori privati, aggiornata 01/09/2026](https://www.ebay.it/help/selling/fees-credits-invoices/tariffe-vendita?id=4822)):
 - **Nessuna commissione sul valore finale e nessuna tariffa di adeguamento normativo.** **150 inserzioni gratuite al mese**, poi **0,35 euro** a inserzione (addebitate alla creazione o alla rimessa in vendita manuale; le aste rimesse in vendita in automatico e i Compralo Subito che si rinnovano ogni mese non si pagano e non consumano la quota). Esclusi Veicoli (9 euro + 35 euro), Contatto Diretto, alcune Barche.
 - **La tariffa la paga l'acquirente**: **Protezione acquisti** dal **01/09/2026** per gli acquisti da privati con indirizzo in Italia o Francia ([informazioni per i venditori](https://www.ebay.it/help/selling/selling/pricing-items/buyer-protection-information-sellers?id=5595), [per gli acquirenti](https://www.ebay.it/help/buying/paying-items/buyer-protection-fee?id=5594)): **0,10 euro fissi per oggetto + 7 % fino a 20 euro, 4 % da 20,01 a 300, 2 % da 300,01 a 4.000, niente oltre**, sul solo prezzo dell'oggetto senza spedizione. Il venditore vede e imposta il prezzo senza tariffa; l'acquirente vede il totale (5 euro diventano «5,45 euro + spedizione»). Nelle aste e nelle proposte la tariffa è dentro l'offerta: **il venditore incassa l'offerta meno la tariffa**, e nelle controproposte eBay mostra la scomposizione prima di accettare. Rimborso totale all'acquirente = tariffa restituita per intero; parziale = quota proporzionale. ⚠️ Un confronto di prezzo con Vinted o Subito si fa sul totale che vede l'acquirente, non sul prezzo del venditore.
-- Fuori eurozona e Svezia il privato paga una **tariffa internazionale** (1,46 %, 1,95 % o 4,03 % per fascia di destinazione: la tabella non si legge via fetch, si guarda sulla pagina); i privati registrati **fuori** dallo SEE pagano ancora il vecchio 5 % + 0,35 euro + 0,43 %.
+- Fuori eurozona e Svezia il privato paga una **tariffa internazionale**: **1,46 %** verso il Regno Unito, **1,95 %** verso il resto d'Europa fuori eurozona (Svizzera, Danimarca, Norvegia, Polonia, Repubblica Ceca, Ungheria e altri), **4,03 %** verso tutti gli altri paesi (tabella letta l'01/01/2027); i privati registrati **fuori** dallo SEE pagano ancora il vecchio 5 % + 0,35 euro + 0,43 %.
 - Opzioni: fino a **24 foto gratis**, Proposta d'acquisto gratis, sottotitolo 0,50 euro, seconda categoria 0,35 euro, **prezzo di riserva 3 % (min 3, max 150 euro) dovuto anche se non si vende**.
 
 **Venditore professionale** ([Tariffe venditori professionali](https://www.ebay.it/help/selling/fees-credits-invoices/tariffe-venditori-professionali?id=4809)):
