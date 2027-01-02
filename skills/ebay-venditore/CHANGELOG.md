@@ -2,6 +2,7 @@
 
 ## 02/01/2027
 - 🔴 Inserzioni sponsorizzate, strategia generale: la tariffa scatta anche se a cliccare nei 30 giorni è stato un altro acquirente, e si somma ai clic della prioritaria (pagine eBay 5295 e 4164, lette il 02/01/2027).
+- 🟡 Dai casi del 30 e 31/12/2026 (regia Mother): batterie sopra 100 Wh, assicurazione dell'etichetta a 35 euro, prezzo scritto e prezzo visto da chi compra.
 
 ## 01/01/2027
 - 🟡 Sez. 2: tariffa internazionale dei privati, abbinate le tre percentuali alle destinazioni (tabella eBay letta l'01/01/2027).

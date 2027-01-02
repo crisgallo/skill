@@ -968,7 +968,8 @@
     "🔴 29/12: «Spedire con eBay» per i venditori privati si imposta da sola sulle inserzioni idonee: etichetta fornita da eBay con Poste Italiane, BRT o InPost, copertura fino a 500 euro, tracciamento automatico senza segnare «spedito» a mano; QR solo per Poste Italiane e BRT.",
     "🔴 30/12: commissioni dei professionali corrette: accessori elettronici e ricambi per elettrodomestici al 9,5%, non 8,5%; aggiunti giardino, carte collezionabili e borse.",
     "🟡 01/01: tariffa internazionale dei privati, percentuali abbinate alle destinazioni.",
-    "🔴 02/01: inserzioni sponsorizzate con strategia generale, la tariffa si paga anche se a cliccare nei 30 giorni è stato un altro acquirente, e si somma ai clic della prioritaria."
+    "🔴 02/01: inserzioni sponsorizzate con strategia generale, la tariffa si paga anche se a cliccare nei 30 giorni è stato un altro acquirente, e si somma ai clic della prioritaria.",
+    "🟡 02/01: batterie al litio sopra 100 Wh, assicurazione delle etichette a 35 euro, prezzo scritto e prezzo visto da chi compra."
    ]
   },
   "google-search-console": {
@@ -1079,7 +1080,8 @@
     "🟡 30/12: location fee, Turchia al 2,5% dal 01/01/2027 (fonte terza); Italia invariata al 3%.",
     "🟡 31/12: posizionamenti riscritti dal connettore, feed supplementare che non cambia il prezzo ed etichetta di sconto nel Reel di Facebook, Pagina ripubblicata e profilo Instagram (casi nostri).",
     "🟡 01/01: tolta una fonte di terzi non più in linea, nessuna regola cambia.",
-    "🟡 02/01: dal 31/03/2027 gli interessi di Muse possono personalizzare gli annunci."
+    "🟡 02/01: dal 31/03/2027 gli interessi di Muse possono personalizzare gli annunci.",
+    "🟡 02/01: musica della Raccolta di audio solo sui prodotti Meta."
    ]
   },
   "google-ads-performance": {
@@ -1157,6 +1159,13 @@
    "livello": "minore",
    "voci": [
     "🟡 02/01: aggiornamenti automatici della spedizione, spenti di default, e quando si accendono da soli."
+   ]
+  },
+  "wordpress-woocommerce": {
+   "dal": "2027-01-02",
+   "livello": "minore",
+   "voci": [
+    "🟡 02/01: carosello Owl fermo con Autoptimize, ipotesi da provare."
    ]
   }
  },

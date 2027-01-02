@@ -2,6 +2,7 @@
 
 ## 02/01/2027
 - 🔴 Sez. 4: dal 02/01/2027 ogni task nuovo ha un codice T unico fra tutte le card, assegnato da `trello.py nuova`; vale anche per posta e appunti, i task vecchi tengono il loro numero (regola di Cristiano).
+- 🔴 Sez. 4: con i task vecchi si cita sempre anche la card; la stima resta dopo il codice T.
 
 ## 22/12/2026
 - 🔴 Sez. 7: regola di Cristiano del 30/11/2026 (`feedback_solleciti.md`, versione riletta il 22/12/2026): un task che aspetta la risposta di qualcuno si lega con `--dopo` alla voce «Leggere la risposta di …», non si apre come voce datata.

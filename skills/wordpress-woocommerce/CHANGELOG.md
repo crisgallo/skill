@@ -1,5 +1,8 @@
 # Changelog wordpress-woocommerce
 
+## 02/01/2027
+- 🟡 Sez. 4: carosello Owl fermo con libreria `async` e Autoptimize, ipotesi non ancora provata [DA VERIFICARE].
+
 ## 01/01/2027
 - 🔴 Sez. 2: WooPayments, aggiornamento di sicurezza del 31/12/2026 per tutte le versioni dalla 1.2.0 alla 11.3.1, versione corretta 11.3.2 e correzioni per ramo; aggiornare WooCommerce non basta, è un plugin separato.
 
