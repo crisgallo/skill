@@ -5,7 +5,7 @@ description: "Regole operative verificate per installare, controllare e riparare
 
 # Meta Pixel e Conversions API: regole operative
 
-**Ultima verifica delle fonti: 26 dicembre 2026.**
+**Ultima verifica delle fonti: 2 gennaio 2027.**
 
 Questa skill approfondisce la sezione 4 della skill `meta-ads-performance` e non la contraddice: la fase di apprendimento, le finestre di attribuzione e i pubblici restano lì. Qui c'è il tracciamento: cosa arriva a Meta, come, e come si capisce se è rotto.
 
@@ -96,6 +96,7 @@ Fonte: [deduplicate](https://developers.facebook.com/docs/marketing-api/conversi
 
 📌 **Verificato in pratica dalle chat di progetto (sapere `meta_ads.md` della regia Mother, voci dal 07/10 al 17/11/2026, ricevute il 17/11/2026):** casi reali su account di clienti (anonimizzati) e sui progetti di Cristiano, non documentazione ufficiale; valgono finché una versione nuova del pannello non li smentisce.
 - **EMQ a 0,0 e dominio `invalid.invalid`.** L'EMQ a 0,0 sugli eventi server non era qualità bassa ma eventi fermi da 10-11 giorni: senza attività recente non c'è punteggio e il pannello chiede eventi più recenti. `invalid.invalid` nell'elenco domini del pixel è il segnaposto di Meta per eventi senza `event_source_url` valido (una frazione minima degli eventi); la causa dei singoli eventi non è stata accertata (Blog, 23/08 e 27/10/2026).
+- 🟡 **«Match more events to your customers» non è disponibile per le aziende dell'Unione europea** ([documentazione Meta](https://developers.facebook.com/documentation/ads-commerce/gateway-products/conversions-api-gateway/match-more-events), letta il 02/01/2027): se un cliente italiano non la trova in Gestione eventi → Impostazioni → API Conversions, è normale. Dove c'è è spenta di default, vale solo per i dataset collegati a «Conversions API with Meta» e tiene i dati del cliente, con hash SHA-256, nel cookie `cee` per 90 giorni, per abbinare gli eventi successivi dello stesso browser. Su un account con sede fuori dall'UE si valuta prima il consenso ai cookie.
 
 ---
 

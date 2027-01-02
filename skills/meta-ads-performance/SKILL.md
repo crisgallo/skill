@@ -5,7 +5,7 @@ description: "Regole operative verificate per montare, ottimizzare e diagnostica
 
 # Meta Ads: regole operative
 
-**Ultima verifica delle fonti: 31 dicembre 2026.**
+**Ultima verifica delle fonti: 2 gennaio 2027.**
 
 🔄 **Cosa è cambiato (verifica del 20/09/2026), con la data del cambio di Meta, non quella in cui ce ne siamo accorti:**
 
@@ -173,6 +173,7 @@ Sulle inserzioni viste in Europa Meta addebita un sovrapprezzo per Paese **fuori
 - 🟡 **Value rules: offerta diversa senza stringere il pubblico** ([documentazione](https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/value-rules), riletta il 26/12/2026): aumento da 1 a 1000%, riduzione da 1 a 90%, per età, genere, sistema operativo, dispositivo, località, posizionamento. Limiti: 6 insiemi per account, 10 regole per insieme, 4 criteri per regola; oltre 2 criteri, o con fasce d'età su misura, l'insieme si modifica solo via API. Meta avverte che il costo medio per risultato può salire. Si usano quando i dati per fascia lo chiedono, **mai per ridurre l'età «Sconosciuta»** (Cristiano, 19/12/2026).
 - 🔴 **Salute: pubblici e conversioni personalizzate che fanno intuire una condizione vengono bloccati, dal 02/09/2025** ([Custom Audience](https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/custom-audience), riletta il 26/12/2026): gli esempi di Meta sono artrite, diabete, reddito alto. Un pubblico segnalato non fa girare campagne. **Nomi, descrizioni e regole non nominano disturbi, sintomi o cure**; si corregge o si chiede la revisione. Meta mette fra le informazioni vietate anche gli **integratori per condizioni mediche specifiche** ([informazioni vietate](https://www.facebook.com/business/help/361948878201809), letta il 26/12/2026): dettaglio in `meta-pixel-capi` sez. 8.
 - 🟡 **Integratori dimagranti: solo maggiorenni** ([norma su salute e benessere](https://www.facebook.com/business/help/2489235377779939), letta il 26/12/2026): Meta li ammette quando il pubblico ha almeno 18 anni. Vietati promesse di risultato in un tempo dato senza avvertenze e testi che fanno leva su difetti fisici. Per gli altri integratori la pagina non fissa un'età [DA VERIFICARE]: tenere 18 come minimo non costa nulla.
+- 🟡 **Dal 31/03/2027, non prima, gli interessi raccolti da Muse possono personalizzare gli annunci** ([How to manage your Muse data](https://www.meta.com/help/superintelligence/2225571704857152/), letta il 02/01/2027). Muse, l'agente personale di Meta, scrive un riassunto di interessi e preferenze d'acquisto e, con il «Connettore Interessi» attivo, lo condivide con gli account Facebook e Instagram dello stesso Centro gestione account; le conversazioni non passano al sistema pubblicitario. Il connettore è collegato da solo per chi si è iscritto a Muse dal 22/12/2026, a scelta per gli altri, e si può scollegare. **Per l'inserzionista non c'è nulla da accendere** nella pagina letta: si segna la data, per non attribuire a una modifica propria un cambio di risultati in primavera. [DA VERIFICARE] se vale anche nell'Unione europea: la pagina non lo dice.
 
 ---
 

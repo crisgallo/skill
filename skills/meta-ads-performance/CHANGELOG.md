@@ -1,5 +1,8 @@
 # Changelog meta-ads-performance
 
+## 02/01/2027
+- 🟡 Sez. 5: dal 31/03/2027 gli interessi di Muse possono personalizzare gli annunci; nessuna impostazione per l'inserzionista (pagina di aiuto Meta, letta il 02/01/2027).
+
 ## 01/01/2027
 - 🟡 Fonti: tolto l'articolo di creative-brackets sulla struttura dell'account, «Page Not Found» il 31/12/2026 e l'01/01/2027. Nessuna regola cambia.
 

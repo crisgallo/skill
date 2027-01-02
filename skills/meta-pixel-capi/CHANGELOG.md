@@ -1,5 +1,8 @@
 # Changelog meta-pixel-capi
 
+## 02/01/2027
+- 🟡 Sez. 5: «Match more events to your customers» non disponibile per le aziende UE, spenta di default altrove (documentazione Meta, letta il 02/01/2027).
+
 ## 29/12/2026
 - 🟡 Rimando a `gtm` sez. 6: col consenso aggiuntivo il tag Pixel saltato non riparte da solo quando arriva il consenso.
 

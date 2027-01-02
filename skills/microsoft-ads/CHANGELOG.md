@@ -1,5 +1,8 @@
 # Changelog microsoft-ads
 
+## 02/01/2027
+- 🟡 Quote StatCounter Italia aggiornate a dicembre 2026 (dato di terzi): Bing 5,00%, Yahoo 5,70%, DuckDuckGo 0,61%.
+
 ## 31/12/2026
 - 🟡 Quote StatCounter Italia aggiornate a novembre 2026: Bing 5,43%, Yahoo 5,01%, DuckDuckGo 0,62% (CSV letto il 31/12/2026).
 

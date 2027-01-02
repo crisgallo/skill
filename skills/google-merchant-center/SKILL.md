@@ -5,7 +5,7 @@ description: "Regole operative verificate per aprire, alimentare e tenere pulito
 
 # Google Merchant Center: regole operative
 
-**Ultima verifica delle fonti: 28 dicembre 2026.**
+**Ultima verifica delle fonti: 2 gennaio 2027.**
 
 ## 0. Manutenzione di questa skill (leggere per primo)
 
@@ -126,6 +126,7 @@ Le etichette `custom_label` sono l'unica leva pulita per separare margine, stagi
 - **Qualità del negozio (Store Quality):** pagina "Qualità del negozio"; quattro aree (spedizione: tempi e costi; resi: finestra e costi, esclusi "no resi" e "solo difettosi"; navigazione: immagini alta risoluzione, immagini per articolo, velocità desktop e mobile; acquisto: promozioni disapprovate e wallet accettati come PayPal, Google Pay, Apple Pay); scala Basso → Eccezionale; calcolo giornaliero pesato sulle impressioni; una modifica alle norme impiega **fino a 30 giorni** a riflettersi ([14261098](https://support.google.com/merchants/answer/14261098?hl=en)).
 - ⚠️ **Badge "Top Quality Store": non disponibile in Italia** (solo AU, CA, GB, IN, JP, NZ, US) ([14261098](https://support.google.com/merchants/answer/14261098?hl=en), [15215732](https://support.google.com/merchants/answer/15215732?hl=en)). Non si promette a un cliente italiano.
 - 🟡 **Tabella avanzata dei costi di spedizione** ([6069284](https://support.google.com/merchants/answer/6069284?hl=en), versione dell'08/12/2026 letta dal confronto fra le versioni, pagina non raggiungibile oggi dal fetch diretto): la «Advanced cost table» calcola la spedizione su più fattori (prezzo, peso, destinazione, numero di articoli) con **al massimo 50 righe, 50 colonne e 2 dimensioni** (per esempio peso e prezzo insieme), da Crea tabella > Aggiungi intervallo di prezzo o di peso > Salva; oltre questi limiti si passa dalla Merchant API.
+- 🟡 **Aggiornamenti automatici della spedizione** ([About automatic shipping updates, 16371720](https://support.google.com/merchants/answer/16371720?hl=en), letta il 02/01/2027): Google legge dal sito tempi, costi, soglia di spedizione gratuita e valore minimo dell'ordine e li mette sui prodotti. **Spenti di default.** Si accendono da Prodotti e negozio → Prodotti → scheda Automazioni, riga della spedizione, oppure da Spedizione e resi → Norme di spedizione. ⚠️ **Si accendono da soli se si inviano i dati di tracciamento degli ordini con la Merchant API o si collega un partner** (collegamento solo per chi spedisce negli Stati Uniti), e scollegare il partner non li spegne. Da accesi compare una «Automatic Shipping Policy» per paese, in sola lettura: non si nasconde singolarmente, si spegne tutto dalle Automazioni. Prima di accenderli: pagina spedizioni del sito leggibile dal crawler e uguale al checkout, poi «Visualizza dettagli» per confrontare l'esempio originale e aggiornato. Che siano disponibili in tutto il mondo lo scrive [ppcnewsfeed, 31/12/2026](https://ppcnewsfeed.com/ppc-news/2026-12/merchant-center-automatic-shipping-updates-available-globally/) (terza parte); sulla pagina Google non c'è un elenco di paesi, quindi su un account italiano si guarda se la riga compare. Nomi italiani delle voci [DA VERIFICARE].
 
 ---
 

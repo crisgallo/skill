@@ -1,5 +1,8 @@
 # Changelog viaggi-treno-italia
 
+## 02/01/2027
+- 🔴 Sez. 3 riscritta: CartaFreccia non chiude, dal 01/01/2027 vale l'edizione 2027-2028 (punti per euro, soglie degli status, Cash&Points, biglietti premio Basic e Change); i punti vecchi si spendono entro il 31/03/2027. Fonti: pagine e regolamento Trenitalia letti il 02/01/2027.
+
 ## 30/12/2026
 - 🟡 Sez. 5: Italo Più, promozione di soglie e benefici prorogata al 30/05/2027 (soglie invariate); precisato quando i punti sono doppi (pagine rilette il 30/12/2026).
 

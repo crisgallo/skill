@@ -1,5 +1,8 @@
 # Changelog google-merchant-center
 
+## 02/01/2027
+- 🟡 Sez. 7: aggiornamenti automatici della spedizione, spenti di default, e i due casi in cui si accendono da soli (pagina Google 16371720, letta il 02/01/2027).
+
 ## 28/12/2026
 - 🟡 Stop agli annunci Shopping sulla Ricerca in Italia dal 16/12/2026: ora c'è la conferma sulla pagina ufficiale di Google Ads, senza data di fine. La regola non cambia.
 
